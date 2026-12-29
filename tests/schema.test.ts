@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import type { Catalog, ListeningSet, Question, ReadingSet, WritingPrompt } from "../src/lib/types";
@@ -33,6 +33,8 @@ describe("content bank schema", () => {
       const set = JSON.parse(readFileSync(join(root, "listening", f), "utf8")) as ListeningSet;
       expect(set.transcript.length).toBeGreaterThan(0);
       expect(set.questions.length).toBe(10);
+      const audioPath = join(process.cwd(), "public", "audio", `${set.id}.mp3`);
+      expect(existsSync(audioPath), `${set.id} missing audio`).toBe(true);
       set.questions.forEach(checkQuestion);
     }
   });

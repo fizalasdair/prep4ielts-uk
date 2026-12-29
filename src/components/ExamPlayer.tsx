@@ -2,7 +2,9 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { catalog, loadListening, loadReading, loadWriting } from "@/lib/catalog";
+import { catalog, loadDictionary, loadListening, loadReading, loadWriting } from "@/lib/catalog";
+import { saveResult } from "@/lib/results-store";
+import { evaluateWriting } from "@/lib/writing-eval";
 import { flattenQuestions, type LoadedExam } from "@/lib/exam-session";
 import { scaledBand, listeningBand, readingGtBand } from "@/lib/bands";
 import { markPaper } from "@/lib/marking";
@@ -133,9 +135,14 @@ export function ExamPlayer({
   const [audioState, setAudioState] = useState<"idle" | "playing" | "ended">("idle");
   const [showTranscript, setShowTranscript] = useState(false);
   const [speechNote, setSpeechNote] = useState<string | null>(null);
+  const [navOpen, setNavOpen] = useState(false);
+  const [checked, setChecked] = useState<Record<string, boolean>>({});
   const [paperView, setPaperView] = useState<"booklet" | "sheet">("booklet");
   const startedAt = useRef<number>(Date.now());
   const playOnce = useRef(false);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const playlistRef = useRef<string[]>([]);
+  const playlistIndex = useRef(0);
 
   useEffect(() => {
     loadExam(kind, id)
@@ -162,6 +169,7 @@ export function ExamPlayer({
 
   useEffect(() => {
     if (!exam || phase === "intro" || phase === "done") return;
+    if (practice && exam.kind.includes("reading")) return;
     const t = window.setInterval(() => {
       setRemaining((s) => {
         if (s > 1) return s - 1;
@@ -204,7 +212,21 @@ export function ExamPlayer({
     return () => window.clearTimeout(handle);
   }, [answers, flags, notes, highlights, writingText, remaining, phase, exam, examKey, setProgress]);
 
-  const playListening = useCallback(
+  const finishListeningAudio = useCallback(() => {
+    setAudioState("ended");
+    if (!practice && exam?.kind.includes("listening")) {
+      if (mode === "computer") {
+        setPhase("review");
+        setRemaining(exam.reviewSeconds);
+      } else {
+        setPhase("transfer");
+        setRemaining(exam.transferSeconds);
+        setPaperView("sheet");
+      }
+    }
+  }, [exam, mode, practice]);
+
+  const playSpeechFallback = useCallback(
     (allowReplay: boolean) => {
       if (!exam?.listening || typeof window === "undefined") return;
       if (!allowReplay && playOnce.current) return;
@@ -224,17 +246,7 @@ export function ExamPlayer({
       setAudioState("playing");
       const speakNext = () => {
         if (i >= turns.length) {
-          setAudioState("ended");
-          if (!practice && exam.kind.includes("listening")) {
-            if (mode === "computer") {
-              setPhase("review");
-              setRemaining(exam.reviewSeconds);
-            } else {
-              setPhase("transfer");
-              setRemaining(exam.transferSeconds);
-              setPaperView("sheet");
-            }
-          }
+          finishListeningAudio();
           return;
         }
         const turn = turns[i++];
@@ -258,10 +270,67 @@ export function ExamPlayer({
       };
       speakNext();
     },
-    [exam, mode, practice],
+    [exam, finishListeningAudio, practice],
+  );
+
+  const playListening = useCallback(
+    (allowReplay: boolean) => {
+      if (!exam?.listening || typeof window === "undefined") return;
+      if (!allowReplay && playOnce.current) return;
+      playOnce.current = true;
+      stopSpeech();
+      const files = exam.listening.map((set) => set.audio ?? `/audio/${set.id}.mp3`);
+      playlistRef.current = files;
+      playlistIndex.current = 0;
+      let audio = document.getElementById("listening-player") as HTMLAudioElement | null;
+      if (!audio) {
+        audio = document.createElement("audio");
+        audio.id = "listening-player";
+        audio.setAttribute("playsinline", "true");
+        document.body.appendChild(audio);
+      }
+      audioRef.current = audio;
+      audio.controls = practice;
+      audio.onended = () => {
+        const next = playlistIndex.current + 1;
+        if (next < playlistRef.current.length && audioRef.current) {
+          playlistIndex.current = next;
+          audioRef.current.src = playlistRef.current[next];
+          void audioRef.current.play();
+          return;
+        }
+        finishListeningAudio();
+      };
+      audio.onerror = () => {
+        setSpeechNote("The recording file failed to load, so the browser voice is being used instead.");
+        playSpeechFallback(true);
+      };
+      setSpeechNote(null);
+      setAudioState("playing");
+      audio.src = files[0];
+      audio.currentTime = 0;
+      const playPromise = audio.play();
+      if (playPromise) {
+        playPromise.catch(() => {
+          setSpeechNote("The recording could not start, so the browser voice is being used instead.");
+          playSpeechFallback(true);
+        });
+      }
+    },
+    [exam, finishListeningAudio, playSpeechFallback, practice],
   );
 
   useEffect(() => () => stopSpeech(), []);
+
+  useEffect(() => {
+    if (phase === "intro" || !exam?.listening) return;
+    const banner = document.getElementById("listening-banner");
+    const player = document.getElementById("listening-player");
+    if (banner && player && player.parentElement !== banner) {
+      player.className = practice ? "mt-1 w-full" : "hidden";
+      banner.appendChild(player);
+    }
+  }, [phase, exam, practice]);
 
   const questions = exam?.questions ?? [];
   const q = questions[current];
@@ -286,10 +355,26 @@ export function ExamPlayer({
     const durationSeconds = Math.round((Date.now() - startedAt.current) / 1000);
     if (exam.writing) {
       const attemptId = `att-${Date.now()}`;
-      sessionStorage.setItem(
-        `result-${attemptId}`,
-        JSON.stringify({ exam, answers, writingText, practice, mode, durationSeconds }),
-      );
+      const dictionary = await loadDictionary().catch(() => new Set<string>());
+      const writingBands: Record<string, number> = {};
+      for (const prompt of exam.writing) {
+        writingBands[prompt.id] = evaluateWriting({
+          text: writingText[prompt.id] ?? "",
+          task: prompt.task,
+          minWords: prompt.minWords,
+          bullets: prompt.bullets,
+          formality: prompt.formality,
+          dictionary,
+        }).estimatedBand;
+      }
+      const bandValues = Object.values(writingBands);
+      const writingBand =
+        bandValues.length === 0
+          ? null
+          : Math.round((bandValues.reduce((a, b) => a + b, 0) / bandValues.length) * 2) / 2;
+      const payload = { exam, answers, writingText, writingBands, band: writingBand, practice, mode, durationSeconds };
+      sessionStorage.setItem(`result-${attemptId}`, JSON.stringify(payload));
+      saveResult(attemptId, payload);
       setProgress((p) =>
         clearAutosave(
           addAttempt(markScenariosUsed(p, exam.scenarioIds), {
@@ -302,7 +387,7 @@ export function ExamPlayer({
             title: exam.title,
             rawScore: 0,
             maxScore: 0,
-            band: null,
+            band: writingBand,
             answers,
             writingText,
             durationSeconds,
@@ -323,10 +408,9 @@ export function ExamPlayer({
           : readingGtBand(rawScore)
         : scaledBand(skill, rawScore, maxScore);
     const attemptId = `att-${Date.now()}`;
-    sessionStorage.setItem(
-      `result-${attemptId}`,
-      JSON.stringify({ exam, answers, marked, rawScore, maxScore, band, practice, mode, durationSeconds }),
-    );
+    const payload = { exam, answers, marked, rawScore, maxScore, band, practice, mode, durationSeconds };
+    sessionStorage.setItem(`result-${attemptId}`, JSON.stringify(payload));
+    saveResult(attemptId, payload);
     const misses = marked
       .filter((m) => !m.correct)
       .map((m) => ({
@@ -376,18 +460,26 @@ export function ExamPlayer({
   if (phase === "intro") {
     return (
       <main className={`mx-auto max-w-3xl px-4 py-10 ${mode === "paper" ? "exam-paper" : "exam-computer"}`}>
+        {exam.listening && (
+          <audio ref={audioRef} className="hidden" preload="auto" playsInline />
+        )}
         <p className="text-sm uppercase tracking-wide">{mode === "computer" ? "Computer-delivered" : "Paper-based"} · {practice ? "Practice mode" : "Exam mode"}</p>
         <h1 className="mt-2 font-serif text-3xl">{exam.title}</h1>
         <ul className="mt-4 list-disc space-y-1 pl-5 text-slate-700">
-          <li>Time allowed: {formatTime(exam.durationSeconds)}</li>
+          <li>{practice && exam.kind.includes("reading") ? "This practice set is untimed." : `Time allowed: ${formatTime(exam.durationSeconds)}`}</li>
           {exam.kind.includes("listening") && (
             <li>
               Audio plays {practice ? "and may be replayed in practice mode" : "once only, with no pause"}.
               {mode === "computer" ? " You then have 2 minutes to check answers." : " You then have 10 minutes to transfer answers."}
             </li>
           )}
+          {practice && exam.kind.includes("reading") && (
+            <li>Practice mode is untimed. After you answer, you can check the correct answer and the evidence.</li>
+          )}
           {exam.kind.includes("reading") && mode === "paper" && (
-            <li>Write answers on the answer sheet during the 60-minute paper. There is no extra transfer time.</li>
+            <li>
+              Write answers on the answer sheet during this {Math.round(exam.durationSeconds / 60)}-minute paper. There is no extra transfer time.
+            </li>
           )}
           {exam.writing && mode === "paper" && <li>Write in the lined booklet. The word count is shown only after you submit.</li>}
         </ul>
@@ -414,6 +506,9 @@ export function ExamPlayer({
         remaining={remaining}
         values={writingText}
         handwriting={progress.settings.handwriting}
+        onHandwritingChange={(value) =>
+          setProgress((p) => ({ ...p, settings: { ...p.settings, handwriting: value } }))
+        }
         onChange={setWritingText}
         onSubmit={() => void submit()}
       />
@@ -429,7 +524,9 @@ export function ExamPlayer({
         <div>
           <p className="text-sm font-semibold">{exam.title}</p>
           <p className="text-xs text-teal-100">
-            {phase === "review" ? "Review time" : phase === "transfer" ? "Transfer time" : "Time remaining"} · {formatTime(remaining)}
+            {practice && exam.kind.includes("reading")
+            ? "Practice mode · untimed"
+            : `${phase === "review" ? "Review time" : phase === "transfer" ? "Transfer time" : "Time remaining"} · ${formatTime(remaining)}`}
           </p>
         </div>
         <div className="flex flex-wrap gap-2 text-xs">
@@ -488,10 +585,51 @@ export function ExamPlayer({
       </div>
 
       {listening && (
-        <p className="bg-amber-100 px-3 py-1 text-sm">
-          Audio: {audioState === "playing" ? "playing — exam mode cannot be paused" : audioState === "ended" ? "finished" : "ready"}
-          {speechNote ? ` · ${speechNote}` : ""}
-        </p>
+        <div id="listening-banner" className="bg-amber-100 px-3 py-1 text-sm">
+          <p>
+            Audio: {audioState === "playing" ? (practice ? "playing" : "playing — exam mode cannot be paused") : audioState === "ended" ? "finished" : "ready"}
+            {speechNote ? ` · ${speechNote}` : ""}
+          </p>
+          <audio
+            ref={audioRef}
+            className="hidden"
+            controls={practice}
+            preload="auto"
+            playsInline
+            onEnded={() => {
+              const next = playlistIndex.current + 1;
+              if (next < playlistRef.current.length && audioRef.current) {
+                playlistIndex.current = next;
+                audioRef.current.src = playlistRef.current[next];
+                void audioRef.current.play();
+                return;
+              }
+              finishListeningAudio();
+            }}
+            onPause={() => {
+              if (!practice && audioState === "playing" && audioRef.current && !audioRef.current.ended) {
+                void audioRef.current.play();
+              }
+            }}
+            onSeeking={() => {
+              if (!practice && audioRef.current && audioState === "playing") {
+                const audio = audioRef.current;
+                if (Math.abs(audio.currentTime - (audio.dataset.lockedTime ? Number(audio.dataset.lockedTime) : audio.currentTime)) > 1.25) {
+                  audio.currentTime = Number(audio.dataset.lockedTime ?? audio.currentTime);
+                }
+              }
+            }}
+            onTimeUpdate={() => {
+              if (!practice && audioRef.current) {
+                audioRef.current.dataset.lockedTime = String(audioRef.current.currentTime);
+              }
+            }}
+            onError={() => {
+              setSpeechNote("The recording file failed to load, so the browser voice is being used instead.");
+              playSpeechFallback(true);
+            }}
+          />
+        </div>
       )}
 
       {mode === "paper" && (
@@ -505,7 +643,7 @@ export function ExamPlayer({
         </div>
       )}
 
-      <div className={`grid gap-3 p-3 ${mode === "computer" && reading ? "lg:grid-cols-2" : ""}`}>
+      <div className={`grid gap-3 p-3 pb-28 ${mode === "computer" && reading ? "lg:grid-cols-2" : ""}`}>
         {(mode === "computer" || paperView === "booklet") && (
           <section className={`${mode === "paper" ? "min-h-[70vh]" : "max-h-[70vh] overflow-auto"} rounded-lg bg-white p-4 shadow-sm`}>
             {reading?.map((set) => (
@@ -554,6 +692,18 @@ export function ExamPlayer({
                       ))}
                     </ul>
                   )}
+                  {practice && reading && (
+                    <div className="mt-2 text-sm">
+                      <button type="button" className="underline" onClick={() => setChecked((c) => ({ ...c, [question.id]: true }))}>
+                        Check this answer
+                      </button>
+                      {checked[question.id] && (
+                        <p className="mt-1">
+                          Answer: {question.answer}. Evidence: {question.explanation.evidence}
+                        </p>
+                      )}
+                    </div>
+                  )}
                 </div>
               ))}
           </section>
@@ -576,6 +726,9 @@ export function ExamPlayer({
                   }
                   onNote={(v) => setNotes((n) => ({ ...n, [q.id]: v }))}
                   computer
+                  practiceCheck={practice && Boolean(reading)}
+                  revealed={Boolean(checked[q.id])}
+                  onCheck={() => setChecked((c) => ({ ...c, [q.id]: true }))}
                 />
               )
             )}
@@ -603,7 +756,11 @@ export function ExamPlayer({
       </div>
 
       {mode === "computer" && (
-        <nav className="sticky bottom-0 flex flex-wrap gap-1 border-t bg-white p-2" aria-label="Question navigator">
+        <nav className="sticky bottom-0 border-t bg-white p-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]" aria-label="Question navigator">
+          <button type="button" className="mb-2 text-sm underline md:hidden" onClick={() => setNavOpen((open) => !open)}>
+            {navOpen ? "Hide question numbers" : "Show question numbers"}
+          </button>
+          <div className={`flex flex-wrap gap-1 ${navOpen ? "" : "hidden md:flex"}`}>
           {questions.map((question, i) => {
             const answered = Boolean(answers[question.id]);
             const flagged = flags.includes(question.id);
@@ -618,6 +775,7 @@ export function ExamPlayer({
               </button>
             );
           })}
+          </div>
         </nav>
       )}
     </div>
@@ -665,6 +823,9 @@ function QuestionCard({
   onFlag,
   onNote,
   computer,
+  practiceCheck,
+  revealed,
+  onCheck,
 }: {
   question: Question;
   value: string;
@@ -674,6 +835,9 @@ function QuestionCard({
   onFlag: () => void;
   onNote: (v: string) => void;
   computer: boolean;
+  practiceCheck?: boolean;
+  revealed?: boolean;
+  onCheck?: () => void;
 }) {
   return (
     <div>
@@ -727,6 +891,18 @@ function QuestionCard({
           onChange={(e) => onAnswer(e.target.value)}
           aria-label={`Answer for question ${question.number}`}
         />
+      )}
+      {practiceCheck && (
+        <div className="mt-3 rounded bg-amber-50 p-2 text-sm">
+          <button type="button" className="underline" onClick={onCheck}>
+            Check this answer
+          </button>
+          {revealed && (
+            <p className="mt-2">
+              Answer: {question.answer}. Evidence: {question.explanation.evidence}
+            </p>
+          )}
+        </div>
       )}
       {computer && (
         <div className="mt-3 flex flex-col gap-2">

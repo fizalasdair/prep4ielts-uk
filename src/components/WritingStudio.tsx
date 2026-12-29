@@ -9,6 +9,7 @@ export function WritingStudio({
   remaining,
   values,
   handwriting,
+  onHandwritingChange,
   onChange,
   onSubmit,
 }: {
@@ -17,6 +18,7 @@ export function WritingStudio({
   remaining: number;
   values: Record<string, string>;
   handwriting: boolean;
+  onHandwritingChange: (value: boolean) => void;
   onChange: (v: Record<string, string>) => void;
   onSubmit: () => void;
 }) {
@@ -60,10 +62,9 @@ export function WritingStudio({
                   <input
                     type="checkbox"
                     checked={handwriting}
-                    onChange={() => undefined}
-                    readOnly
+                    onChange={(e) => onHandwritingChange(e.target.checked)}
                   />
-                  Handwriting-style font can be switched on in Settings.
+                  Use a handwriting-style font
                 </label>
               )}
             </section>

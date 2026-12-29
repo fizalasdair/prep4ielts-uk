@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useProgress } from "@/components/ProgressProvider";
 
 export default function HistoryPage() {
@@ -11,7 +12,11 @@ export default function HistoryPage() {
       <ul className="mt-4 divide-y rounded-xl bg-white shadow-sm">
         {progress.attempts.map((a) => (
           <li key={a.id} className="px-4 py-3 text-sm">
-            <p className="font-medium">{a.title}</p>
+            <p className="font-medium">
+              <Link className="underline" href={`/results/${a.id}`}>
+                {a.title}
+              </Link>
+            </p>
             <p>
               {a.createdAt.replace("T", " ").slice(0, 16)} · {a.mode} · {a.practiceMode} ·{" "}
               {a.maxScore ? `${a.rawScore}/${a.maxScore}` : "writing"} ·{" "}
