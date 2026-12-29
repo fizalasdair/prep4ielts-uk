@@ -106,6 +106,7 @@ export interface ListeningSet {
   map?: SvgMap;
   instructions: string;
   audio?: string;
+  audioDurationSeconds?: number;
 }
 
 export interface ReadingText {

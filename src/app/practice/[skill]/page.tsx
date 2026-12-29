@@ -2,14 +2,20 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { useParams, useSearchParams } from "next/navigation";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
+import { useEffect } from "react";
 import { catalog } from "@/lib/catalog";
 import { useProgress } from "@/components/ProgressProvider";
 import { Suspense } from "react";
 
 function PracticeInner() {
   const { skill } = useParams<{ skill: string }>();
+  const router = useRouter();
   const sp = useSearchParams();
+  const allowed = skill === "listening" || skill === "reading" || skill === "writing";
+  useEffect(() => {
+    if (!allowed) router.replace("/dashboard");
+  }, [allowed, router]);
   const { progress } = useProgress();
   const [practice, setPractice] = useState(true);
   const part = sp.get("part");
@@ -25,6 +31,14 @@ function PracticeInner() {
     }
     return catalog.writing.filter((x) => !task || String(x.task) === task);
   }, [skill, part, section, task]);
+
+  if (!allowed) {
+    return (
+      <main className="p-6">
+        <p>This site has no Speaking practice. Redirecting to the dashboard.</p>
+      </main>
+    );
+  }
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">

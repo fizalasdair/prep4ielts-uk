@@ -178,14 +178,14 @@ export function clearAutosave(state: ProgressState, examKey: string): ProgressSt
   return { ...state, autosave };
 }
 
-export function exportProgress(state: ProgressState): string {
+export function exportProgress(state: ProgressState, results: unknown = {}): string {
   const clone = structuredClone(state);
   clone.settings.apiKey = "";
-  return JSON.stringify(clone, null, 2);
+  return JSON.stringify({ ...clone, results }, null, 2);
 }
 
-export function importProgress(json: string): ProgressState {
-  const parsed = JSON.parse(json) as ProgressState;
+export function importProgress(json: string): ProgressState & { results?: Record<string, unknown> } {
+  const parsed = JSON.parse(json) as ProgressState & { results?: Record<string, unknown> };
   if (parsed.version !== 1) throw new Error("Unsupported progress file.");
   return {
     ...structuredClone(DEFAULT_PROGRESS),
