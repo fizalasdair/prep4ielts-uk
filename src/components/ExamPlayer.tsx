@@ -37,7 +37,7 @@ async function loadExam(kind: string, id: string): Promise<LoadedExam> {
       scenarioIds: [set.id],
       questions: set.questions,
       listening: [set],
-      durationSeconds: singleListeningSeconds(set.audioDurationSeconds ?? 8 * 60, "computer"),
+      durationSeconds: singleListeningSeconds(set.audioDurationSeconds ?? 8 * 60),
       reviewSeconds: 2 * 60,
       transferSeconds: 10 * 60,
     };
@@ -151,7 +151,7 @@ export function ExamPlayer({
         if (loaded.kind === "listening" && loaded.listening?.[0]?.audioDurationSeconds) {
           loaded = {
             ...loaded,
-            durationSeconds: singleListeningSeconds(loaded.listening[0].audioDurationSeconds, progress.mode ?? "computer"),
+            durationSeconds: singleListeningSeconds(loaded.listening[0].audioDurationSeconds),
           };
         }
         setExam(loaded);
@@ -473,11 +473,19 @@ export function ExamPlayer({
         <p className="text-sm uppercase tracking-wide">{mode === "computer" ? "Computer-delivered" : "Paper-based"} · {practice ? "Practice mode" : "Exam mode"}</p>
         <h1 className="mt-2 font-serif text-3xl">{exam.title}</h1>
         <ul className="mt-4 list-disc space-y-1 pl-5 text-slate-700">
-          <li>{practice && exam.kind.includes("reading") ? "This practice set is untimed." : `Time allowed: ${formatTime(exam.durationSeconds)}`}</li>
+          <li>
+            {practice && exam.kind.includes("reading")
+              ? "This practice set is untimed."
+              : exam.kind === "listening"
+                ? `Listening time: ${formatTime(exam.durationSeconds)}. This covers the recording, including the reading pauses.`
+                : `Time allowed: ${formatTime(exam.durationSeconds)}`}
+          </li>
           {exam.kind.includes("listening") && (
             <li>
               Audio plays {practice ? "and may be replayed in practice mode" : "once only, with no pause"}.
-              {mode === "computer" ? " You then have 2 minutes to check answers." : " You then have 10 minutes to transfer answers."}
+              {mode === "computer"
+                ? " After the recording ends, you then have a separate 2 minutes to check your answers."
+                : " After the recording ends, you then have a separate 10 minutes to transfer your answers."}
             </li>
           )}
           {practice && exam.kind.includes("reading") && (
