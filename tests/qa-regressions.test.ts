@@ -80,12 +80,12 @@ describe("QA regressions", () => {
   });
 
   it("gives a single Listening set enough time for the recording", () => {
-    expect(singleListeningSeconds(420, "computer")).toBeGreaterThan(420 + 120);
-    expect(singleListeningSeconds(420, "paper")).toBeGreaterThan(420 + 600);
+    expect(singleListeningSeconds(420)).toBe(420);
+    expect(singleListeningSeconds(420.2)).toBe(421);
     for (const file of readdirSync(join(root, "listening")).filter((name) => name.endsWith(".json"))) {
       const set = JSON.parse(readFileSync(join(root, "listening", file), "utf8")) as ListeningSet;
       expect(set.audioDurationSeconds, set.id).toBeGreaterThan(60);
-      expect(singleListeningSeconds(set.audioDurationSeconds ?? 0, "computer")).toBeGreaterThan(set.audioDurationSeconds ?? 0);
+      expect(singleListeningSeconds(set.audioDurationSeconds ?? 0)).toBeGreaterThanOrEqual(set.audioDurationSeconds ?? 0);
     }
   });
 
