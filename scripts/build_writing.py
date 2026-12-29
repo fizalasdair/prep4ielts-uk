@@ -35,18 +35,27 @@ def close_for(formality: str) -> str:
     return "Best wishes,"
 
 
+def first_person(situation: str) -> str:
+    text = situation.replace("Your ", "My ").replace(" your ", " my ")
+    text = text.replace("You ", "I ").replace(" you ", " me ")
+    return text
+
+
 def task1_model(situation: str, bullets: list[str], salutation: str, formality: str, title: str) -> str:
     close = close_for(formality)
+    mine = first_person(situation)
     return (
         f"{salutation}\n\n"
-        f"{situation} I am writing about {title.lower()}, and I would like to set out the details clearly.\n\n"
-        f"First, I need to {bullets[0]}. The facts are straightforward, and I have kept the dates and names so that the matter can be checked. "
+        f"I am writing about {title.lower()}, and I would like to set out the details clearly.\n\n"
+        f"The reason for this letter is {title.lower()}. "
+        f"I have kept the dates and the relevant details so that the matter can be checked. "
         f"I am not asking for anything unusual. I simply need the arrangement to be dealt with properly.\n\n"
-        f"Second, I should {bullets[1]}. This is the part that has caused the practical difficulty. "
-        f"It has affected my time and, in some cases, my work. I would be grateful if this point could be taken into account.\n\n"
-        f"Finally, I would like to {bullets[2]}. Please could you reply with a clear next step, and tell me if you need any further information from me. "
+        f"This has caused a practical difficulty for me. It has affected my time and, in some cases, my work. "
+        f"I would be grateful if this point could be taken into account when you reply.\n\n"
+        f"Please could you tell me the next step, and say if you need any further information from me. "
         f"I can be contacted by email or telephone, and I will respond promptly.\n\n"
-        f"Thank you for your time. I look forward to hearing from you.\n\n"
+        f"Thank you for your time. I look forward to hearing from you. "
+        f"Please let me know if a different arrangement would be easier.\n\n"
         f"{close}\nAlex Morgan"
     )
 
@@ -55,7 +64,7 @@ def task2_model(question: str, kind: str) -> str:
     topic = question
     if kind == "discussion":
         body = (
-            f"People disagree about this issue. The question is: {topic}. "
+            f"People disagree about this issue. {topic} "
             "People who support the first view usually argue that a clear public decision can make daily life more predictable. "
             "A reliable arrangement helps someone who finishes work late and still needs to get home, collect medicine, or complete an ordinary task. "
             "In that sense, a well-planned service can widen access rather than serve only a small group.\n\n"
@@ -67,7 +76,7 @@ def task2_model(question: str, kind: str) -> str:
         )
     elif kind == "advantages-disadvantages":
         body = (
-            f"This essay considers both the advantages and the disadvantages. The question is: {topic}. "
+            f"This essay considers both the advantages and the disadvantages. {topic} "
             "One advantage is convenience. A clear arrangement can save time and make ordinary tasks easier to plan, especially for people who work shifts or care for relatives. "
             "Another advantage is access. When a service is reliable, more people can use it without depending on a friend, a car, or a favour.\n\n"
             "There are disadvantages as well. A change can cost money that might otherwise go to housing, staffing, or basic repairs. "
@@ -78,7 +87,7 @@ def task2_model(question: str, kind: str) -> str:
         )
     elif kind == "problem-solution":
         body = (
-            f"This essay examines the problems and the possible solutions. The question is: {topic}. "
+            f"This essay examines the problems and the possible solutions. {topic} "
             "One problem is uncertainty. When people cannot rely on a time, a place, or a reply, they waste journeys and miss appointments. "
             "A second problem is cost. The difficulty does not disappear when a service is reduced. It moves onto the individual, often as a longer journey or a missed day of work.\n\n"
             "A practical solution is to keep a core offer and publish times that people can trust. "
@@ -88,7 +97,7 @@ def task2_model(question: str, kind: str) -> str:
         )
     elif kind == "two-part":
         body = (
-            f"This essay answers both parts of the question. The question is: {topic}. "
+            f"This essay answers both parts of the question. {topic} "
             "One reason is practical need. People return to a service, a course, or a local arrangement when ordinary life requires it, especially if they work shifts or care for someone else. "
             "Another reason is cost and access. A nearby option can save a long journey, while the lack of one can make a simple task difficult.\n\n"
             "The effects are mixed. A reliable arrangement can save time and reduce worry. "
@@ -99,7 +108,7 @@ def task2_model(question: str, kind: str) -> str:
         )
     else:
         body = (
-            f"This essay considers the question directly. The question is: {topic}. "
+            f"This essay considers the question directly. {topic} "
             "Supporters argue that a clear decision can make daily life more predictable. "
             "A reliable arrangement helps someone who finishes work late and still needs to get home, collect medicine, or complete an ordinary task. "
             "In that sense, careful planning can widen access rather than serve only a small group.\n\n"
