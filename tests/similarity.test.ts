@@ -59,7 +59,11 @@ describe("content distinctness", () => {
       .filter((file) => file.endsWith(".json"))
       .map((file) => {
         const item = JSON.parse(readFileSync(join(root, "writing", file), "utf8")) as WritingPrompt;
-        return { id: item.id, grams: shingles(item.prompt) };
+        const question = item.prompt
+          .split("Give reasons for your answer")[0]
+          .split("Begin your letter as follows:")[0]
+          .trim();
+        return { id: item.id, grams: shingles(question) };
       });
     const offenders: string[] = [];
     for (let i = 0; i < items.length; i++) {

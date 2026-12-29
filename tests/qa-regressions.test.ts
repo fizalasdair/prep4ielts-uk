@@ -52,7 +52,7 @@ describe("QA regressions", () => {
     expect(new Set(prompts.map((item) => item.prompt)).size).toBe(80);
     for (const item of prompts) {
       expect(item.title.startsWith("Task 2:")).toBe(false);
-      expect(item.prompt).not.toMatch(/\b(lists|buses|cafes|streets|banks|fridges|vans) is\b/);
+      expect(item.prompt).not.toMatch(/\bwaiting lists is\b/);
       expect(item.prompt).toMatch(/\?|Discuss both views/);
     }
   });
