@@ -195,11 +195,52 @@ PATTERNS = [
 ]
 
 
+DETAILS = [
+    "a recent utility bill", "a passport photograph", "the appointment card", "a signed consent slip",
+    "the booking reference", "a spare set of keys", "the printed timetable", "a named folder",
+    "the concession letter", "a contact number", "the previous receipt", "a short covering note",
+    "the staff pass", "a list of questions", "the induction sheet", "a proof of address",
+]
+PLACES_DETAIL = [
+    "the side entrance", "the first-floor desk", "the quiet waiting area", "the noticeboard by reception",
+    "the small office behind the counter", "the covered bay outside", "the desk nearest the window",
+    "the room at the end of the corridor",
+]
+TIMES = ["8.40", "9.15", "10.05", "11.30", "13.20", "14.45", "15.10", "16.25"]
+
+
+COLOURS = ["blue", "green", "grey", "navy", "cream", "black", "red", "brown"]
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
 def unique_line(i: int, beat: int, topic: str, place: str, who: str) -> str:
-    pattern = PATTERNS[(i * 7 + beat * 3) % len(PATTERNS)]
-    fact = f"the {topic} note for {place}, item {beat + 1}, reference {i}{beat:02d}"
-    reason = f"an older {place} remark about {topic} from visit {i + beat}"
-    return pattern.format(n=beat + 1, topic=topic, who=who, fact=fact, reason=reason, place=place)
+    detail = DETAILS[(i + beat * 3) % len(DETAILS)]
+    spot = PLACES_DETAIL[(i * 2 + beat) % len(PLACES_DETAIL)]
+    when = TIMES[(i + beat) % len(TIMES)]
+    day = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][(i + beat) % 6]
+    person_name = f"{FIRST[(i + beat) % len(FIRST)]} {LAST[(i * 3 + beat) % len(LAST)]}"
+    colour = COLOURS[(i + beat) % len(COLOURS)]
+    month = MONTHS[(i + beat * 2) % len(MONTHS)]
+    mark = f"{colour} folder {i}-{beat + 1}, case {2000 + i * 17 + beat}"
+    frames = [
+        f"{who} added that {person_name} still needs to bring {detail} in the {mark} before {when} on {day}.",
+        f"Please leave the {mark}, with {detail} inside, at {spot} if you arrive early for {topic} in {place}.",
+        f"On {day} in {month}, {who} said, {person_name} should meet the {topic} desk at {when} and wait at {spot}.",
+        f"{who} asked {person_name} to bring {detail} and to check the {place} noticeboard before asking about {topic}.",
+        f"The {place} team keeps the {mark} at {spot}, which matters when a {topic} booking for {person_name} changes.",
+        f"If {detail} is missing from the {mark}, {who} explained, the {place} desk can discuss {topic} but cannot finish {person_name}'s booking.",
+        f"{who} mentioned a {day} queue at {spot}, usually worst just before {when}, when {person_name} and other {topic} callers arrive together.",
+        f"For {topic} in {place}, {who} recommended that {person_name} arrive with {detail} and wait at {spot}.",
+        f"{who} said the {when} slot on {day} is kept for {person_name}, who already sent {detail} in the {mark}.",
+        f"A short reminder from {who}: {person_name}'s {topic} papers for {place} should include {detail} and the {mark}.",
+        f"{who} pointed out that {spot} closes at {when} on {day}, so {person_name}'s later {topic} questions go to the main desk.",
+        f"Before the {month} {topic} visit in {place}, {who} asked for {detail} to be checked against {person_name}'s booking.",
+        f"{person_name} telephoned the {place} office in {month} and was told to collect the {mark} from {spot}.",
+        f"{who} wrote that {person_name} can leave {detail} at {spot} any time before {when} on {day}.",
+        f"The {month} note for {person_name} says the {topic} appointment in {place} moved to {when} beside {spot}.",
+        f"{who} confirmed that {person_name} should carry {detail}, not only the {mark}, when asking about {topic}.",
+    ]
+    return frames[(i * 5 + beat) % len(frames)]
 
 
 def ensure_length(turns, minimum, maximum, i, topic, place):

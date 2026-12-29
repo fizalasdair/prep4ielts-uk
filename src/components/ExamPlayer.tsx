@@ -645,7 +645,8 @@ export function ExamPlayer({
 
       <div className={`grid gap-3 p-3 pb-28 ${mode === "computer" && reading ? "lg:grid-cols-2" : ""}`}>
         {(mode === "computer" || paperView === "booklet") && (
-          <section className={`${mode === "paper" ? "min-h-[70vh]" : "max-h-[70vh] overflow-auto"} rounded-lg bg-white p-4 shadow-sm`}>
+          <section className={`${mode === "paper" ? "min-h-[70vh]" : "max-h-[70vh] overflow-auto"} rounded-lg bg-white p-4 pb-16 shadow-sm`}>
+            {mode === "computer" && <p className="mb-2 text-xs text-slate-500">Scroll this panel to read the full text.</p>}
             {reading?.map((set) => (
               <article key={set.id} className="mb-6">
                 <h2 className="font-serif text-xl">{set.title}</h2>
@@ -710,7 +711,7 @@ export function ExamPlayer({
         )}
 
         {(mode === "computer" && reading) || (mode === "paper" && paperView === "sheet") ? (
-          <section className={`${mode === "paper" ? "min-h-[70vh]" : "max-h-[70vh] overflow-auto"} rounded-lg bg-white p-4 shadow-sm`}>
+          <section className={`${mode === "paper" ? "min-h-[70vh]" : "max-h-[70vh] overflow-auto"} rounded-lg bg-white p-4 pb-16 shadow-sm`}>
             {mode === "paper" && paperView === "sheet" ? (
               <AnswerSheet questions={questions} answers={answers} onAnswer={(qid, v) => setAnswers((a) => ({ ...a, [qid]: v }))} />
             ) : (

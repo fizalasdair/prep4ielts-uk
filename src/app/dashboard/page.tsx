@@ -39,7 +39,13 @@ export default function DashboardPage() {
     <main className="mx-auto max-w-6xl px-4 py-8">
       <h1 className="font-serif text-3xl">Dashboard</h1>
       <p className="mt-1 text-slate-600">
-        {daysLeft === 1 ? "1 day" : `${daysLeft} days`} until 6 February 2027 · target {TARGET.overall.toFixed(1)} · streak {progress.streak.current} (best {progress.streak.best})
+        {daysLeft > 1
+          ? `${daysLeft} days until 6 February 2027`
+          : daysLeft === 1
+            ? "1 day until 6 February 2027"
+            : daysLeft === 0
+              ? "Today is the test: 6 February 2027"
+              : "The 6 February 2027 test date has passed"} · target {TARGET.overall.toFixed(1)} · streak {progress.streak.current} (best {progress.streak.best})
       </p>
       <div className="mt-6 grid gap-4 md:grid-cols-3">
         <Link href={`/exam/listening/${nextL.id}`} className="rounded-xl bg-white p-4 shadow-sm">
