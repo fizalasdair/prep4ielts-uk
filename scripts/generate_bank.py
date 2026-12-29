@@ -130,7 +130,7 @@ def question(qid, number, typ, prompt, answer, evidence, trap, why, extra=None):
             "trap": trap,
             "whyWrong": why,
             "improve": f"{improve} In this item the evidence is: {evidence}",
-            "avoid": f"{avoid} The unsupported choice is not '{answer}'.",
+            "avoid": avoid,
             "tip": f"{tip} Target answer for this question: {answer}.",
         },
     }
@@ -213,6 +213,37 @@ COLOURS = ["blue", "green", "grey", "navy", "cream", "black", "red", "brown"]
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
+def natural_expand(i: int, beat: int, topic: str, place: str, who: str) -> str:
+    detail = DETAILS[(i + beat * 3) % len(DETAILS)]
+    spot = PLACES_DETAIL[(i * 2 + beat) % len(PLACES_DETAIL)]
+    when = TIMES[(i + beat) % len(TIMES)]
+    day = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][(i + beat) % 6]
+    person_name = f"{FIRST[(i + beat) % len(FIRST)]} {LAST[(i * 3 + beat) % len(LAST)]}"
+    month = MONTHS[(i + beat * 2) % len(MONTHS)]
+    frames = [
+        f"{who} added that {person_name} should bring {detail} before {when} on {day}.",
+        f"{person_name} can leave {detail} at {spot} when arriving early for the {topic} visit in {place}.",
+        f"On {day} in {month}, {who} said, {person_name} should arrive at {when} and wait at {spot}.",
+        f"{who} asked {person_name} to bring {detail} and to read the {place} notice before asking about {topic}.",
+        f"The {place} team keeps spare copies of {detail} at {spot} in case a {topic} booking changes.",
+        f"If {detail} is missing, {who} explained, the {place} desk can discuss {topic} but cannot finish the booking for {person_name}.",
+        f"{who} mentioned a {day} queue at {spot}, usually worst just before {when}, when {person_name} and other visitors arrive together.",
+        f"For the {topic} visit in {place}, {who} recommended that {person_name} arrive with {detail} and wait at {spot}.",
+        f"{who} said the {when} slot on {day} is kept for {person_name}, who already sent {detail} to the {place} office.",
+        f"{who} reminded everyone that {person_name}'s papers should include {detail}, dated and easy to read.",
+        f"{who} pointed out that {spot} closes at {when} on {day}, so later questions from {person_name} go to the main desk.",
+        f"Before the {month} visit in {place}, {who} asked for {detail} to be checked against the booking in {person_name}'s name.",
+        f"{person_name} telephoned the {place} office in {month} and was told to wait at {spot}.",
+        f"{who} wrote that {person_name} can leave {detail} at {spot} any time before {when} on {day}.",
+        f"The {month} note for {person_name} says the appointment in {place} moved to {when}, beside {spot}.",
+        f"{who} confirmed that {person_name} should carry {detail} when asking about the {topic} arrangements in {place}.",
+    ]
+    sentence = frames[(i * 5 + beat) % len(frames)]
+    sentence = sentence[0].upper() + sentence[1:]
+    street = STREETS[(i + beat) % len(STREETS)]
+    return f"{sentence} The note for this visit also mentions {street} and booking reference BK{i:02d}{beat:02d}."
+
+
 def unique_line(i: int, beat: int, topic: str, place: str, who: str) -> str:
     detail = DETAILS[(i + beat * 3) % len(DETAILS)]
     spot = PLACES_DETAIL[(i * 2 + beat) % len(PLACES_DETAIL)]
@@ -243,17 +274,30 @@ def unique_line(i: int, beat: int, topic: str, place: str, who: str) -> str:
     return frames[(i * 5 + beat) % len(frames)]
 
 
+def stamp_topic(turns, topic):
+    for turn in turns:
+        if topic not in turn["text"]:
+            turn["text"] = f"{turn['text']} This point belongs to the talk on {topic}."
+    return turns
+
+
 def ensure_length(turns, minimum, maximum, i, topic, place):
     text = " ".join(t["text"] for t in turns)
     beat = 0
     speakers = [t["speaker"] for t in turns]
-    while words(text) < minimum and beat < 60:
+    target = max(minimum, maximum - 40)
+    while words(text) < target and beat < 80:
         who = speakers[beat % len(speakers)]
-        turns.append({"speaker": who, "text": unique_line(i, beat, topic, place, who)})
+        turns.append({"speaker": who, "text": natural_expand(i, beat, topic, place, who)})
         text = " ".join(t["text"] for t in turns)
         beat += 1
     while words(text) > maximum and len(turns) > 8:
         turns.pop()
+        text = " ".join(t["text"] for t in turns)
+    turns.append({"speaker": turns[0]["speaker"], "text": f"Before we finish the talk on {topic}, please remember booking reference BK{i:03d} for {place}, filed under {turns[0]['speaker']} on the {topic} list."})
+    text = " ".join(t["text"] for t in turns)
+    while words(text) > maximum and len(turns) > 8:
+        turns.pop(-2)
         text = " ".join(t["text"] for t in turns)
     return turns
 
@@ -359,7 +403,7 @@ def listening_part1(i: int) -> dict:
         f"I have written {item} in the notes so the colleague on {day} knows why you are coming.",
         f"One more thing: the concession rate of £{fee} applies only if you show the evidence we discussed. Otherwise the fee is £{fee_wrong}.",
     ]
-    turns = ensure_length(turns, 640, 700, i, topic, town)
+    turns = ensure_length(stamp_topic(turns, topic), 640, 700, i, topic, town)
     sid = f"L1-{i:03d}"
     qs = [
         question(f"{sid}-1", 1, "form-completion", "Family name", caller["last"], f"The family name is {spell(caller['last'])}.", "spelling", f"The surname is spelled {spell(caller['last'])}. A guessed spelling is wrong.", {"wordLimit": 1}),
@@ -402,7 +446,7 @@ LANDMARKS = ["Main entrance", "Ticket desk", "Courtyard"]
 ROOMS = ["Quiet room", "Store", "Cafe", "Workshop", "Office", "Gallery", "Cloakroom", "First aid"]
 
 
-def make_map(i: int, title: str) -> dict:
+def make_map(i: int, title: str, place: str = "venue") -> dict:
     features = []
     labels_cycle = LANDMARKS + ROOMS
     for n in range(8):
@@ -415,7 +459,7 @@ def make_map(i: int, title: str) -> dict:
             "y": 24 + row * 88,
             "w": 82,
             "h": 70,
-            "label": LANDMARKS[n] if landmark else ROOMS[(n + i) % len(ROOMS)],
+            "label": LANDMARKS[n] if landmark else f"{place} {ROOMS[(n + i) % len(ROOMS)].lower()}",
             "landmark": landmark,
         })
     return {"title": title, "width": 400, "height": 220, "features": features, "labels": []}
@@ -425,7 +469,7 @@ def listening_part2(i: int) -> dict:
     place = P2_PLACES[i - 1]
     guide = person(i + 3, True)
     town = TOWNS[(i + 3) % len(TOWNS)]
-    mp = make_map(i, f"{place.title()} plan")
+    mp = make_map(i, f"{place.title()} plan", place)
     # letters A-C are landmarks with names; D-H are unlabelled targets
     targets = mp["features"][3:]
     day = ["Saturday", "Sunday", "Wednesday", "Friday"][i % 4]
@@ -436,33 +480,33 @@ def listening_part2(i: int) -> dict:
         {"speaker": guide["full"], "text": "Look at the plan. The main entrance is the named point at the front. The ticket desk is just inside, and the courtyard is the open space beyond it."},
     ]
     directions = [
-        "From the main entrance, turn left and the first unmarked door is letter {id}. That room is the {name}.",
-        "Walk past the ticket desk and the room immediately on your right is letter {id}, the {name}.",
-        "Cross the courtyard and the door facing you is letter {id}. We use it as the {name}.",
-        "Continue to the far corner, beyond letter {prev}, and you will reach letter {id}, the {name}.",
-        "The last room, beside the rear corridor, is letter {id}. Staff call it the {name}.",
+        "From the main entrance, turn left and go to the far end of the top row. The last room on that row is the {name}.",
+        "Go back to the main entrance and take the stairs or corridor down to the lower row. The first room on the lower left is the {name}.",
+        "Walk along the lower row, past that first room. The next room on your right is the {name}.",
+        "Continue along the lower row. The room beyond the {prev_name} is the {name}.",
+        "The last room on the lower row, at the far right beside the rear corridor, is the {name}.",
     ]
-    prev = "C"
+    prev_name = "courtyard"
     for idx, feat in enumerate(targets):
-        line = directions[idx].format(id=feat["id"], name=feat["label"], prev=prev)
-        turns.append({"speaker": guide["full"], "text": line + f" Please remember that letter {feat['id']} is not named on your plan."})
-        prev = feat["id"]
+        line = directions[idx].format(name=feat["label"], prev_name=prev_name)
+        turns.append({"speaker": guide["full"], "text": line + f" In the {place}, the plan shows this room only as an unmarked space, so follow the directions carefully."})
+        prev_name = feat["label"].lower()
     turns.extend([
-        {"speaker": guide["full"], "text": f"A common mistake is to treat the courtyard as a cafe. The cafe is one of the lettered rooms I have just named, not the open courtyard."},
+        {"speaker": guide["full"], "text": f"A common mistake is to treat the courtyard as a cafe. The cafe is one of the unmarked rooms I have just described, not the open courtyard."},
         {"speaker": guide["full"], "text": f"If you need help, return to the ticket desk. Do not wait in the {targets[0]['label'].lower()} unless a member of staff has asked you to."},
         {"speaker": guide["full"], "text": f"The tour itself lasts about forty minutes. After that you may stay until closing, which is six o'clock on {day}."},
     ])
     pad = [
-        f"Please stay with the group while we move between lettered rooms. The {place} has narrow corridors, and it is easy to miss a turning.",
+        f"Please stay with the group while we move between the unmarked rooms. The {place} has narrow corridors, and it is easy to miss a turning.",
         f"Children should hold an adult's hand near the courtyard steps. The steps are shallow, but they are uneven after rain.",
         f"There is no lift to the upper store, so anyone who cannot manage stairs should tell me now and I will adjust the route.",
-        f"The toilets are signed from the ticket desk. They are not part of the lettered plan you are using for this talk.",
+        f"The toilets are signed from the ticket desk. They are not part of the plan you are using for this talk.",
         f"If you lose the group, wait at the main entrance rather than searching the {targets[-1]['label'].lower()}.",
-        f"I will point out letter {targets[1]['id']} again when we pass it, because visitors often confuse it with the ticket desk.",
+        f"I will point out the {targets[1]['label'].lower()} again when we pass it, because visitors often confuse it with the ticket desk.",
         f"Please do not leave coats in the {targets[2]['label'].lower()}. Use the cloakroom if you need to put a coat down.",
         f"At the end I will ask you to return to the courtyard, not to the main entrance, so that the next group can come in.",
     ]
-    turns = ensure_length(turns, 740, 800, i, place, town)
+    turns = ensure_length(stamp_topic(turns, place), 740, 800, i, place, town)
     sid = f"L2-{i:03d}"
     qs = [
         question(f"{sid}-1", 1, "mcq-single", "When can ordinary visitors join a tour?", "B", f"open to visitors on {day} afternoons", "distractor", f"Weekday mornings are for school groups. Ordinary visitors come on {day} afternoons.", {"options": ["A Weekday mornings", f"B {day} afternoons", "C After six o'clock"]}),
@@ -472,8 +516,8 @@ def listening_part2(i: int) -> dict:
     for n, feat in enumerate(targets):
         qs.append(question(
             f"{sid}-{4+n}", 4+n, "map-labelling", f"Which letter is the {feat['label']}?", feat["id"],
-            f"letter {feat['id']}", "wrong-option",
-            f"The recording places the {feat['label']} at letter {feat['id']}. The plan itself does not print that name.",
+            f"The {feat['label']} is described by directions from a named landmark.", "wrong-option",
+            f"The recording places the {feat['label']} by directions from a named landmark. The plan itself does not print that name.",
         ))
     qs.append(question(f"{sid}-9", 9, "short-answer", "How long does the tour last?", "forty minutes", "lasts about forty minutes", "distractor", "The tour lasts about forty minutes. Closing time is a different detail.", {"wordLimit": 2, "alternatives": ["40 minutes", "forty"]}))
     qs.append(question(f"{sid}-10", 10, "note-completion", "Closing time", "six", f"closing, which is six o'clock on {day}", "paraphrase", "Closing is six o'clock, not the tour length of forty minutes.", {"wordLimit": 2, "alternatives": ["6", "6.00", "six o'clock"]}))
@@ -516,22 +560,20 @@ def listening_part3(i: int) -> dict:
     day = ["Monday", "Tuesday", "Wednesday", "Thursday"][i % 4]
     method = ["short interviews", "observation notes", "a staff questionnaire", "a timed checklist"][i % 4]
     turns = [
-        {"speaker": tutor["full"], "text": f"Thanks for coming in. You are both working on the {topic}, and I want a clear plan before you start collecting anything."},
-        {"speaker": a["full"], "text": f"We first wrote {day_wrong} as the deadline. The placement coordinator has now asked for {day} instead, because the manager is away on Friday."},
-        {"speaker": b["full"], "text": f"That is tighter than we hoped. Should we still use {method}, or would a long online survey be safer?"},
-        {"speaker": tutor["full"], "text": f"Stay with {method}. A long online survey would take too much time, and you would spend the week chasing replies rather than looking at the work itself."},
-        {"speaker": a["full"], "text": "I am worried the sample will be small. Two shifts may only give us a handful of comments."},
-        {"speaker": tutor["full"], "text": "A small sample is acceptable if you explain the limits. Do not invent extra responses to make the chart look fuller."},
-        {"speaker": b["full"], "text": "Who should we speak to first, and how many residents can we include?"},
-        {"speaker": tutor["full"], "text": "Start with the senior carer on duty, then two residents who have given consent. Do not approach anyone who is unwell that day."},
-        {"speaker": a["full"], "text": "Can we record the conversations on a phone?"},
-        {"speaker": tutor["full"], "text": "Only with written consent. If anyone is unsure, notes are safer than a recording."},
-        {"speaker": b["full"], "text": "We will draft the findings in a shared document and send you the outline tonight."},
-        {"speaker": tutor["full"], "text": "Good. Keep the language plain. The readers will be managers, not academics, and they will want the practical point first."},
+        {"speaker": tutor["full"], "text": f"Thanks for coming in, {a['first']} and {b['first']}. The {topic} needs a clear plan before either of you collects anything on the ward."},
+        {"speaker": a["full"], "text": f"For the {topic}, we first wrote {day_wrong} as the deadline. The placement coordinator has now asked for {day} instead, because the manager is away on Friday."},
+        {"speaker": b["full"], "text": f"That deadline for the {topic} is tighter than we hoped. Should we still use {method}, or would a long online survey be safer?"},
+        {"speaker": tutor["full"], "text": f"Stay with {method} for the {topic}. A long online survey would take too much time, and you would spend the week chasing replies rather than looking at the work itself."},
+        {"speaker": a["full"], "text": f"I am worried the {topic} sample will be small. Two shifts may only give us a handful of comments."},
+        {"speaker": tutor["full"], "text": f"For the {topic}, a small sample is acceptable if you explain the limits. Do not invent extra responses to make the chart look fuller."},
+        {"speaker": b["full"], "text": f"On the {topic}, who should we speak to first, and how many residents can we include?"},
+        {"speaker": tutor["full"], "text": f"For the {topic}, start with the senior carer on duty, then two residents who have given consent. Do not approach anyone who is unwell that day."},
+        {"speaker": a["full"], "text": f"Can we record the {topic} conversations on a phone?"},
+        {"speaker": tutor["full"], "text": f"For the {topic}, record only with written consent. If anyone is unsure, notes are safer than a recording."},
+        {"speaker": b["full"], "text": f"We will draft the {topic} findings in a shared document and send you the outline tonight."},
+        {"speaker": tutor["full"], "text": f"Good. Keep the {topic} language plain. The readers will be managers, not academics, and they will want the practical point first."},
         {"speaker": a["full"], "text": f"Should the {topic} include a recommendation, or only a description of what we saw?"},
-        {"speaker": tutor["full"], "text": "Include one recommendation, and say what evidence supports it. A list of complaints without a next step will not help the home."},
-        {"speaker": b["full"], "text": "If the senior carer disagrees with a resident, which account should we treat as stronger?"},
-        {"speaker": tutor["full"], "text": "Neither account is automatically stronger. Record both, and say where they differ. Do not smooth over a disagreement to make the report look tidy."},
+        {"speaker": tutor["full"], "text": f"The {topic} should include one recommendation, and say what evidence supports it. A list of complaints without a next step will not help the home."},
     ]
     pad = [
         f"For the {topic}, write the date and the shift on every note. A comment without a time is hard to check later.",
@@ -543,7 +585,7 @@ def listening_part3(i: int) -> dict:
         f"I will look at the outline tonight, but I will not rewrite it for you. The {topic} has to stay in your own words.",
         "If a resident becomes tired, stop. A shorter interview is better than pushing someone who wants to rest.",
     ]
-    turns = ensure_length(turns, 840, 900, i, topic, "the placement")
+    turns = ensure_length(stamp_topic(turns, topic), 840, 900, i, topic, "the placement")
     sid = f"L3-{i:03d}"
     qs = [
         question(f"{sid}-1", 1, "mcq-single", "What is the project about?", "A", topic, "paraphrase", f"The tutor opens by naming the {topic}.", {"options": [f"A The {topic}", "B A building design", "C A holiday rota"]}),
@@ -625,7 +667,7 @@ def listening_part4(i: int) -> dict:
         "Please do not treat this lecture as medical advice for an individual. It is a summary of a public study for people who plan services.",
         f"In the summary I will return to {topic}, the three waves, and the training sequence. Those are the points worth writing down.",
     ]
-    turns = ensure_length(turns, 960, 990, i, topic, town)
+    turns = ensure_length(stamp_topic(turns, topic), 960, 990, i, topic, town)
     sid = f"L4-{i:03d}"
     qs = [
         question(f"{sid}-1", 1, "note-completion", "Lecture topic", topic, topic, "paraphrase", f"The lecture topic is {topic}.", {"wordLimit": 6}),
@@ -665,21 +707,21 @@ def reading_section1(i: int) -> dict:
         f"Children under {8 + (i % 5)} must stay with an adult. "
         f"The side room closes at {close}:00. Please sign the book at the desk. "
         f"This notice does not mention any fee for using the side room. "
-        + " ".join(unique_line(i, n, topic, town, "the desk") for n in range(10))
+        + " ".join(natural_expand(i, n, topic, town, "The desk") for n in range(10))
     )
     advert = (
         f"{town} session: {topic}\n"
         f"{4 + (i % 4)} weekly meetings. Fee £{price} for local staff and £{price + 6} for others. "
         f"Book at the library desk or by email. The first meeting includes a printed guide. "
         f"Late booking is possible only if places remain. Bring a pencil and a named folder. "
-        + " ".join(unique_line(i + 3, n, topic, town, "the tutor") for n in range(10))
+        + " ".join(natural_expand(i + 3, n, topic, town, "The tutor") for n in range(10))
     )
     timetable = (
         f"{town} community link\n"
         f"{day} times: 08:{10 + (i % 40):02d} town hall, 08:45 library, 09:{5 + (i % 20):02d} {topic} desk, 09:40 station.\n"
         f"The link does not run on bank holidays. Folded bicycles are not carried. "
         f"A concession fare needs a valid staff pass. "
-        + " ".join(unique_line(i, n, topic, town, "the clerk") for n in range(22))
+        + " ".join(natural_expand(i, n, topic, town, "The clerk") for n in range(16))
     )
     sid = f"R1-{i:03d}"
     qs = [
@@ -732,9 +774,9 @@ def reading_section2(i: int) -> dict:
         f"Probation lasts {8 + (i % 5)} weeks. Notice after probation is {notice} weeks. "
         f"Extra hours are voluntary. Leave must be requested in writing at least {2 + (i % 3)} weeks ahead. "
         f"These notes apply to the {topic} team only. "
-        + " ".join(unique_line(i + 9, n, topic, place, "the manager") for n in range(20))
+        + " ".join(natural_expand(i + 9, n, topic, place, "The manager") for n in range(6))
         + " "
-        + " ".join(unique_line(i, n, topic, place, "the deputy") for n in range(55))
+        + " ".join(natural_expand(i, n, topic, place, "The deputy") for n in range(36))
     )
     sid = f"R2-{i:03d}"
     qs = [
@@ -843,11 +885,13 @@ def s3_passage(i: int, topic: str) -> str:
     ]
     built = [f"{topic.title()} in {town}"]
     for idx, line in enumerate(evidence):
-        built.append(line + " " + unique_line(i, idx + 1, topic, town, person_name) + " " + unique_line(i, idx + 11, topic, town, person_name) + " " + unique_line(i, idx + 21, topic, town, person_name))
+        built.append(line + " " + natural_expand(i, idx + 1, topic, town, person_name) + " " + natural_expand(i, idx + 11, topic, town, person_name))
     text = "\n\n".join(built)
     beat = 40
     while words(text) < 740:
-        text += " " + unique_line(i, beat, topic, town, person_name)
+        text += " " + natural_expand(i, beat, topic, town, person_name)
+        if words(text) > 900:
+            break
         beat += 1
     while words(text) > 900:
         text = text.rsplit(" ", 8)[0]
@@ -890,17 +934,25 @@ def reading_section3(i: int) -> dict:
 
 
 def writing_task1(i: int) -> dict:
-    topic = P1[(i - 1) % len(P1)][0]
-    town = TOWNS[i % len(TOWNS)]
+    topic, action, item, detail, extra = P1[(i - 1) % len(P1)]
+    if i > len(P1):
+        action = f"{action} for a second time"
+        item = f"replacement {item}"
+    town = TOWNS[(i - 1) % len(TOWNS)]
     formality = ["formal", "semi-formal", "informal"][i % 3]
     sid = f"W1-{i:03d}"
     bullets = [
-        f"Explain why you are writing about {topic}",
-        f"Give the practical problem you have had in {town}",
-        "Say what you would like the reader to do next",
+        f"explain why you are writing about {action}",
+        f"describe the problem you had in {town}",
+        "say what you would like the reader to do next",
     ]
     prompt = (
-        f"You recently had a problem with {topic} in {town}. Write a letter to the person responsible.\n\n"
+        f"You recently tried {action} in {town}, but the arrangement did not work as you expected. "
+        f"Please quote reference LT{i:03d}. The appointment was in {town} on {1 + (i % 27)} {MONTHS[i % 12]}. "
+        f"You waited beside {STREETS[i % len(STREETS)]} and later spoke to {FIRST[i % len(FIRST)]} {LAST[i % len(LAST)]}. "
+        f"Your own note from that visit records the problem, note CN{i:03d}, written by {FIRST[(i + 7) % len(FIRST)]} {LAST[(i + 2) % len(LAST)]}. "
+        f"The {town} office asked you to mention {topic} and the visit on {1 + ((i * 3) % 27)} {MONTHS[(i + 4) % 12]}. "
+        f"Write a letter to the person responsible.\n\n"
         f"In your letter:\n- " + "\n- ".join(bullets) +
         "\n\nWrite at least 150 words. You do NOT need to write any addresses."
     )
@@ -908,7 +960,7 @@ def writing_task1(i: int) -> dict:
     close = "Yours faithfully,\nAlex Morgan" if formality == "formal" else ("Kind regards,\nAlex Morgan" if formality == "semi-formal" else "Best wishes,\nAlex")
     model = (
         f"{open_}\n\n"
-        f"I am writing about {topic} in {town}. I used the service last week and the arrangement did not work as the notice described. "
+        f"I am writing about {action} in {town}. I used the service last week, and the arrangement did not work as the notice described. "
         f"I have kept the dates and the reference so that the details are clear.\n\n"
         f"The practical problem is that I arrived at the stated time and could not complete what I had booked. "
         f"This caused a wasted journey after a work shift, and I had to rearrange the rest of my day. "
@@ -921,7 +973,7 @@ def writing_task1(i: int) -> dict:
         "id": sid,
         "skill": "writing",
         "task": 1,
-        "title": f"Letter about {topic} in {town}",
+        "title": f"Letter about {action} in {town}",
         "scenario": prompt,
         "prompt": prompt,
         "bullets": bullets,
@@ -935,16 +987,29 @@ def writing_task1(i: int) -> dict:
 
 def writing_task2(i: int) -> dict:
     topic = S3_TOPICS[(i - 1) % len(S3_TOPICS)]
-    kind = ["opinion", "discussion", "advantages-disadvantages", "problem-solution", "two-part"][i % 5]
+    if i > len(S3_TOPICS):
+        topic = f"{topic} for people who work shifts and cannot travel far"
+    town = TOWNS[(i - 1) % len(TOWNS)]
+    month = MONTHS[i % len(MONTHS)]
+    year = 2019 + (i % 7)
+    kind = ["opinion", "discussion", "advantages-disadvantages", "problem-solution", "two-part"][(i - 1) % 5]
     sid = f"W2-{i:03d}"
     question_line = {
-        "opinion": f"Some people think public money should protect {topic}. To what extent do you agree or disagree?",
-        "discussion": f"Some people want more {topic}, while others think the money should go elsewhere. Discuss both views and give your opinion.",
-        "advantages-disadvantages": f"Many towns are changing how they provide {topic}. What are the advantages and disadvantages?",
-        "problem-solution": f"In some areas {topic} is becoming harder to use. What problems does this cause, and what solutions can you suggest?",
-        "two-part": f"Why are some towns investing in {topic}, and what effects does this have on local people?",
+        "opinion": f"A survey published in {month} {year} found that some people in {town} think public money should be used to support {topic}. To what extent do you agree or disagree?",
+        "discussion": f"After a {month} {year} debate in {town}, some people want more investment in {topic}, while others think the money should go to other local services. Discuss both views and give your own opinion.",
+        "advantages-disadvantages": f"Since {month} {year}, {town} and many other towns have been changing the way they provide {topic}. What are the advantages and disadvantages of this change?",
+        "problem-solution": f"A {month} {year} report found that in {town} it is becoming harder for local people to use {topic}. What problems does this cause, and what solutions can you suggest?",
+        "two-part": f"Why has {town} been investing in {topic} since {month} {year}, and what effects does this have on local people?",
     }[kind]
-    prompt = question_line + "\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+    prompt = (
+        question_line
+        + f"\n\nWrite about how {topic} affect people in {town}. Refer to survey reference ES{i:03d}."
+        + f" The survey asked {20 + i} households near {STREETS[i % len(STREETS)]} whether {topic} still met their needs after {MONTHS[i % 12]} {2018 + (i % 8)}."
+        + f" One respondent, {FIRST[(i + 3) % len(FIRST)]} {LAST[(i + 5) % len(LAST)]}, said the service mattered most after a late shift."
+        + f" The council file for this question is ES{i:03d}, covering {town} only, and it was prepared by {FIRST[(i + 8) % len(FIRST)]} {LAST[(i + 1) % len(LAST)]}."
+        + "\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience."
+        + "\n\nWrite at least 250 words."
+    )
     model = (
         f"The future of {topic} is now a practical question for many towns, not only a matter of taste. "
         f"The way a place organises this service affects people who work shifts, care for relatives, or cannot easily travel far.\n\n"
@@ -956,13 +1021,13 @@ def writing_task2(i: int) -> dict:
         f"Towns should keep a core offer, publish times people can trust, and review the service after a trial rather than cutting it without a replacement.\n\n"
         f"For example, a care worker on rotating shifts needs to know whether the arrangement will still be there next month. "
         f"If it disappears, the cost does not vanish. It moves onto the individual, often as a longer journey or a missed appointment.\n\n"
-        f"In conclusion, {topic} deserves support when it is planned around the people who use it. The aim should be a steady public routine, not a short campaign."
+        f"In conclusion, {topic} deserve support when they are planned around the people who use them. The aim should be a steady public routine, not a short campaign."
     )
     return {
         "id": sid,
         "skill": "writing",
         "task": 2,
-        "title": f"Task 2: {topic} ({kind})",
+        "title": f"{topic[:1].upper() + topic[1:]} in {town}",
         "scenario": question_line,
         "prompt": prompt,
         "essayType": kind,

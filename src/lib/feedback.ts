@@ -104,5 +104,5 @@ export function specificWhyWrong(question: Question, given: string): string {
   const distractorNote = optionHit
     ? ` You chose "${optionHit}", which the evidence does not support.`
     : "";
-  return `You wrote "${yours}". The correct answer is "${answer}". The evidence is: "${evidence}". Trap type: ${trap}.${distractorNote} ${question.explanation.whyWrong}`;
+  return `You wrote "${yours}". The correct answer is "${answer}". The evidence is: "${evidence}". This looks like a ${trap.replace(/-/g, " ")} error.${distractorNote} ${question.explanation.whyWrong}`;
 }

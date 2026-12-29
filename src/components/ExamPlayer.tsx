@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { catalog, loadDictionary, loadListening, loadReading, loadWriting } from "@/lib/catalog";
 import { saveResult } from "@/lib/results-store";
 import { evaluateWriting } from "@/lib/writing-eval";
+import { singleListeningSeconds } from "@/lib/listening-time";
 import { flattenQuestions, type LoadedExam } from "@/lib/exam-session";
 import { scaledBand, listeningBand, readingGtBand } from "@/lib/bands";
 import { markPaper } from "@/lib/marking";
@@ -36,7 +37,7 @@ async function loadExam(kind: string, id: string): Promise<LoadedExam> {
       scenarioIds: [set.id],
       questions: set.questions,
       listening: [set],
-      durationSeconds: 8 * 60,
+      durationSeconds: singleListeningSeconds(set.audioDurationSeconds ?? 8 * 60, "computer"),
       reviewSeconds: 2 * 60,
       transferSeconds: 10 * 60,
     };
@@ -147,6 +148,12 @@ export function ExamPlayer({
   useEffect(() => {
     loadExam(kind, id)
       .then((loaded) => {
+        if (loaded.kind === "listening" && loaded.listening?.[0]?.audioDurationSeconds) {
+          loaded = {
+            ...loaded,
+            durationSeconds: singleListeningSeconds(loaded.listening[0].audioDurationSeconds, progress.mode ?? "computer"),
+          };
+        }
         setExam(loaded);
         setRemaining(loaded.durationSeconds);
         const snap = progress.autosave[examKey];

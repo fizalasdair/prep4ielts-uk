@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { jaccard, shingles, wordCount } from "../src/lib/similarity";
-import type { Catalog, ListeningSet, ReadingSet } from "../src/lib/types";
+import type { Catalog, ListeningSet, ReadingSet, WritingPrompt } from "../src/lib/types";
 
 const root = join(process.cwd(), "public", "data");
 const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8")) as Catalog;
@@ -53,6 +53,23 @@ describe("content distinctness", () => {
     }
     expect(offenders).toEqual([]);
   }, 120000);
+
+  it("fails if any two Writing prompts are more than 60% similar", () => {
+    const items = readdirSync(join(root, "writing"))
+      .filter((file) => file.endsWith(".json"))
+      .map((file) => {
+        const item = JSON.parse(readFileSync(join(root, "writing", file), "utf8")) as WritingPrompt;
+        return { id: item.id, grams: shingles(item.prompt) };
+      });
+    const offenders: string[] = [];
+    for (let i = 0; i < items.length; i++) {
+      for (let j = i + 1; j < items.length; j++) {
+        const score = jaccard(items[i].grams, items[j].grams);
+        if (score > 0.6) offenders.push(`${items[i].id} ~ ${items[j].id} (${score.toFixed(3)})`);
+      }
+    }
+    expect(offenders).toEqual([]);
+  });
 
   it("keeps listening transcripts at realistic lengths", () => {
     const ranges: Record<number, [number, number]> = {

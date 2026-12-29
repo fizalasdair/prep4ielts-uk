@@ -31,15 +31,29 @@ export function saveResult(id: string, payload: StoredResult): void {
   const all = readAll();
   all[id] = payload;
   const ids = Object.keys(all);
-  if (ids.length > 120) {
-    ids.slice(0, ids.length - 120).forEach((old) => delete all[old]);
+  if (ids.length > 400) {
+    ids.slice(0, ids.length - 400).forEach((old) => delete all[old]);
   }
   try {
     window.localStorage.setItem(KEY, JSON.stringify(all));
   } catch {
-    const trimmed = Object.fromEntries(Object.entries(all).slice(-40));
-    window.localStorage.setItem(KEY, JSON.stringify(trimmed));
+    const compacted = Object.fromEntries(
+      Object.entries(all).map(([key, value]) => [
+        key,
+        { ...value, exam: { ...value.exam, listening: undefined, reading: undefined } },
+      ]),
+    );
+    window.localStorage.setItem(KEY, JSON.stringify(compacted));
   }
+}
+
+export function exportResults(): Record<string, StoredResult> {
+  return readAll();
+}
+
+export function importResults(results: Record<string, StoredResult> | undefined): void {
+  if (typeof window === "undefined" || !results) return;
+  window.localStorage.setItem(KEY, JSON.stringify(results));
 }
 
 export function loadResult(id: string): StoredResult | null {

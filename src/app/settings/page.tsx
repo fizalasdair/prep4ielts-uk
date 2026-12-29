@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { exportProgress, importProgress, setMode } from "@/lib/progress";
+import { exportResults, importResults } from "@/lib/results-store";
+import type { StoredResult } from "@/lib/results-store";
 
 export default function SettingsPage() {
   const { progress, setProgress, ready } = useProgress();
@@ -10,7 +12,7 @@ export default function SettingsPage() {
   if (!ready) return <p className="p-6">Loading…</p>;
 
   function download() {
-    const blob = new Blob([exportProgress(progress)], { type: "application/json" });
+    const blob = new Blob([exportProgress(progress, exportResults())], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
@@ -88,6 +90,7 @@ export default function SettingsPage() {
               try {
                 const text = await file.text();
                 const next = importProgress(text);
+                importResults(next.results as Record<string, StoredResult> | undefined);
                 setProgress(() => next);
                 setMessage("Progress imported.");
               } catch {
