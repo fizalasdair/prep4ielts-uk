@@ -21,8 +21,10 @@ Live counts are also shown on `/stats`. All scenarios are original and are not c
 ## Features
 
 - Computer-delivered and paper-based modes
-- Listening audio in the browser with the Web Speech API (en-GB voices when available)
-- Exam mode plays audio once; practice mode allows replay and the transcript
+- Listening audio is served as static MP3 files with British neural voices, different speakers, and reading-time pauses
+- Exam mode plays each recording once with no pause or seek; Listening practice mode shows full audio controls and replay
+- Web Speech remains only as a fallback if an audio file fails to load
+- Reading practice mode is untimed and lets you check an answer against the evidence
 - GT Reading and Listening band conversion
 - Detailed feedback for every wrong answer
 - Writing checks, estimated criterion bands, model answers and an optional local API key
@@ -59,7 +61,7 @@ No environment variables are required.
 
 ## Limitations
 
-- Listening audio uses the device speech engine. Voice quality depends on the browser and installed en-GB voices.
+- Listening recordings are generated MP3 files. If a file fails to load, the site falls back to the browser speech engine.
 - Writing bands are automated estimates, not official IELTS scores.
 - Optional AI comments need a key stored only in the browser. Some providers block client-side requests.
 - Full mock Listening concatenates four original part recordings rather than a studio master tape.

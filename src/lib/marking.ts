@@ -1,3 +1,4 @@
+import { specificWhyWrong } from "./feedback";
 import type { MarkedQuestion, Question, TrapType } from "./types";
 
 const NUMBER_WORDS: Record<string, string> = {
@@ -198,7 +199,7 @@ export function diagnoseWrong(question: Question, given: string): {
     };
   }
   return {
-    reason: question.explanation.whyWrong,
+    reason: specificWhyWrong(question, given),
     trap: question.explanation.trap,
   };
 }

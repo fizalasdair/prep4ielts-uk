@@ -33,13 +33,17 @@ function PracticeInner() {
         {items.length} scenarios. Unused items are offered first.
         {skill === "listening"
           ? " Practice mode allows replay and the transcript."
-          : " Untick practice mode if you want exam conditions."}
+          : skill === "reading"
+            ? " Practice mode is untimed and lets you check each answer with the evidence."
+            : " Untick practice mode if you want exam conditions."}
       </p>
       <label className="mt-4 flex items-center gap-2 text-sm">
         <input type="checkbox" checked={practice} onChange={(e) => setPractice(e.target.checked)} />
         {skill === "listening"
           ? "Practice mode (replay and transcript). Untick for exam conditions."
-          : "Practice mode. Untick for exam conditions."}
+          : skill === "reading"
+            ? "Practice mode (untimed, with answer checks). Untick for exam conditions."
+            : "Practice mode. Untick for exam conditions."}
       </label>
       <ul className="mt-4 divide-y rounded-xl bg-white shadow-sm">
         {items.map((item) => {

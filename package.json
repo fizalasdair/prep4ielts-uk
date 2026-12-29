@@ -10,7 +10,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
-    "generate": "tsx scripts/generate-bank.ts",
+    "generate": "python3 scripts/generate_bank.py",
+    "generate:audio": "python3 scripts/generate_audio.py",
     "validate": "tsx scripts/validate-bank.ts"
   },
   "dependencies": {
@@ -25,6 +26,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "playwright": "^1.66.1",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.16",
     "typescript": "^5",

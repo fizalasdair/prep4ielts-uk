@@ -9,6 +9,7 @@ import { evaluateWriting, SELF_ASSESSMENT } from "@/lib/writing-eval";
 import type { LoadedExam } from "@/lib/exam-session";
 import type { MarkedQuestion, TestMode } from "@/lib/types";
 import { useProgress } from "@/components/ProgressProvider";
+import { loadResult } from "@/lib/results-store";
 
 interface ResultPayload {
   exam: LoadedExam;
@@ -31,10 +32,10 @@ export default function ResultsPage() {
   const [aiError, setAiError] = useState<string>("");
   const raw = useSyncExternalStore(
     () => () => undefined,
-    () => sessionStorage.getItem(`result-${params.id}`),
+    () => sessionStorage.getItem(`result-${params.id}`) ?? JSON.stringify(loadResult(params.id)),
     () => null,
   );
-  const payload = raw ? (JSON.parse(raw) as ResultPayload) : null;
+  const payload = raw && raw !== "null" ? (JSON.parse(raw) as ResultPayload) : null;
 
   useEffect(() => {
     loadDictionary()

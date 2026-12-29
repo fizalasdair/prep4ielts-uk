@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useSyncExternalStore } from "react";
 import { BandChart, WeaknessChart } from "@/components/BandChart";
 import { useProgress } from "@/components/ProgressProvider";
 import { catalog } from "@/lib/catalog";
@@ -9,6 +10,16 @@ import { TARGET } from "@/lib/bands";
 
 export default function DashboardPage() {
   const { progress, ready } = useProgress();
+  const daysLeft = useSyncExternalStore(
+    () => () => undefined,
+    () => {
+      const now = new Date();
+      const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+      const exam = Date.UTC(2027, 1, 6);
+      return Math.round((exam - today) / 86400000);
+    },
+    () => 0,
+  );
   if (!ready) return <p className="p-6">Loading progress…</p>;
   if (!progress.mode) {
     return (
@@ -24,16 +35,17 @@ export default function DashboardPage() {
   const nextL = nextUnusedId(catalog.listening.map((x) => x.id), progress.usedScenarioIds);
   const nextR = nextUnusedId(catalog.reading.map((x) => x.id), progress.usedScenarioIds);
   const nextW = nextUnusedId(catalog.writing.map((x) => x.id), progress.usedScenarioIds);
-  const daysLeft = Math.ceil(
-    (new Date(`${TARGET.examDate}T00:00:00Z`).getTime() - new Date("2026-12-29T00:00:00Z").getTime()) /
-      86400000,
-  );
-
   return (
     <main className="mx-auto max-w-6xl px-4 py-8">
       <h1 className="font-serif text-3xl">Dashboard</h1>
       <p className="mt-1 text-slate-600">
-        {daysLeft} days until 6 February 2027 · target {TARGET.overall.toFixed(1)} · streak {progress.streak.current} (best {progress.streak.best})
+        {daysLeft > 1
+          ? `${daysLeft} days until 6 February 2027`
+          : daysLeft === 1
+            ? "1 day until 6 February 2027"
+            : daysLeft === 0
+              ? "Today is the test: 6 February 2027"
+              : "The 6 February 2027 test date has passed"} · target {TARGET.overall.toFixed(1)} · streak {progress.streak.current} (best {progress.streak.best})
       </p>
       <div className="mt-6 grid gap-4 md:grid-cols-3">
         <Link href={`/exam/listening/${nextL.id}`} className="rounded-xl bg-white p-4 shadow-sm">

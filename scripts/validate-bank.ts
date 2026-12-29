@@ -31,6 +31,10 @@ assert(writingFiles.length === catalog.counts.writing, "Writing file count misma
 for (const f of listeningFiles) {
   const s = JSON.parse(readFileSync(join(root, "listening", f), "utf8")) as ListeningSet;
   assert(s.transcript.length > 0, `${s.id} missing transcript`);
+  const transcriptWords = s.transcript.map((turn) => turn.text).join(" ").split(/\s+/).length;
+  const ranges: Record<number, [number, number]> = { 1: [500, 700], 2: [600, 800], 3: [700, 900], 4: [800, 1000] };
+  const [minWords, maxWords] = ranges[s.part];
+  assert(transcriptWords >= minWords && transcriptWords <= maxWords, `${s.id} transcript length ${transcriptWords}`);
   assert(s.questions.length >= 10, `${s.id} needs 10 questions`);
   s.questions.forEach((q) => checkQuestion(q, s.id));
 }

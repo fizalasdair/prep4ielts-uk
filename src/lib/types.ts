@@ -83,6 +83,7 @@ export interface MapFeature {
   r?: number;
   d?: string;
   label?: string;
+  landmark?: boolean;
 }
 
 export interface SvgMap {
@@ -104,6 +105,7 @@ export interface ListeningSet {
   questions: Question[];
   map?: SvgMap;
   instructions: string;
+  audio?: string;
 }
 
 export interface ReadingText {
