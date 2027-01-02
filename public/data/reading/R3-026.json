@@ -1,1 +1,276 @@
-{"id": "R3-026", "skill": "reading", "section": 3, "title": "Quiet Carriages in local life", "scenario": "A long passage about quiet carriages.", "texts": [{"id": "R3-026-P", "title": "Quiet Carriages in local life", "kind": "passage", "body": "Quiet Carriages in Leicester\n\nA\nIn 1993, local people began keeping notes on quiet carriages in Leicester. Chloe Brennan asked Mei Ahmed to bring a list of questions and to read the Leicester notice before asking about quiet carriages. The note for this visit also mentions Market Square and booking reference BK2601. Chloe Brennan wrote that Ryan Shah can leave a short covering note at the room at the end of the corridor any time before 14.45 on Tuesday. The note for this visit also mentions Market Square and booking reference BK2611.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. The Leicester team keeps spare copies of a recent utility bill at the desk nearest the window in case a quiet carriages booking changes. The note for this visit also mentions Quay Side and booking reference BK2602. The March note for Ibrahim Patel says the appointment in Leicester moved to 15.10, beside the side entrance. The note for this visit also mentions Quay Side and booking reference BK2612.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. If a signed consent slip is missing, Chloe Brennan explained, the Leicester desk can discuss quiet carriages but cannot finish the booking for Lucy Walsh. The note for this visit also mentions Forge Lane and booking reference BK2603. Chloe Brennan confirmed that Ben Okafor should carry a passport photograph when asking about the quiet carriages arrangements in Leicester. The note for this visit also mentions Forge Lane and booking reference BK2613.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that quiet carriages caused that skill. Chloe Brennan mentioned a Monday queue at the side entrance, usually worst just before 15.10, when Oliver Mensah and other visitors arrive together. The note for this visit also mentions King Street and booking reference BK2604. Chloe Brennan added that Amelia Hughes should bring the booking reference before 8.40 on Friday. The note for this visit also mentions King Street and booking reference BK2614.\n\nE\nPolicy writers must decide whether quiet carriages is ordinary infrastructure for Leicester. For the quiet carriages visit in Leicester, Chloe Brennan recommended that Jamal Clarke arrive with a contact number and wait at the first-floor desk. The note for this visit also mentions Mill Lane and booking reference BK2605. Priya Khan can leave a named folder at the noticeboard by reception when arriving early for the quiet carriages visit in Leicester. The note for this visit also mentions Mill Lane and booking reference BK2615.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Chloe Brennan said the 8.40 slot on Wednesday is kept for Noah Begum, who already sent the staff pass to the Leicester office. The note for this visit also mentions Harbour Road and booking reference BK2606. On Monday in November, Chloe Brennan said, Hannah Nowak should arrive at 10.05 and wait at the small office behind the counter. The note for this visit also mentions Harbour Road and booking reference BK2616.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Chloe Brennan reminded everyone that Callum Fraser's papers should include a proof of address, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK2607. Chloe Brennan asked Sofia Campbell to bring a list of questions and to read the Leicester notice before asking about quiet carriages. The note for this visit also mentions Station Approach and booking reference BK2617. Chloe Brennan pointed out that the small office behind the counter closes at 10.05 on Monday, so later questions from Chloe Mensah go to the main desk. The note for this visit also mentions Oak Crescent and booking reference BK2640. Before the January visit in Leicester, Chloe Brennan asked for a spare set of keys to be checked against the booking in Mei Clarke's name. The note for this visit also mentions Market Square and booking reference BK2641. Fatima Begum telephoned the Leicester office in March and was told to wait at the desk nearest the window. The note for this visit also mentions Quay Side and booking reference BK2642."}], "questions": [{"id": "R3-026-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-026-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-026-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-026-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-026-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-026-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-026-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-026-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-026-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-026-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-026-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-026-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-026-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1993", "explanation": {"evidence": "In 1993", "trap": "distractor", "whyWrong": "The notes began in 1993.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1993", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1993."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-026",
+  "skill": "reading",
+  "section": 3,
+  "title": "Quiet Carriages in local life",
+  "scenario": "A long passage about quiet carriages.",
+  "texts": [
+    {
+      "id": "R3-026-P",
+      "title": "Quiet carriages and the unwritten rules of a shared train",
+      "kind": "passage",
+      "body": "Quiet carriages and the unwritten rules of a shared train\n\nA\nFor most of the railway age, a British carriage was a noisy shared room: conversation, rustling papers, and later the first mobile phones. Operators began marking some coaches as quiet zones in the early 2000s, after commuters complained that calls and loud music made a long journey feel like a waiting room. In 2004 a regional operator on routes into Leeds marked one carriage on selected peak trains and asked passengers to keep phones on silent. The first signs were small. The announcements were easy to miss, and after one winter of complaints from both sides the operator nearly dropped the experiment.\n\nB\nThe quiet coach survived because regular commuters began choosing it on purpose, and because conductors started walking through to remind people of the rule without issuing a formal warning. A leaflet in the ticket hall produced almost no change in behaviour. Interviews carried out later found that many quiet-coach users had first learned which carriage was marked from a colleague or a fellow passenger. The operator website was rarely mentioned. That pattern does not prove that workplace talk caused the later rise in use. It does show that a quiet rule can remain invisible if the sign is small and the announcement is lost in station noise.\n\nC\nWhen the operator reviewed the scheme, managers asked for the number of marked coaches, the count of complaints and the cost of extra signs. Those figures were easy to collect. They could not capture the relief of a passenger who needed to read, or the decision to stand rather than sit in a loud coach. A customer manager later wrote that the review rewarded counted complaints, while a calm journey was hard to score. The discomfort of asking a stranger to end a call was real, yet the complaint log recorded only the cases that reached a member of staff.\n\nD\nCritics sometimes argue that quiet carriages police ordinary conversation and that trains should accept the noise of modern life. Regular users reject that view. For them a quiet coach is ordinary railway equipment. It lets someone work, rest or simply sit without a soundtrack of other people's calls. Later reviews refused a flattering account of the first years. Some signs were hidden behind luggage racks, announcements were inconsistent, and a few passengers treated the coach as a place to whisper complaints about everyone else. The reviewers did not call for quiet coaches to be scrapped. They asked for clearer signs, consistent announcements and staff who would explain the rule without turning every journey into a dispute.\n\nE\nA 2017 survey of regular quiet-coach users on three northern routes found that many could name which trains usually had a marked carriage and where it sat in the formation. Travellers who used the marked coach only now and then rarely recalled the same details. The authors were careful: the result does not prove that quiet coaches caused that knowledge. People who already travelled those trains daily may simply have noticed the signs. Even so, the survey challenged the idea that a quiet carriage is a luxury for a few sensitive passengers. Users were building a mental map of the train, organised around carriage letters, peak crowding and places where a call would draw a stare.\n\nF\nNot every expansion worked. Two schemes marked several coaches on every train and promised silence from the first station, then struggled to brief agency staff when conductor numbers fell. The projects that lasted marked one coach, kept the same position in the formation for several years, and made an announcement that passengers believed would be repeated. Grand campaigns photographed well in a timetable booklet. The quieter coaches were the ones still respected five winters later.\n\nG\nOperators now have to decide whether quiet carriages are a courtesy or ordinary railway infrastructure. A clear sign, a repeated announcement and a conductor who walks the coach can help. Users in the Leeds interviews still wanted a member of staff they could ask about the rule without starting an argument with another passenger. A conductor who explained the quiet coach at the door was mentioned more often than a reporting app. The writers concluded that a shared train works best when quiet is treated as a published rule, rather than as a private hope that everyone else will guess.\n\nA quiet carriage does not need a new logo. It needs a sign that remains in the same place long enough for passengers to trust it, a conductor who can explain the rule, and an operator willing to keep the coach marked when the first winter looks messy. Operators that treat quiet coaches as a short trial often drop them just as commuters start to plan journeys around them. Operators that treat them as ordinary train furniture give passengers time to choose the coach that matches the journey they actually need."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-026-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why phones improve concentration",
+        "iii A fragile first quiet-coach trial",
+        "iv When counted complaints hid a calm journey",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest coaches that stayed respected",
+        "viii Mapping which trains had a marked carriage",
+        "ix How users actually learned which carriage was marked"
+      ],
+      "explanation": {
+        "evidence": "after one winter of complaints from both sides the operator nearly dropped the experiment",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the Leeds quiet-coach trial.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word carriage.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-026-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why phones improve concentration",
+        "iii A fragile first quiet-coach trial",
+        "iv When counted complaints hid a calm journey",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest coaches that stayed respected",
+        "viii Mapping which trains had a marked carriage",
+        "ix How users actually learned which carriage was marked"
+      ],
+      "explanation": {
+        "evidence": "many quiet-coach users had first learned which carriage was marked from a colleague or a fellow passenger",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about how users found the marked carriage.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-026-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why phones improve concentration",
+        "iii A fragile first quiet-coach trial",
+        "iv When counted complaints hid a calm journey",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest coaches that stayed respected",
+        "viii Mapping which trains had a marked carriage",
+        "ix How users actually learned which carriage was marked"
+      ],
+      "explanation": {
+        "evidence": "the review rewarded counted complaints, while a calm journey was hard to score",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the review missed a calm journey.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not pick a heading about scrapping; the operator was reviewing the scheme.",
+        "tip": "Counted complaints versus a calm journey is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-026-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why phones improve concentration",
+        "iii A fragile first quiet-coach trial",
+        "iv When counted complaints hid a calm journey",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest coaches that stayed respected",
+        "viii Mapping which trains had a marked carriage",
+        "ix How users actually learned which carriage was marked"
+      ],
+      "explanation": {
+        "evidence": "Later reviews refused a flattering account of the first years.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a flattering story and lists early faults.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose a scrapping heading; the reviewers did not call for quiet coaches to be scrapped.",
+        "tip": "Refusing flattery is not the same as declaring quiet coaches finished."
+      }
+    },
+    {
+      "id": "R3-026-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why phones improve concentration",
+        "iii A fragile first quiet-coach trial",
+        "iv When counted complaints hid a calm journey",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest coaches that stayed respected",
+        "viii Mapping which trains had a marked carriage",
+        "ix How users actually learned which carriage was marked"
+      ],
+      "explanation": {
+        "evidence": "The quieter coaches were the ones still respected five winters later.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed multi-coach schemes with modest coaches that lasted.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose 'why every later expansion failed'; some projects lasted.",
+        "tip": "A heading that says every expansion failed is too strong."
+      }
+    },
+    {
+      "id": "R3-026-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a calm journey was easy to score in the operator review.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a calm journey was hard to score",
+        "trap": "paraphrase",
+        "whyWrong": "The customer manager said a calm journey was hard to score.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-026-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the first quiet-coach signs were large and easy to see.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The first signs were small.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the first signs were small.",
+        "improve": "Look at paragraph A for the condition of the early signs.",
+        "avoid": "Do not confuse later requests for clearer signs with a claim that the first signs were already large.",
+        "tip": "A description of small signs contradicts large and easy to see."
+      }
+    },
+    {
+      "id": "R3-026-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks mobile phones should be banned on every carriage.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "asked passengers to keep phones on silent",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage says phones should be silent in the quiet coach, but it never says phones should be banned on every carriage.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a silent-phone rule as a ban on every carriage.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-026-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a clear sign can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A clear sign, a repeated announcement and a conductor who walks the coach can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a clear sign can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-026-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Leeds interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A flattering account of the first years",
+        "B A member of staff they could ask about the rule without starting an argument with another passenger",
+        "C Silence promised from the first station on every coach"
+      ],
+      "explanation": {
+        "evidence": "Users in the Leeds interviews still wanted a member of staff they could ask about the rule without starting an argument with another passenger.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted a member of staff to ask about the quiet rule.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the flattering-account option; later reviews refused a flattering account of the first years.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-026-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects made an announcement that passengers ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "made an announcement that passengers believed would be repeated",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says passengers believed the announcement would be repeated.",
+        "improve": "Find the sentence that matches the summary.",
+        "avoid": "Do not write modest, which is not the missing word in this summary.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-026-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two schemes later struggled to ______.",
+      "answer": "brief agency staff",
+      "wordLimit": 3,
+      "explanation": {
+        "evidence": "then struggled to brief agency staff when conductor numbers fell",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to brief agency staff.",
+        "improve": "Find the sentence that matches the summary.",
+        "avoid": "Do not write conductor numbers, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the three-word limit."
+      }
+    },
+    {
+      "id": "R3-026-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a regional operator mark one carriage on selected peak trains into Leeds?",
+      "answer": "2004",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "In 2004 a regional operator on routes into Leeds marked one carriage",
+        "trap": "distractor",
+        "whyWrong": "The Leeds quiet coach was marked in 2004. The 2017 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

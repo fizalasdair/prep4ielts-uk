@@ -1,1 +1,276 @@
-{"id": "R3-022", "skill": "reading", "section": 3, "title": "Food Labelling in local life", "scenario": "A long passage about food labelling.", "texts": [{"id": "R3-022-P", "title": "Food Labelling in local life", "kind": "passage", "body": "Food Labelling in Cardiff\n\nA\nIn 2014, local people began keeping notes on food labelling in Cardiff. Hannah Nowak confirmed that Sofia Fraser should carry a contact number when asking about the food labelling arrangements in Cardiff. The note for this visit also mentions Station Approach and booking reference BK2201. Hannah Nowak reminded everyone that Callum Campbell's papers should include a named folder, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK2211.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Hannah Nowak added that Grace Duffy should bring the staff pass before 8.40 on Monday. The note for this visit also mentions Victoria Avenue and booking reference BK2202. Hannah Nowak pointed out that the side entrance closes at 10.05 on Friday, so later questions from Hassan Silva go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK2212.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Aisha Iqbal can leave a proof of address at the room at the end of the corridor when arriving early for the food labelling visit in Cardiff. The note for this visit also mentions Church Path and booking reference BK2203. Before the January visit in Cardiff, Hannah Nowak asked for a list of questions to be checked against the booking in Leo Ahmed's name. The note for this visit also mentions Church Path and booking reference BK2213.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that food labelling caused that skill. On Wednesday in July, Hannah Nowak said, Chloe Owens should arrive at 10.05 and wait at the side entrance. The note for this visit also mentions Oak Crescent and booking reference BK2204. Daniel Brennan telephoned the Cardiff office in March and was told to wait at the quiet waiting area. The note for this visit also mentions Oak Crescent and booking reference BK2214.\n\nE\nPolicy writers must decide whether food labelling is ordinary infrastructure for Cardiff. Hannah Nowak asked Mei Shah to bring a spare set of keys and to read the Cardiff notice before asking about food labelling. The note for this visit also mentions Market Square and booking reference BK2205. Hannah Nowak wrote that Ryan Walsh can leave a signed consent slip at the noticeboard by reception any time before 14.45 on Tuesday. The note for this visit also mentions Market Square and booking reference BK2215.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. The Cardiff team keeps spare copies of the concession letter at the quiet waiting area in case a food labelling booking changes. The note for this visit also mentions Quay Side and booking reference BK2206. The July note for Ibrahim Mensah says the appointment in Cardiff moved to 15.10, beside the small office behind the counter. The note for this visit also mentions Quay Side and booking reference BK2216.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. If a short covering note is missing, Hannah Nowak explained, the Cardiff desk can discuss food labelling but cannot finish the booking for Lucy Okafor. The note for this visit also mentions Forge Lane and booking reference BK2207. Hannah Nowak confirmed that Ben Clarke should carry a contact number when asking about the food labelling arrangements in Cardiff. The note for this visit also mentions Forge Lane and booking reference BK2217. Hannah Nowak mentioned a Wednesday queue at the small office behind the counter, usually worst just before 15.10, when Hannah Owens and other visitors arrive together. The note for this visit also mentions Harbour Road and booking reference BK2240. For the food labelling visit in Cardiff, Hannah Nowak recommended that Sofia Shah arrive with a passport photograph and wait at the covered bay outside. The note for this visit also mentions Station Approach and booking reference BK2241. Hannah Nowak said the 8.40 slot on Friday is kept for Grace Patel, who already sent the booking reference to the Cardiff office. The note for this visit also mentions Victoria Avenue and booking reference BK2242. Hannah Nowak reminded everyone that Aisha Okafor's papers should include a named folder, dated and easy to read. The note for this visit also mentions Church Path and booking reference BK2243."}], "questions": [{"id": "R3-022-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-022-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-022-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-022-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-022-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-022-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-022-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-022-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-022-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-022-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-022-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-022-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-022-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2014", "explanation": {"evidence": "In 2014", "trap": "distractor", "whyWrong": "The notes began in 2014.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2014", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2014."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-022",
+  "skill": "reading",
+  "section": 3,
+  "title": "Food Labelling in local life",
+  "scenario": "A long passage about food labelling.",
+  "texts": [
+    {
+      "id": "R3-022-P",
+      "title": "Food labels and the small print that decides a meal",
+      "kind": "passage",
+      "body": "Food labels and the small print that decides a meal\n\nA\nA British packet used to be judged mainly by the picture on the front. Shoppers compared prices, squeezed fruit and trusted a familiar brand. The ingredient list was present, yet it was often set in type so small that older customers asked a relative to read it later at home. Allergen information was uneven. Some bakeries named nuts in bold; others printed nothing a parent could use at the stall. In York, volunteers opened a food-advice table in the covered market in March 2016 after several families said they could not tell whether a bun contained sesame. The table ran on Tuesday and Saturday mornings, relied on a borrowed magnifying glass, and after one quiet winter the market trustees nearly packed it away.\n\nB\nThe table survived because stallholders began walking puzzled customers across the aisle, and because a local radio slot explained three phrases that appear on British packets. A council leaflet left beside the market scales produced almost no questions. Interviews carried out the following year found that most regular visitors had first heard of the table from a school nurse or a neighbour. The trading-standards website was rarely mentioned. That pattern does not prove that local talk caused the later rise in enquiries. It does show that a useful desk can sit beside the cheese stall and still remain unknown to anyone who never stops there.\n\nC\nWhen the volunteers asked for a second year of hall space, the market office wanted a count of enquiries, the hours staffed and the cost of printed guides. Those totals were simple to enter. They could not record the relief of a parent who finally understood a may-contain line, or the moment an older shopper read a use-by date without help. A coordinator later wrote that the office rewarded counted visits, while a clearer shopping choice was hard to put in a box.\n\nD\nSome commentators argue that extra labels confuse people and that shoppers should simply know what they eat. Regular users of the York table reject that view. For them a readable label is ordinary shopping information, sitting beside the price and the weight. Later reviews refused a tidy story of the opening months. Some guides used technical names, the lamp over the table was weak, and a few bakery packets still carried no allergen line. The reviewers did not call for the table to close. They asked for larger type, a brighter lamp and a short card listing the fourteen allergens that must appear on prepacked food in the United Kingdom.\n\nE\nA 2021 survey of regular table users in three northern market towns found that many could explain the difference between a use-by date and a best-before date without looking at a card. Occasional visitors struggled with the same distinction. The authors were careful: the result does not prove that the table caused that skill. People who already read labels closely may simply have been more likely to stop. Even so, the survey challenged the idea that food labelling is only a legal duty for factories. Shoppers were learning which warnings mattered in their own kitchen, and which claims on the front of a packet were mainly sales language. The same year, new rules required a full ingredient list, with allergens emphasised, on sandwiches and salads packed where they were sold.\n\nF\nNot every later scheme worked. Two supermarket trials placed screens beside checkouts and promised personal allergen alerts, then failed to keep the screens current when recipes changed. The projects that lasted were smaller. They kept the same market table for several years, printed guides in plain English, and asked stallholders to rewrite a handwritten allergen card when a morning recipe changed. Grand launches photographed well in the local paper. The quieter tables were the ones still answering questions five winters later.\n\nG\nMarket managers and councils now have to decide whether label advice is a specialist clinic or ordinary local infrastructure. Larger type, a Saturday morning hour and a table near the entrance can help. Users in the York interviews still wanted a person they could ask about a packet without arranging a formal meeting. A volunteer with a magnifying glass was mentioned more often than a scanning app. The writers concluded that everyday shopping works best when labels are treated as public information, rather than as a puzzle reserved for specialists.\n\nA food-advice table does not need a branded kiosk. It needs a place that remains in the same hall long enough for shoppers to trust the guides, a volunteer who can explain a use-by date, and trustees willing to keep the table open when the first winter looks quiet. Towns that treat label advice as a short trial often close it just as parents start to depend on Saturday mornings. Towns that treat it as ordinary market help give shoppers time to choose a loaf or a ready meal without guessing at the small print."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-022-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about scanning apps",
+        "ii Why brands improve memory",
+        "iii A fragile first market table",
+        "iv When counted visits hid shopping choices",
+        "v Why every later scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Smaller tables that kept answering questions",
+        "viii Learning the difference between two kinds of date",
+        "ix How visitors actually heard about the table"
+      ],
+      "explanation": {
+        "evidence": "after one quiet winter the market trustees nearly packed it away",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the York food-advice table.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word packet.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-022-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about scanning apps",
+        "ii Why brands improve memory",
+        "iii A fragile first market table",
+        "iv When counted visits hid shopping choices",
+        "v Why every later scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Smaller tables that kept answering questions",
+        "viii Learning the difference between two kinds of date",
+        "ix How visitors actually heard about the table"
+      ],
+      "explanation": {
+        "evidence": "most regular visitors had first heard of the table from a school nurse or a neighbour",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about how people found the table.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-022-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about scanning apps",
+        "ii Why brands improve memory",
+        "iii A fragile first market table",
+        "iv When counted visits hid shopping choices",
+        "v Why every later scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Smaller tables that kept answering questions",
+        "viii Learning the difference between two kinds of date",
+        "ix How visitors actually heard about the table"
+      ],
+      "explanation": {
+        "evidence": "the office rewarded counted visits, while a clearer shopping choice was hard to put in a box",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the market office missed clearer shopping choices.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not pick a heading about closure; the volunteers were asking for a second year.",
+        "tip": "Counted visits versus a clearer shopping choice is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-022-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about scanning apps",
+        "ii Why brands improve memory",
+        "iii A fragile first market table",
+        "iv When counted visits hid shopping choices",
+        "v Why every later scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Smaller tables that kept answering questions",
+        "viii Learning the difference between two kinds of date",
+        "ix How visitors actually heard about the table"
+      ],
+      "explanation": {
+        "evidence": "Later reviews refused a tidy story of the opening months.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a tidy story and lists early faults.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose a closure heading; the reviewers did not call for the table to close.",
+        "tip": "Refusing a tidy story is not the same as declaring the table finished."
+      }
+    },
+    {
+      "id": "R3-022-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about scanning apps",
+        "ii Why brands improve memory",
+        "iii A fragile first market table",
+        "iv When counted visits hid shopping choices",
+        "v Why every later scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Smaller tables that kept answering questions",
+        "viii Learning the difference between two kinds of date",
+        "ix How visitors actually heard about the table"
+      ],
+      "explanation": {
+        "evidence": "The projects that lasted were smaller.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed supermarket screens with smaller tables that lasted.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose 'why every later scheme failed'; some projects lasted.",
+        "tip": "A heading that says every scheme failed is too strong."
+      }
+    },
+    {
+      "id": "R3-022-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a clearer shopping choice was easy to record on the market office form.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a clearer shopping choice was hard to put in a box",
+        "trap": "paraphrase",
+        "whyWrong": "The coordinator said a clearer shopping choice was hard to put in a box.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-022-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the lamp over the table was bright in the opening months.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the lamp over the table was weak",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the lamp over the table was weak.",
+        "improve": "Look at paragraph D for the condition of the early table.",
+        "avoid": "Do not confuse later requests for a brighter lamp with a claim that the lamp was already bright.",
+        "tip": "A description of a weak lamp contradicts bright."
+      }
+    },
+    {
+      "id": "R3-022-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks bakeries should stop selling buns at the market.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Some bakeries named nuts in bold",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage says some bakeries named nuts, but it never says bakeries should stop selling buns.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat uneven allergen information as a ban on bakery sales.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-022-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks larger type can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Larger type, a Saturday morning hour and a table near the entrance can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that larger type can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-022-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did York interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A tidy story of the opening months",
+        "B A person they could ask about a packet without arranging a formal meeting",
+        "C Personal allergen alerts on supermarket screens"
+      ],
+      "explanation": {
+        "evidence": "Users in the York interviews still wanted a person they could ask about a packet without arranging a formal meeting.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted an informal person to ask about a packet.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the tidy-story option; later reviews refused a tidy story of the opening months.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-022-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects printed guides in ______.",
+      "answer": "plain English",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "printed guides in plain English",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says lasting projects printed guides in plain English.",
+        "improve": "Find the sentence that matches the summary.",
+        "avoid": "Do not write smaller, which describes the projects rather than the guides.",
+        "tip": "The gap needs the words that complete the summary grammar."
+      }
+    },
+    {
+      "id": "R3-022-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two supermarket trials later failed to ______.",
+      "answer": "keep the screens current",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then failed to keep the screens current when recipes changed",
+        "trap": "paraphrase",
+        "whyWrong": "The trials failed to keep the screens current.",
+        "improve": "Find the sentence that matches the summary.",
+        "avoid": "Do not write recipes changed, which is the cause, not the failure itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-022-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did volunteers open a food-advice table in the covered market in York?",
+      "answer": "2016",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "opened a food-advice table in the covered market in March 2016",
+        "trap": "distractor",
+        "whyWrong": "The York table opened in 2016. The 2021 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

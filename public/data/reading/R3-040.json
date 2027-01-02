@@ -1,1 +1,275 @@
-{"id": "R3-040", "skill": "reading", "section": 3, "title": "Town Trails in local life", "scenario": "A long passage about town trails.", "texts": [{"id": "R3-040-P", "title": "Town Trails in local life", "kind": "passage", "body": "Town Trails in Leeds\n\nA\nIn 2007, local people began keeping notes on town trails in Leeds. Amelia Nowak reminded everyone that Priya Fraser's papers should include a short covering note, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK4001. Amelia Nowak asked Jamal Campbell to bring a contact number and to read the Leeds notice before asking about town trails. The note for this visit also mentions Mill Lane and booking reference BK4011.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Amelia Nowak pointed out that the quiet waiting area closes at 10.05 on Monday, so later questions from Hannah Duffy go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK4002. The Leeds team keeps spare copies of the staff pass at the small office behind the counter in case a town trails booking changes. The note for this visit also mentions Harbour Road and booking reference BK4012.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Before the November visit in Leeds, Amelia Nowak asked for a passport photograph to be checked against the booking in Sofia Iqbal's name. The note for this visit also mentions Station Approach and booking reference BK4003. If a proof of address is missing, Amelia Nowak explained, the Leeds desk can discuss town trails but cannot finish the booking for Callum Ahmed. The note for this visit also mentions Station Approach and booking reference BK4013.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that town trails caused that skill. Grace Owens telephoned the Leeds office in January and was told to wait at the small office behind the counter. The note for this visit also mentions Victoria Avenue and booking reference BK4004. Amelia Nowak mentioned a Monday queue at the desk nearest the window, usually worst just before 15.10, when Hassan Brennan and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK4014.\n\nE\nPolicy writers must decide whether town trails is ordinary infrastructure for Leeds. Amelia Nowak wrote that Aisha Shah can leave a named folder at the covered bay outside any time before 14.45 on Thursday. The note for this visit also mentions Church Path and booking reference BK4005. For the town trails visit in Leeds, Amelia Nowak recommended that Leo Walsh arrive with a spare set of keys and wait at the room at the end of the corridor. The note for this visit also mentions Church Path and booking reference BK4015.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. The May note for Chloe Patel says the appointment in Leeds moved to 15.10, beside the desk nearest the window. The note for this visit also mentions Oak Crescent and booking reference BK4006. Amelia Nowak said the 8.40 slot on Wednesday is kept for Daniel Mensah, who already sent the concession letter to the Leeds office. The note for this visit also mentions Oak Crescent and booking reference BK4016.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Amelia Nowak confirmed that Mei Okafor should carry a list of questions when asking about the town trails arrangements in Leeds. The note for this visit also mentions Market Square and booking reference BK4007. Amelia Nowak reminded everyone that Ryan Clarke's papers should include a short covering note, dated and easy to read. The note for this visit also mentions Market Square and booking reference BK4017. Amelia Nowak added that Amelia Owens should bring a recent utility bill before 8.40 on Wednesday. The note for this visit also mentions King Street and booking reference BK4040. Priya Shah can leave a signed consent slip at the first-floor desk when arriving early for the town trails visit in Leeds. The note for this visit also mentions Mill Lane and booking reference BK4041. On Friday in May, Amelia Nowak said, Hannah Patel should arrive at 10.05 and wait at the quiet waiting area. The note for this visit also mentions Harbour Road and booking reference BK4042."}], "questions": [{"id": "R3-040-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-040-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-040-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-040-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-040-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-040-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-040-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-040-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-040-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-040-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-040-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-040-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-040-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2007", "explanation": {"evidence": "In 2007", "trap": "distractor", "whyWrong": "The notes began in 2007.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2007", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2007."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-040",
+  "skill": "reading",
+  "section": 3,
+  "title": "Town Trails in local life",
+  "scenario": "A long passage about town trails.",
+  "texts": [
+    {
+      "id": "R3-040-P",
+      "title": "Painted arrows and printed maps: town trails in Shrewsbury",
+      "kind": "passage",
+      "body": "Painted arrows and printed maps: town trails in Shrewsbury\n\nA\nBy 2009 a visitor standing on Wyle Cop in Shrewsbury could choose among eleven overlapping town trails, several of them out of print. Painted arrows on the pavement had worn away. A shopkeeper reported that visitors often asked for directions because the remaining marks pointed nowhere useful. Some trails ended at a car park. Others sent walkers across a busy gyratory with no marked crossing. The town, folded inside a loop of the River Severn, had timbered streets that invited walking, yet the tools for walking them had multiplied without being maintained. A trail that cannot be followed is not a kindness to a newcomer. It is another puzzle.\n\nB\nShrewsbury had offered such walks since the 1970s, when the town began to present itself as a destination rather than only as a working county centre. Early leaflets listed churches and the castle and said little about the lanes where people actually lived. The trails were written for a visitor with two spare hours and a car in a municipal park. They were less useful to a patient looking for a hospital entrance, or to a resident who wanted a quiet lane behind the market. Over time the visitor team added literary walks, shopping circuits and ghost tours, each with its own leaflet, until the arrows on the ground contradicted one another.\n\nC\nThe trails that people finished were not always the ones with the glossiest leaflet. A bookseller began keeping a spare stack of a short riverside circuit, and a museum volunteer walked the first stretch with visitors who looked uncertain at the square. The council website offered downloadable maps, yet many visitors arrived without a charged phone or without knowing which trail matched the hour they had. When staff later asked lost visitors how they had chosen a route, most named a hotel receptionist or a person in a shop. Few named the website. A trail can exist on paper and still fail at the first corner.\n\nD\nWriting a town trail is an argument about what the town is for. A heritage trail may linger at a merchant's house and skip the market hall where food is still sold. A shopping trail may ignore the river. A literary trail may send readers to a plaque that no longer marks a real doorway. In 2012 Shrewsbury rewrote its main circuit with help from a residents' panel. The panel asked for the quarry park, a working bakery and the English Bridge, as well as the castle. They also asked that the leaflet admit steep streets, because a route that looked flat on a drawing could exhaust a visitor who used a stick. The rewrite did not please every trader. It did produce a walk that residents recognised as their town.\n\nE\nLater audits refused a charming account of the old leaflets. Some arrows pointed into private yards, two maps used street names that had changed, and one riverside stretch had no lighting after dusk. Recording those faults did not persuade the auditors to abandon trails. It led them to ask for accurate maps, safer crossings and a printed copy that did not depend on a phone signal. Critics who called trails a decoration for visitors missed the ordinary uses: finding the library, reaching a clinic, rediscovering a lane. A well-made trail is public information, not only a souvenir.\n\nF\nA 2017 observation of visitors on the river circuit found that people who carried the printed leaflet were more likely to complete the loop and to enter at least one indoor site along the way. People who relied on memory or on a phone screenshot were more likely to turn back at the railway bridge. The observers stayed cautious: the result does not prove that the leaflet caused those visits. Visitors who already planned a long walk may simply have collected a leaflet first. Even so, the leaflet was working as a practical tool for moving through an unfamiliar town.\n\nG\nNot every new trail lasted. A 2014 scheme added a digital trail with codes on shop windows, then struggled when several shops changed hands and the codes disappeared. A second scheme painted large arrows on historic paving and was halted after conservation officers objected to the paint. The trails that remained in use kept a printed leaflet in hotels and the museum, used discreet metal studs rather than paint, and revised the map when a street was pedestrianised. Visitors in later interviews still wanted a person who could point to the first turning. A volunteer at the museum desk was mentioned more often than a new audio guide. Shrewsbury does not need another slogan on a banner. It needs a trail that matches the pavements people actually walk, and a map that stays in print long enough for hotels to trust it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-040-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "i",
+      "options": [
+        "i Overlapping trails that visitors could not follow",
+        "ii Walks written for visitors with spare hours",
+        "iii Shop advice that helped a route succeed",
+        "iv A residents' panel rewriting the town's story",
+        "v Audits that demanded accurate maps",
+        "vi Printed leaflets and completed loops",
+        "vii Why Shrewsbury should ban walking tours",
+        "viii The commercial success of ghost trails"
+      ],
+      "explanation": {
+        "evidence": "could choose among eleven overlapping town trails",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes worn arrows and overlapping trails in 2009.",
+        "improve": "Choose the heading that covers the visitor's confusion.",
+        "avoid": "Do not pick a heading about the 2012 rewrite.",
+        "tip": "The opening paragraph is about trails that could not be followed."
+      }
+    },
+    {
+      "id": "R3-040-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "options": [
+        "i Overlapping trails that visitors could not follow",
+        "ii Walks written for visitors with spare hours",
+        "iii Shop advice that helped a route succeed",
+        "iv A residents' panel rewriting the town's story",
+        "v Audits that demanded accurate maps",
+        "vi Printed leaflets and completed loops",
+        "vii Why Shrewsbury should ban walking tours",
+        "viii The commercial success of ghost trails",
+        "ix Digital codes and painted arrows that did not last"
+      ],
+      "explanation": {
+        "evidence": "The trails were written for a visitor with two spare hours and a car in a municipal park.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains how early leaflets served visitors rather than residents or patients.",
+        "improve": "Look at who the trails were written for.",
+        "avoid": "Do not choose the audit heading; that is paragraph E.",
+        "tip": "The 1970s leaflets listed churches and the castle."
+      }
+    },
+    {
+      "id": "R3-040-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "iv",
+      "options": [
+        "i Overlapping trails that visitors could not follow",
+        "ii Walks written for visitors with spare hours",
+        "iii Shop advice that helped a route succeed",
+        "iv A residents' panel rewriting the town's story",
+        "v Audits that demanded accurate maps",
+        "vi Printed leaflets and completed loops",
+        "vii Why Shrewsbury should ban walking tours",
+        "viii The commercial success of ghost trails",
+        "ix Digital codes and painted arrows that did not last"
+      ],
+      "explanation": {
+        "evidence": "In 2012 Shrewsbury rewrote its main circuit with help from a residents' panel.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D describes the panel's request for parks, a bakery, the bridge and steep streets.",
+        "improve": "The paragraph is about rewriting the town's story.",
+        "avoid": "Do not pick a heading about digital codes.",
+        "tip": "Residents asked for a walk they recognised."
+      }
+    },
+    {
+      "id": "R3-040-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "v",
+      "options": [
+        "i Overlapping trails that visitors could not follow",
+        "ii Walks written for visitors with spare hours",
+        "iii Shop advice that helped a route succeed",
+        "iv A residents' panel rewriting the town's story",
+        "v Audits that demanded accurate maps",
+        "vi Printed leaflets and completed loops",
+        "vii Why Shrewsbury should ban walking tours",
+        "viii The commercial success of ghost trails",
+        "ix Digital codes and painted arrows that did not last"
+      ],
+      "explanation": {
+        "evidence": "It led them to ask for accurate maps, safer crossings and a printed copy that did not depend on a phone signal.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E reports audits of wrong arrows, old street names and poor lighting.",
+        "improve": "The auditors wanted trails improved, not abandoned.",
+        "avoid": "Do not choose a heading that says walking tours should be banned.",
+        "tip": "Faults led to requests for accuracy."
+      }
+    },
+    {
+      "id": "R3-040-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph G",
+      "answer": "ix",
+      "options": [
+        "i Overlapping trails that visitors could not follow",
+        "ii Walks written for visitors with spare hours",
+        "iii Shop advice that helped a route succeed",
+        "iv A residents' panel rewriting the town's story",
+        "v Audits that demanded accurate maps",
+        "vi Printed leaflets and completed loops",
+        "vii Why Shrewsbury should ban walking tours",
+        "viii The commercial success of ghost trails",
+        "ix Digital codes and painted arrows that did not last"
+      ],
+      "explanation": {
+        "evidence": "A 2014 scheme added a digital trail with codes on shop windows",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph G describes a digital trail and painted arrows that did not last.",
+        "improve": "The lasting trails used leaflets and metal studs.",
+        "avoid": "Do not choose a heading about the 2017 observation.",
+        "tip": "Failed schemes sit beside the quieter trails that remained."
+      }
+    },
+    {
+      "id": "R3-040-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that by 2009 a visitor could choose among eleven overlapping town trails.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "could choose among eleven overlapping town trails",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that eleven overlapping trails were available.",
+        "improve": "Find the figure in paragraph A.",
+        "avoid": "Do not choose Not Given when the writer gives the number.",
+        "tip": "YES agrees with the writer."
+      }
+    },
+    {
+      "id": "R3-040-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the 2017 result proves that the leaflet caused the indoor visits.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the result does not prove that the leaflet caused those visits",
+        "trap": "paraphrase",
+        "whyWrong": "The observers say the result does not prove cause.",
+        "improve": "Watch for careful wording.",
+        "avoid": "Do not treat a comparison as proof of cause.",
+        "tip": "The writer reports the observers' caution."
+      }
+    },
+    {
+      "id": "R3-040-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims conservation officers supported painting large arrows on historic paving.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "was halted after conservation officers objected to the paint",
+        "trap": "paraphrase",
+        "whyWrong": "Conservation officers objected to the paint.",
+        "improve": "Look at paragraph G for the painted-arrow scheme.",
+        "avoid": "Do not reverse an objection into support.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-040-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that the residents' panel included a representative from the railway company.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "In 2012 Shrewsbury rewrote its main circuit with help from a residents' panel.",
+        "trap": "missing information",
+        "whyWrong": "The passage mentions a residents' panel but never names a railway representative.",
+        "improve": "If the passage does not mention the claim, choose Not Given.",
+        "avoid": "Do not invent panel membership from a nearby railway bridge.",
+        "tip": "Not Given means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-040-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What were visitors more likely to do if they carried the printed leaflet?",
+      "answer": "A",
+      "options": [
+        "A Complete the loop",
+        "B Turn back at the railway bridge",
+        "C Ignore every indoor site"
+      ],
+      "explanation": {
+        "evidence": "people who carried the printed leaflet were more likely to complete the loop",
+        "trap": "paraphrase",
+        "whyWrong": "Leaflet carriers were more likely to complete the loop.",
+        "improve": "Eliminate the option about turning back, which applied to other visitors.",
+        "avoid": "Do not choose the screenshot group.",
+        "tip": "The correct option is a close paraphrase of paragraph F."
+      }
+    },
+    {
+      "id": "R3-040-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "A 2014 scheme added a digital trail with ______ on shop windows.",
+      "answer": "codes",
+      "explanation": {
+        "evidence": "A 2014 scheme added a digital trail with codes on shop windows",
+        "trap": "paraphrase",
+        "whyWrong": "The digital trail used codes on shop windows.",
+        "improve": "Find the 2014 scheme in paragraph G.",
+        "avoid": "Do not write studs, which belonged to the lasting trails.",
+        "tip": "The gap needs one word from the passage."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-040-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "The trails that remained in use employed discreet metal ______ rather than paint.",
+      "answer": "studs",
+      "explanation": {
+        "evidence": "used discreet metal studs rather than paint",
+        "trap": "paraphrase",
+        "whyWrong": "The lasting trails used discreet metal studs.",
+        "improve": "Match the marker to the trails that remained.",
+        "avoid": "Do not write codes, which belonged to the digital scheme.",
+        "tip": "Stay inside the one-word limit."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-040-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did Shrewsbury rewrite its main circuit with help from a residents' panel?",
+      "answer": "2012",
+      "explanation": {
+        "evidence": "In 2012 Shrewsbury rewrote its main circuit with help from a residents' panel.",
+        "trap": "distractor",
+        "whyWrong": "The rewrite was in 2012. The 2017 date belongs to the later observation.",
+        "improve": "Match the year to the residents' panel.",
+        "avoid": "Do not copy the year of the digital scheme.",
+        "tip": "Long passages often contain more than one date."
+      },
+      "wordLimit": 1
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

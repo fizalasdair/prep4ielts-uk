@@ -1,1 +1,276 @@
-{"id": "R3-028", "skill": "reading", "section": 3, "title": "Allotment Soil in local life", "scenario": "A long passage about allotment soil.", "texts": [{"id": "R3-028-P", "title": "Allotment Soil in local life", "kind": "passage", "body": "Allotment Soil in Brighton\n\nA\nIn 1995, local people began keeping notes on allotment soil in Brighton. Fatima Mensah wrote that Lucy Fraser can leave a proof of address at the first-floor desk any time before 14.45 on Saturday. The note for this visit also mentions Forge Lane and booking reference BK2801. For the allotment soil visit in Brighton, Fatima Mensah recommended that Ben Campbell arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Forge Lane and booking reference BK2811.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. The September note for Oliver Duffy says the appointment in Brighton moved to 15.10, beside the quiet waiting area. The note for this visit also mentions King Street and booking reference BK2802. Fatima Mensah said the 8.40 slot on Friday is kept for Amelia Silva, who already sent a recent utility bill to the Brighton office. The note for this visit also mentions King Street and booking reference BK2812.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Fatima Mensah confirmed that Jamal Iqbal should carry a spare set of keys when asking about the allotment soil arrangements in Brighton. The note for this visit also mentions Mill Lane and booking reference BK2803. Fatima Mensah reminded everyone that Priya Ahmed's papers should include a signed consent slip, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK2813.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that allotment soil caused that skill. Fatima Mensah added that Noah Owens should bring the concession letter before 8.40 on Wednesday. The note for this visit also mentions Harbour Road and booking reference BK2804. Fatima Mensah pointed out that the desk nearest the window closes at 10.05 on Monday, so later questions from Hannah Brennan go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK2814.\n\nE\nPolicy writers must decide whether allotment soil is ordinary infrastructure for Brighton. Callum Shah can leave a short covering note at the covered bay outside when arriving early for the allotment soil visit in Brighton. The note for this visit also mentions Station Approach and booking reference BK2805. Before the November visit in Brighton, Fatima Mensah asked for a contact number to be checked against the booking in Sofia Walsh's name. The note for this visit also mentions Station Approach and booking reference BK2815.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. On Friday in May, Fatima Mensah said, Hassan Patel should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Victoria Avenue and booking reference BK2806. Grace Mensah telephoned the Brighton office in January and was told to wait at the side entrance. The note for this visit also mentions Victoria Avenue and booking reference BK2816.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Fatima Mensah asked Leo Okafor to bring a passport photograph and to read the Brighton notice before asking about allotment soil. The note for this visit also mentions Church Path and booking reference BK2807. Fatima Mensah wrote that Aisha Clarke can leave a proof of address at the first-floor desk any time before 14.45 on Thursday. The note for this visit also mentions Church Path and booking reference BK2817. The Brighton team keeps spare copies of the booking reference at the side entrance in case a allotment soil booking changes. The note for this visit also mentions Quay Side and booking reference BK2840. If a named folder is missing, Fatima Mensah explained, the Brighton desk can discuss allotment soil but cannot finish the booking for Lucy Shah. The note for this visit also mentions Forge Lane and booking reference BK2841. Fatima Mensah mentioned a Friday queue at the quiet waiting area, usually worst just before 15.10, when Oliver Patel and other visitors arrive together. The note for this visit also mentions King Street and booking reference BK2842. For the allotment soil visit in Brighton, Fatima Mensah recommended that Jamal Okafor arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Mill Lane and booking reference BK2843."}], "questions": [{"id": "R3-028-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-028-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-028-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-028-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-028-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-028-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-028-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-028-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-028-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-028-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-028-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-028-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-028-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1995", "explanation": {"evidence": "In 1995", "trap": "distractor", "whyWrong": "The notes began in 1995.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1995", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1995."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-028",
+  "skill": "reading",
+  "section": 3,
+  "title": "Allotment Soil in local life",
+  "scenario": "A long passage about allotment soil.",
+  "texts": [
+    {
+      "id": "R3-028-P",
+      "title": "What the plot remembers: allotment soil in Derby",
+      "kind": "passage",
+      "body": "What the plot remembers: allotment soil in Derby\n\nA\nAllotment soil in Britain is often treated as a private matter between a tenant and a spade. For decades, new plot holders were handed a key, a rent book and very little advice about the ground itself. Some sites sat on old railway land, others on heavy clay that held water until June. In Derby, tenants at the Osmaston Road allotments began asking for soil tests in 2012 after several bean crops failed in the same corner of the site. The first samples were taken with a borrowed trowel, the laboratory forms were filled in by hand, and after one set of confusing results the committee nearly dropped the scheme.\n\nB\nThe testing continued because a retired chemist named Arthur Bell offered to explain the figures in the site hut on Sunday mornings. A printed leaflet from the council parks office sat unread beside the tap. Later conversations with tenants found that many had first heard about the tests from a neighbour over the fence, rather than from any official notice. That pattern does not show that hut conversations caused the later rise in samples. It does show that useful soil advice can remain unused even when a laboratory is willing to analyse a bag of earth.\n\nC\nWhen the committee applied for a small environmental grant, the form asked for the number of tests, the cost of each sample and the area of plots improved. Those figures were easy to enter. They could not record the worry of a tenant who had grown salad on ground that later showed traces of lead, the relief of finding that a clay bed only needed grit, or the decision to stop using ash from a garden bonfire. Site secretary Maureen Iqbal later wrote that the form rewarded counted samples, while a careful talk about a child's vegetable patch was awkward to tally.\n\nD\nCritics of soil testing sometimes argue that allotment holders should simply add compost and stop worrying about laboratory numbers. Regular tenants reject that picture. For them a soil test is ordinary plot management: it sits beside the seed tin and the watering can. Later inspections refused a sentimental account of the early beds. Some paths were compacted, several tenants had dug in unrotted manure, and a few raised beds had been filled with soil of unknown origin. Recording those faults did not persuade the inspectors to close the testing scheme. It led them to ask for clearer sampling instructions, a shared store of grit and a short demonstration of how to take a mixed sample from several points on a plot.\n\nE\nA 2020 survey of tenants who had tested soil at allotments in Derby, Nottingham and Leicester found that many could explain, in plain language, why a clay plot needed organic matter and why ash could raise alkalinity. Tenants who had never tested were less able to give the same account. The authors stayed cautious: the result does not show that testing caused that knowledge. People who already read gardening books may simply have been more likely to send a sample. Even so, the survey challenged the idea that soil advice is only for specialists. Tenants were learning which problems they could fix with compost, and which needed a laboratory figure before they planted food.\n\nF\nNot every expansion worked. Two ambitious schemes offered free tests to every plot in a borough and promised a colour map of the whole site, then found they could not follow up when volunteer numbers fell. The projects that lasted were smaller. They tested a handful of plots each spring, published the average figures that tenants believed, and asked people to bring a labelled bag rather than a muddy spade. Grand maps photographed well in a council report. The quieter hut sessions were the ones still running five springs later.\n\nG\nCouncils now have to decide whether allotment soil is a private gardening hobby or a matter of local food safety. A clearer sampling sheet, a later Sunday hour in the hut and a shared sieve for stones can help. Tenants interviewed in Derby still wanted a person they could ask about a strange soil colour without booking a formal course. Arthur Bell at the hut table was mentioned more often than a new testing app. The writers concluded that allotment growing works best when soil is treated as shared local ground, rather than as a mystery that each tenant must solve alone.\n\nThe practical lesson from Osmaston Road is modest. A soil scheme does not need a branded kit or a launch photograph. It needs tests that remain affordable long enough for tenants to trust the figures, a volunteer who can explain a pH reading, and a committee willing to keep sampling when the first results look messy. Sites that treat soil advice as a one-year campaign often stop just as tenants begin to change how they dig. Sites that treat it as ordinary plot care give people time to grow food on ground they finally understand."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-028-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i Why every soil scheme closed after one confusing result",
+        "ii How tenants actually heard about the Derby tests",
+        "iii An uncertain start after failed bean crops",
+        "iv Why compost replaces the need for any test",
+        "v What a grant form could not record about a vegetable patch",
+        "vi Faults in early beds that inspectors chose to fix",
+        "vii A survey of tenants who could explain clay and ash",
+        "viii Why modest hut sessions outlasted borough-wide maps",
+        "ix What Derby tenants still wanted at the hut table"
+      ],
+      "explanation": {
+        "evidence": "after one set of confusing results the committee nearly dropped the scheme",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of soil testing at Osmaston Road.",
+        "improve": "Choose the heading that covers the origin story, not a later survey.",
+        "avoid": "Do not pick a heading about closure; the testing continued.",
+        "tip": "The opening paragraph is about beginnings, not about grant forms."
+      }
+    },
+    {
+      "id": "R3-028-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "options": [
+        "i Why every soil scheme closed after one confusing result",
+        "ii How tenants actually heard about the Derby tests",
+        "iii An uncertain start after failed bean crops",
+        "iv Why compost replaces the need for any test",
+        "v What a grant form could not record about a vegetable patch",
+        "vi Faults in early beds that inspectors chose to fix",
+        "vii A survey of tenants who could explain clay and ash",
+        "viii Why modest hut sessions outlasted borough-wide maps",
+        "ix What Derby tenants still wanted at the hut table"
+      ],
+      "explanation": {
+        "evidence": "many had first heard about the tests from a neighbour over the fence, rather than from any official notice",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about word of mouth, including Arthur Bell explaining figures in the hut.",
+        "improve": "Look at how people found the tests, not at the later knowledge survey.",
+        "avoid": "Do not choose the grant-form heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail such as the unread leaflet."
+      }
+    },
+    {
+      "id": "R3-028-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i Why every soil scheme closed after one confusing result",
+        "ii How tenants actually heard about the Derby tests",
+        "iii An uncertain start after failed bean crops",
+        "iv Why compost replaces the need for any test",
+        "v What a grant form could not record about a vegetable patch",
+        "vi Faults in early beds that inspectors chose to fix",
+        "vii A survey of tenants who could explain clay and ash",
+        "viii Why modest hut sessions outlasted borough-wide maps",
+        "ix What Derby tenants still wanted at the hut table"
+      ],
+      "explanation": {
+        "evidence": "a careful talk about a child's vegetable patch was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why counted samples missed worry, relief and a careful talk.",
+        "improve": "The paragraph is about measurement, not about compacted paths.",
+        "avoid": "Do not pick a heading about failure; the committee was applying for a grant.",
+        "tip": "Counted samples versus a careful talk is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-028-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i Why every soil scheme closed after one confusing result",
+        "ii How tenants actually heard about the Derby tests",
+        "iii An uncertain start after failed bean crops",
+        "iv Why compost replaces the need for any test",
+        "v What a grant form could not record about a vegetable patch",
+        "vi Faults in early beds that inspectors chose to fix",
+        "vii A survey of tenants who could explain clay and ash",
+        "viii Why modest hut sessions outlasted borough-wide maps",
+        "ix What Derby tenants still wanted at the hut table"
+      ],
+      "explanation": {
+        "evidence": "many could explain, in plain language, why a clay plot needed organic matter and why ash could raise alkalinity",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E reports the 2020 survey of tenants who had tested soil.",
+        "improve": "The paragraph is about later knowledge, not about the first failed beans.",
+        "avoid": "Do not treat the authors' caution as proof that testing caused the skill.",
+        "tip": "A survey paragraph usually names places, a year and a careful limit."
+      }
+    },
+    {
+      "id": "R3-028-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph G",
+      "answer": "ix",
+      "options": [
+        "i Why every soil scheme closed after one confusing result",
+        "ii How tenants actually heard about the Derby tests",
+        "iii An uncertain start after failed bean crops",
+        "iv Why compost replaces the need for any test",
+        "v What a grant form could not record about a vegetable patch",
+        "vi Faults in early beds that inspectors chose to fix",
+        "vii A survey of tenants who could explain clay and ash",
+        "viii Why modest hut sessions outlasted borough-wide maps",
+        "ix What Derby tenants still wanted at the hut table"
+      ],
+      "explanation": {
+        "evidence": "Tenants interviewed in Derby still wanted a person they could ask about a strange soil colour without booking a formal course.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph G is about remaining needs, including a person at the hut table.",
+        "improve": "The paragraph looks forward to council choices, not back to the first samples.",
+        "avoid": "Do not choose the survey heading; that is paragraph E.",
+        "tip": "The last lettered paragraph often states what users still lacked."
+      }
+    },
+    {
+      "id": "R3-028-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a careful talk about a child's vegetable patch was easy to tally.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a careful talk about a child's vegetable patch was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "Maureen Iqbal wrote that a careful talk was awkward to tally.",
+        "improve": "Match the statement to the view reported in paragraph C.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-028-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the early paths on the site were loose and easy to dig.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Some paths were compacted",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says some paths were compacted.",
+        "improve": "Look at paragraph D for the condition of the early beds.",
+        "avoid": "Do not confuse later requests for grit with a claim that the paths were already loose.",
+        "tip": "A description of compacted paths contradicts loose and easy to dig."
+      }
+    },
+    {
+      "id": "R3-028-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Arthur Bell later joined the allotment committee.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "The testing continued because a retired chemist named Arthur Bell offered to explain the figures in the site hut on Sunday mornings.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Bell as a retired chemist who explained figures and does not say whether he joined the committee.",
+        "improve": "Separate a named volunteer from a later role that the article never mentions.",
+        "avoid": "Do not choose NO only because a committee role is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-028-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a clearer sampling sheet can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A clearer sampling sheet, a later Sunday hour in the hut and a shared sieve for stones can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a clearer sampling sheet can help.",
+        "improve": "Find the sentence that lists practical improvements in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-028-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Derby interviewees still want?",
+      "answer": "C",
+      "options": [
+        "A A colour map of every plot in the borough",
+        "B Free tests for every tenant with no follow-up",
+        "C A person they could ask about a strange soil colour without booking a formal course"
+      ],
+      "explanation": {
+        "evidence": "Tenants interviewed in Derby still wanted a person they could ask about a strange soil colour without booking a formal course.",
+        "trap": "wrong-option",
+        "whyWrong": "Tenants wanted informal advice about soil colour. Borough-wide maps belonged to schemes that could not follow up.",
+        "improve": "Eliminate options the passage links to ambitious schemes that failed.",
+        "avoid": "Do not choose the colour map; those schemes could not follow up when volunteer numbers fell.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-028-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects asked people to bring a ______ rather than a muddy spade.",
+      "answer": "labelled bag",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "asked people to bring a labelled bag rather than a muddy spade",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says lasting projects asked people to bring a labelled bag.",
+        "improve": "Find the sentence about the smaller projects that lasted.",
+        "avoid": "Do not write borrowed trowel, which belongs to the first samples.",
+        "tip": "The gap needs the two-word object that completes the summary."
+      }
+    },
+    {
+      "id": "R3-028-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes promised a ______ of the whole site.",
+      "answer": "colour map",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "promised a colour map of the whole site",
+        "trap": "paraphrase",
+        "whyWrong": "The ambitious schemes promised a colour map of the whole site.",
+        "improve": "Copy the noun phrase that follows promised a.",
+        "avoid": "Do not write council report, which is where grand maps photographed well.",
+        "tip": "Stay inside the two-word limit."
+      }
+    },
+    {
+      "id": "R3-028-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did Osmaston Road tenants begin asking for soil tests?",
+      "answer": "2012",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "began asking for soil tests in 2012",
+        "trap": "distractor",
+        "whyWrong": "The Derby tests began in 2012. The 2020 date belongs to the later survey.",
+        "improve": "Match the year to the event named in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

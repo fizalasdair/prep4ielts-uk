@@ -1,1 +1,276 @@
-{"id": "R3-027", "skill": "reading", "section": 3, "title": "Museum Handling in local life", "scenario": "A long passage about museum handling.", "texts": [{"id": "R3-027-P", "title": "Museum Handling in local life", "kind": "passage", "body": "Museum Handling in Coventry\n\nA\nIn 1994, local people began keeping notes on museum handling in Coventry. Ryan Walsh said the 13.20 slot on Friday is kept for Fatima Mensah, who already sent the induction sheet to the Coventry office. The note for this visit also mentions Quay Side and booking reference BK2701. On Wednesday in February, Ryan Walsh said, Ibrahim Hughes should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions Quay Side and booking reference BK2711.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Ryan Walsh reminded everyone that Lucy Clarke's papers should include a passport photograph, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK2702. Ryan Walsh asked Ben Khan to bring a proof of address and to read the Coventry notice before asking about museum handling. The note for this visit also mentions Forge Lane and booking reference BK2712.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Ryan Walsh pointed out that the first-floor desk closes at 15.10 on Monday, so later questions from Oliver Begum go to the main desk. The note for this visit also mentions King Street and booking reference BK2703. The Coventry team keeps spare copies of the appointment card at the noticeboard by reception in case a museum handling booking changes. The note for this visit also mentions King Street and booking reference BK2713.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that museum handling caused that skill. Before the December visit in Coventry, Ryan Walsh asked for a named folder to be checked against the booking in Jamal Fraser's name. The note for this visit also mentions Mill Lane and booking reference BK2704. If a spare set of keys is missing, Ryan Walsh explained, the Coventry desk can discuss museum handling but cannot finish the booking for Priya Campbell. The note for this visit also mentions Mill Lane and booking reference BK2714.\n\nE\nPolicy writers must decide whether museum handling is ordinary infrastructure for Coventry. Noah Duffy telephoned the Coventry office in February and was told to wait at the noticeboard by reception. The note for this visit also mentions Harbour Road and booking reference BK2705. Ryan Walsh mentioned a Monday queue at the covered bay outside, usually worst just before 10.05, when Hannah Silva and other visitors arrive together. The note for this visit also mentions Harbour Road and booking reference BK2715.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Ryan Walsh wrote that Callum Iqbal can leave a list of questions at the small office behind the counter any time before 9.15 on Thursday. The note for this visit also mentions Station Approach and booking reference BK2706. For the museum handling visit in Coventry, Ryan Walsh recommended that Sofia Ahmed arrive with a short covering note and wait at the desk nearest the window. The note for this visit also mentions Station Approach and booking reference BK2716.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. The June note for Hassan Owens says the appointment in Coventry moved to 10.05, beside the covered bay outside. The note for this visit also mentions Victoria Avenue and booking reference BK2707. Ryan Walsh said the 13.20 slot on Wednesday is kept for Grace Brennan, who already sent the induction sheet to the Coventry office. The note for this visit also mentions Victoria Avenue and booking reference BK2717. Ryan Walsh confirmed that Mei Fraser should carry a signed consent slip when asking about the museum handling arrangements in Coventry. The note for this visit also mentions Market Square and booking reference BK2740. Ryan Walsh added that Fatima Duffy should bring the printed timetable before 13.20 on Wednesday. The note for this visit also mentions Quay Side and booking reference BK2741. Lucy Iqbal can leave a contact number at the side entrance when arriving early for the museum handling visit in Coventry. The note for this visit also mentions Forge Lane and booking reference BK2742. On Friday in June, Ryan Walsh said, Oliver Owens should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions King Street and booking reference BK2743."}], "questions": [{"id": "R3-027-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-027-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-027-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-027-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-027-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-027-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-027-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-027-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-027-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-027-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-027-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-027-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-027-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1994", "explanation": {"evidence": "In 1994", "trap": "distractor", "whyWrong": "The notes began in 1994.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1994", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1994."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-027",
+  "skill": "reading",
+  "section": 3,
+  "title": "Museum Handling in local life",
+  "scenario": "A long passage about museum handling.",
+  "texts": [
+    {
+      "id": "R3-027-P",
+      "title": "Hands on the trolley: museum handling in Ipswich",
+      "kind": "passage",
+      "body": "Hands on the trolley: museum handling in Ipswich\n\nA\nFor most of the last century, a visit to a British town museum meant looking through glass. Original objects were handled by staff, usually in cotton gloves, while school groups were offered replicas or drawings. Handling collections existed in a few education departments, yet they were treated as a classroom extra rather than as ordinary museum practice. In Ipswich, a handling trolley began circulating in 2007 after teachers said pupils remembered a Bronze Age axe they had held far more clearly than a labelled case. The first trolley carried fourteen objects, including a fossil shark tooth and a small Victorian shoe. After two items were chipped during the opening term, trustees nearly withdrew the trolley from school visits.\n\nB\nThe trolley stayed in use because a volunteer named Helen Marsh sat with each group and showed pupils how to support an object with both hands. A laminated instruction card beside the store cupboard attracted little notice. Interviews carried out later found that many teachers had first heard about the handling sessions from a colleague in another school, rather than from the museum website. That pattern does not show that staff conversation caused the later rise in requests. It does show that a handling collection can remain unknown even when the objects already sit in the building.\n\nC\nWhen the museum applied for a further year of education funding, the form asked for session totals, visitor numbers and the cost of replacing damaged items. Those figures were simple to copy from a register. They could not record the moment a child turned a shark tooth and asked how old it was, or the confidence of a visually impaired visitor who was allowed to feel a carved stone. Education officer Paul Gittens later wrote that the form rewarded counted sessions, while a careful conversation about an object was awkward to enter as a number.\n\nD\nCritics of handling often argue that original objects will be worn by fingers, skin oils and dropped corners. Regular teachers reject that picture. For them the trolley is ordinary teaching equipment: it arrives in the classroom, stays for forty minutes and returns to the store. Later conservation notes refused a sentimental account of the early months. Some cotton gloves left fibres on porous clay, the store room ran too warm in summer, and a few volunteers had never been shown how to lift a heavy axe. Recording those faults did not persuade the conservators to lock the collection away. It led them to recommend clean bare hands for robust objects, a cooler store and a short demonstration before each visit.\n\nE\nA 2018 survey of teachers who had used handling collections in Ipswich, Colchester and Norwich found that many pupils could later describe the weight and surface of an object they had held. Classes that had only looked through glass were less able to do so. The authors stayed cautious: the result does not show that handling caused that recall. Pupils who already enjoyed history may simply have paid closer attention. Even so, the survey challenged the idea that touch is a childish extra. Teachers were using objects to start questions that a printed label had not prompted.\n\nF\nNot every expansion worked. Two ambitious schemes opened evening handling sessions for adults and promised a larger trolley, then lost their evening helpers when winter illness reduced the team. The sessions that lasted stayed modest. They kept the same fourteen objects for several years, published session times that teachers believed, and asked groups to wash hands rather than wear gloves for robust items. Opening events drew cameras and a speech from a councillor. The quieter trolleys were the ones still visiting classrooms five years later.\n\nG\nMuseum managers now have to decide whether handling collections are an education extra or ordinary museum practice. A clearer label on each object, a later weekday slot and a shared table for discussion can help. Teachers interviewed in Ipswich still wanted a person they could ask about a fragile item without attending a formal training day. A volunteer standing beside the trolley on Tuesday mornings was requested more often than a new digital catalogue. The writers concluded that museum learning works best when objects can be examined closely, rather than remaining forever behind glass.\n\nThe practical lesson from Ipswich is modest. A handling trolley does not need a new logo or a ribbon-cutting. It needs a set of objects that stays stable long enough for teachers to trust the session, a volunteer who shows how to lift a heavy axe, and trustees willing to keep the trolley circulating when the first term looks messy. Museums that treat handling as a short experiment often withdraw it just as schools begin to plan visits around it. Museums that treat it as ordinary practice give pupils time to learn that a shark tooth, a worn shoe or a carved stone can still start a serious question."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-027-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iv",
+      "options": [
+        "i Why every handling scheme closed after one winter",
+        "ii How teachers actually heard about the Ipswich sessions",
+        "iii How replicas improved pupils' memory",
+        "iv A fragile first trolley of original objects",
+        "v What funding forms could not record about an object",
+        "vi Faults in early handling that conservators chose to fix",
+        "vii A survey of pupils who remembered weight and surface",
+        "viii Why a modest fourteen-object trolley outlasted louder launches",
+        "ix What Ipswich teachers still wanted beside the trolley"
+      ],
+      "explanation": {
+        "evidence": "After two items were chipped during the opening term, trustees nearly withdrew the trolley from school visits.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the Ipswich handling trolley.",
+        "improve": "Choose the heading that covers the origin story, not a later survey.",
+        "avoid": "Do not pick a heading about closure; the trolley stayed in use.",
+        "tip": "The opening paragraph is about beginnings, not about funding forms."
+      }
+    },
+    {
+      "id": "R3-027-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "options": [
+        "i Why every handling scheme closed after one winter",
+        "ii How teachers actually heard about the Ipswich sessions",
+        "iii How replicas improved pupils' memory",
+        "iv A fragile first trolley of original objects",
+        "v What funding forms could not record about an object",
+        "vi Faults in early handling that conservators chose to fix",
+        "vii A survey of pupils who remembered weight and surface",
+        "viii Why a modest fourteen-object trolley outlasted louder launches",
+        "ix What Ipswich teachers still wanted beside the trolley"
+      ],
+      "explanation": {
+        "evidence": "many teachers had first heard about the handling sessions from a colleague in another school, rather than from the museum website",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about word of mouth among teachers, including Helen Marsh's practical help.",
+        "improve": "Look at how people found the sessions, not at the later recall survey.",
+        "avoid": "Do not choose the funding heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail such as the laminated card."
+      }
+    },
+    {
+      "id": "R3-027-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i Why every handling scheme closed after one winter",
+        "ii How teachers actually heard about the Ipswich sessions",
+        "iii How replicas improved pupils' memory",
+        "iv A fragile first trolley of original objects",
+        "v What funding forms could not record about an object",
+        "vi Faults in early handling that conservators chose to fix",
+        "vii A survey of pupils who remembered weight and surface",
+        "viii Why a modest fourteen-object trolley outlasted louder launches",
+        "ix What Ipswich teachers still wanted beside the trolley"
+      ],
+      "explanation": {
+        "evidence": "a careful conversation about an object was awkward to enter as a number",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why session totals missed conversation and a visitor's confidence.",
+        "improve": "The paragraph is about measurement, not about glove fibres.",
+        "avoid": "Do not pick a heading about failure; the museum was applying for further funding.",
+        "tip": "Counted sessions versus conversation is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-027-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why every handling scheme closed after one winter",
+        "ii How teachers actually heard about the Ipswich sessions",
+        "iii How replicas improved pupils' memory",
+        "iv A fragile first trolley of original objects",
+        "v What funding forms could not record about an object",
+        "vi Faults in early handling that conservators chose to fix",
+        "vii A survey of pupils who remembered weight and surface",
+        "viii Why a modest fourteen-object trolley outlasted louder launches",
+        "ix What Ipswich teachers still wanted beside the trolley"
+      ],
+      "explanation": {
+        "evidence": "Recording those faults did not persuade the conservators to lock the collection away.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D lists glove fibres, a warm store and untrained lifting, then describes the recommended fixes.",
+        "improve": "Note that the writer still wanted handling improved, not ended.",
+        "avoid": "Do not choose a failure heading; the conservators did not lock the collection away.",
+        "tip": "Listing faults is not the same as declaring the trolley finished."
+      }
+    },
+    {
+      "id": "R3-027-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "viii",
+      "options": [
+        "i Why every handling scheme closed after one winter",
+        "ii How teachers actually heard about the Ipswich sessions",
+        "iii How replicas improved pupils' memory",
+        "iv A fragile first trolley of original objects",
+        "v What funding forms could not record about an object",
+        "vi Faults in early handling that conservators chose to fix",
+        "vii A survey of pupils who remembered weight and surface",
+        "viii Why a modest fourteen-object trolley outlasted louder launches",
+        "ix What Ipswich teachers still wanted beside the trolley"
+      ],
+      "explanation": {
+        "evidence": "They kept the same fourteen objects for several years, published session times that teachers believed",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed evening schemes with modest trolleys that kept the same objects.",
+        "improve": "The paragraph is about what survived, not about pupil recall.",
+        "avoid": "Do not choose the heading that says every scheme closed; quieter trolleys were still visiting classrooms.",
+        "tip": "A heading that says every scheme closed is too strong."
+      }
+    },
+    {
+      "id": "R3-027-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a careful conversation about an object was easy to enter as a number.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a careful conversation about an object was awkward to enter as a number",
+        "trap": "paraphrase",
+        "whyWrong": "Paul Gittens wrote that a careful conversation was awkward to enter as a number.",
+        "improve": "Match the statement to the view reported in paragraph C.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-027-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the early store room was too cold in summer.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the store room ran too warm in summer",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the store room ran too warm in summer.",
+        "improve": "Look at paragraph D for the condition of the early store.",
+        "avoid": "Do not confuse a later request for a cooler store with a claim that the room was already cold.",
+        "tip": "A description of a warm store contradicts too cold."
+      }
+    },
+    {
+      "id": "R3-027-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Helen Marsh later became a museum trustee.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "The trolley stayed in use because a volunteer named Helen Marsh sat with each group and showed pupils how to support an object with both hands.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Marsh as a volunteer who sat with groups and does not say whether she became a trustee.",
+        "improve": "Separate a named volunteer from a later role that the article never mentions.",
+        "avoid": "Do not choose NO only because a trusteeship is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-027-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a clearer label on each object can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A clearer label on each object, a later weekday slot and a shared table for discussion can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a clearer label on each object can help.",
+        "improve": "Find the sentence that lists practical improvements in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-027-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Ipswich teachers still want?",
+      "answer": "B",
+      "options": [
+        "A A trustee at every school visit",
+        "B A person they could ask about a fragile item without attending a formal training day",
+        "C Evening handling sessions for adults"
+      ],
+      "explanation": {
+        "evidence": "Teachers interviewed in Ipswich still wanted a person they could ask about a fragile item without attending a formal training day.",
+        "trap": "wrong-option",
+        "whyWrong": "Teachers wanted informal advice about a fragile item. Evening sessions belonged to schemes that later lost their evening helpers.",
+        "improve": "Eliminate options the passage links to failed launches or to a trustee.",
+        "avoid": "Do not choose the evening sessions; those schemes lost their evening helpers.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-027-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects asked groups to ______ rather than wear gloves for robust items.",
+      "answer": "wash hands",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "asked groups to wash hands rather than wear gloves for robust items",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says lasting projects asked groups to wash hands rather than wear gloves.",
+        "improve": "Find the sentence about the smaller projects that lasted.",
+        "avoid": "Do not write cotton gloves, which left fibres on porous clay.",
+        "tip": "The gap needs the two-word action that completes the summary."
+      }
+    },
+    {
+      "id": "R3-027-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later lost their evening ______ when winter illness reduced the team.",
+      "answer": "helpers",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "then lost their evening helpers when winter illness reduced the team",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes lost their evening helpers when winter illness reduced the team.",
+        "improve": "Copy the noun that follows evening.",
+        "avoid": "Do not write winter illness, which is the cause, not who was lost.",
+        "tip": "Stay inside the one-word limit."
+      }
+    },
+    {
+      "id": "R3-027-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the handling trolley begin circulating in Ipswich?",
+      "answer": "2007",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a handling trolley began circulating in 2007",
+        "trap": "distractor",
+        "whyWrong": "The Ipswich trolley began in 2007. The 2018 date belongs to the later survey.",
+        "improve": "Match the year to the event named in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

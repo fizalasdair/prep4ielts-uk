@@ -1,1 +1,276 @@
-{"id": "R3-024", "skill": "reading", "section": 3, "title": "Pharmacy Rounds in local life", "scenario": "A long passage about pharmacy rounds.", "texts": [{"id": "R3-024-P", "title": "Pharmacy Rounds in local life", "kind": "passage", "body": "Pharmacy Rounds in Sheffield\n\nA\nIn 2016, local people began keeping notes on pharmacy rounds in Sheffield. Grace Silva reminded everyone that Aisha Okafor's papers should include a short covering note, dated and easy to read. The note for this visit also mentions Church Path and booking reference BK2401. Grace Silva asked Leo Clarke to bring a contact number and to read the Sheffield notice before asking about pharmacy rounds. The note for this visit also mentions Church Path and booking reference BK2411.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Grace Silva pointed out that the quiet waiting area closes at 10.05 on Wednesday, so later questions from Chloe Hughes go to the main desk. The note for this visit also mentions Oak Crescent and booking reference BK2402. The Sheffield team keeps spare copies of the staff pass at the small office behind the counter in case a pharmacy rounds booking changes. The note for this visit also mentions Oak Crescent and booking reference BK2412.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Before the July visit in Sheffield, Grace Silva asked for a passport photograph to be checked against the booking in Mei Khan's name. The note for this visit also mentions Market Square and booking reference BK2403. If a proof of address is missing, Grace Silva explained, the Sheffield desk can discuss pharmacy rounds but cannot finish the booking for Ryan Fraser. The note for this visit also mentions Market Square and booking reference BK2413.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that pharmacy rounds caused that skill. Fatima Nowak telephoned the Sheffield office in September and was told to wait at the small office behind the counter. The note for this visit also mentions Quay Side and booking reference BK2404. Grace Silva mentioned a Wednesday queue at the desk nearest the window, usually worst just before 15.10, when Ibrahim Duffy and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK2414.\n\nE\nPolicy writers must decide whether pharmacy rounds is ordinary infrastructure for Sheffield. Grace Silva wrote that Lucy Campbell can leave a named folder at the covered bay outside any time before 14.45 on Saturday. The note for this visit also mentions Forge Lane and booking reference BK2405. For the pharmacy rounds visit in Sheffield, Grace Silva recommended that Ben Iqbal arrive with a spare set of keys and wait at the room at the end of the corridor. The note for this visit also mentions Forge Lane and booking reference BK2415.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. The January note for Oliver Silva says the appointment in Sheffield moved to 15.10, beside the desk nearest the window. The note for this visit also mentions King Street and booking reference BK2406. Grace Silva said the 8.40 slot on Friday is kept for Amelia Owens, who already sent the concession letter to the Sheffield office. The note for this visit also mentions King Street and booking reference BK2416.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Grace Silva confirmed that Jamal Ahmed should carry a list of questions when asking about the pharmacy rounds arrangements in Sheffield. The note for this visit also mentions Mill Lane and booking reference BK2407. Grace Silva reminded everyone that Priya Shah's papers should include a short covering note, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK2417. Grace Silva added that Grace Nowak should bring a recent utility bill before 8.40 on Friday. The note for this visit also mentions Victoria Avenue and booking reference BK2440. Aisha Campbell can leave a signed consent slip at the first-floor desk when arriving early for the pharmacy rounds visit in Sheffield. The note for this visit also mentions Church Path and booking reference BK2441. On Monday in January, Grace Silva said, Chloe Silva should arrive at 10.05 and wait at the quiet waiting area. The note for this visit also mentions Oak Crescent and booking reference BK2442."}], "questions": [{"id": "R3-024-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-024-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-024-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-024-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-024-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-024-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-024-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-024-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-024-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-024-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-024-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-024-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-024-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2016", "explanation": {"evidence": "In 2016", "trap": "distractor", "whyWrong": "The notes began in 2016.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2016", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2016."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-024",
+  "skill": "reading",
+  "section": 3,
+  "title": "Pharmacy Rounds in local life",
+  "scenario": "A long passage about pharmacy rounds.",
+  "texts": [
+    {
+      "id": "R3-024-P",
+      "title": "Pharmacy rounds and the medicines that have to reach the door",
+      "kind": "passage",
+      "body": "Pharmacy rounds and the medicines that have to reach the door\n\nA\nA repeat prescription in a British town used to assume that the patient, or a relative, could stand at a pharmacy counter. People who were housebound often relied on a neighbour, a home carer or a weekly visit from a district nurse. Delivery rounds existed in a few rural practices, yet they were treated as a favour rather than as ordinary pharmacy work. In Carlisle, a small independent pharmacy began a weekday round in April 2009 after several older customers missed doses because the bus into town no longer stopped near their street. The first round covered eleven houses. The driver used a handwritten list, and after one icy month with two missed calls the owner nearly ended the service.\n\nB\nThe round continued because a district nurse began telling patients which pharmacy still delivered, and because a lunch club on the edge of the city kept a copy of the delivery days beside the tea urn. A printed card in the surgery waiting room produced almost no new names. Interviews carried out later found that many regular customers had first heard of the round from a carer or a neighbour. The pharmacy website was rarely mentioned. That pattern does not prove that clinic talk caused the later rise in deliveries. It does show that a working round can remain unknown to anyone who never meets that particular nurse.\n\nC\nWhen the pharmacy asked the local health board for support, the form wanted the number of drops, the mileage and the cost of fuel. Those figures were easy to type. They could not record the conversation on a doorstep about a new tablet, or the relief of finding a blister pack ready on a Monday. A pharmacist later wrote that the form rewarded counted drops, while a safe explanation of a dose change was hard to score.\n\nD\nCritics sometimes argue that delivery rounds weaken the high-street pharmacy and that patients should collect medicines themselves. Regular users of the Carlisle round reject that view. For them the round is ordinary health infrastructure. It brings a labelled pack to the door and lets a pharmacist check that the list still matches the prescription. Later reviews refused a sentimental account of the first months. Some packs arrived without a large-print list, two drivers had no way to confirm that the right person had answered, and a few customers were left with unused tablets because nobody asked what had changed. The reviewers did not call for the round to stop. They asked for large-print sheets, a simple identity check and a short call when a dose changed.\n\nE\nA 2018 survey of regular round customers in three northern towns found that many could name the day their pack usually arrived and explain why a missed delivery mattered. People who used the round only once or twice rarely managed the same explanation. The authors were careful: the result does not prove that the round caused that knowledge. People who already managed several medicines may simply have been more likely to join. Even so, the survey challenged the idea that a pharmacy round is only a convenience for people who dislike queues. Customers were learning how their weekly pack was organised, and which changes needed a conversation rather than a silent swap.\n\nF\nNot every expansion worked. Two schemes promised same-day drops across a whole county and added evening slots, then struggled to cover the extra hours when driver numbers fell. The projects that lasted kept the same delivery days for several years, published times that customers believed, and asked drivers to wait a full minute if a person was walking slowly to the door. Grand launches photographed well in a local paper. The quieter rounds were the ones still running five winters later.\n\nG\nHealth boards and pharmacy owners now have to decide whether delivery rounds are a specialist extra or ordinary local infrastructure. A large-print list, a fixed weekday and a driver who knows the door can help. Users in the Carlisle interviews still wanted a person they could ask about a tablet without arranging a formal consultation. A pharmacist who rang after a dose change was mentioned more often than a tracking app. The writers concluded that repeat medicines work best when the round is treated as part of ordinary care, rather than as a favour granted after a missed collection.\n\nA pharmacy round does not need a branded van. It needs delivery days that stay still long enough for customers to trust them, a driver who knows which door sticks, and an owner willing to keep the round going when the first icy month looks costly. Towns that treat delivery as a short trial often stop it just as housebound patients start to depend on the weekly pack. Towns that treat it as ordinary pharmacy work give people time to take the right tablet on the right day without travelling into town."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-024-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about tracking apps",
+        "ii Why buses improve dose memory",
+        "iii A fragile first weekday round",
+        "iv When counted drops hid a dose explanation",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest rounds that kept running",
+        "viii Learning why a missed delivery mattered",
+        "ix How customers actually heard about the round"
+      ],
+      "explanation": {
+        "evidence": "after one icy month with two missed calls the owner nearly ended the service",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the Carlisle pharmacy round.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word pharmacy.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-024-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about tracking apps",
+        "ii Why buses improve dose memory",
+        "iii A fragile first weekday round",
+        "iv When counted drops hid a dose explanation",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest rounds that kept running",
+        "viii Learning why a missed delivery mattered",
+        "ix How customers actually heard about the round"
+      ],
+      "explanation": {
+        "evidence": "many regular customers had first heard of the round from a carer or a neighbour",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about how customers found the round.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-024-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about tracking apps",
+        "ii Why buses improve dose memory",
+        "iii A fragile first weekday round",
+        "iv When counted drops hid a dose explanation",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest rounds that kept running",
+        "viii Learning why a missed delivery mattered",
+        "ix How customers actually heard about the round"
+      ],
+      "explanation": {
+        "evidence": "the form rewarded counted drops, while a safe explanation of a dose change was hard to score",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the health-board form missed a safe dose explanation.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not pick a heading about closure; the pharmacy was asking for support.",
+        "tip": "Counted drops versus a dose explanation is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-024-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about tracking apps",
+        "ii Why buses improve dose memory",
+        "iii A fragile first weekday round",
+        "iv When counted drops hid a dose explanation",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest rounds that kept running",
+        "viii Learning why a missed delivery mattered",
+        "ix How customers actually heard about the round"
+      ],
+      "explanation": {
+        "evidence": "Later reviews refused a sentimental account of the first months.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a sentimental story and lists early faults.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose a closure heading; the reviewers did not call for the round to stop.",
+        "tip": "Refusing sentiment is not the same as declaring the round finished."
+      }
+    },
+    {
+      "id": "R3-024-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about tracking apps",
+        "ii Why buses improve dose memory",
+        "iii A fragile first weekday round",
+        "iv When counted drops hid a dose explanation",
+        "v Why every later expansion failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest rounds that kept running",
+        "viii Learning why a missed delivery mattered",
+        "ix How customers actually heard about the round"
+      ],
+      "explanation": {
+        "evidence": "The quieter rounds were the ones still running five winters later.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed county schemes with quieter rounds that lasted.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose 'why every later expansion failed'; some projects lasted.",
+        "tip": "A heading that says every expansion failed is too strong."
+      }
+    },
+    {
+      "id": "R3-024-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a safe explanation of a dose change was easy to score on the health-board form.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a safe explanation of a dose change was hard to score",
+        "trap": "paraphrase",
+        "whyWrong": "The pharmacist said a safe explanation of a dose change was hard to score.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-024-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims every opening pack arrived with a large-print list.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Some packs arrived without a large-print list",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says some packs arrived without a large-print list.",
+        "improve": "Look at paragraph D for the condition of the early round.",
+        "avoid": "Do not confuse later requests for large-print sheets with a claim that they were already supplied.",
+        "tip": "A missing large-print list contradicts every pack arriving with one."
+      }
+    },
+    {
+      "id": "R3-024-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks high-street pharmacies should stop serving patients at the counter.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "could stand at a pharmacy counter",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage mentions the pharmacy counter, but it never says counters should close.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a delivery round as a ban on counter collections.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-024-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a large-print list can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A large-print list, a fixed weekday and a driver who knows the door can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a large-print list can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-024-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Carlisle interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A sentimental account of the first months",
+        "B A person they could ask about a tablet without arranging a formal consultation",
+        "C Same-day drops across a whole county"
+      ],
+      "explanation": {
+        "evidence": "Users in the Carlisle interviews still wanted a person they could ask about a tablet without arranging a formal consultation.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted an informal person to ask about a tablet.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the sentimental option; later reviews refused a sentimental account of the first months.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-024-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects published times that customers ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published times that customers believed",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says customers believed the published times.",
+        "improve": "Find the sentence that matches the summary.",
+        "avoid": "Do not write quieter, which describes the rounds rather than the times.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-024-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two schemes later struggled to ______.",
+      "answer": "cover the extra hours",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then struggled to cover the extra hours when driver numbers fell",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to cover the extra hours.",
+        "improve": "Find the sentence that matches the summary.",
+        "avoid": "Do not write driver numbers, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-024-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a small independent pharmacy in Carlisle begin a weekday round?",
+      "answer": "2009",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "began a weekday round in April 2009",
+        "trap": "distractor",
+        "whyWrong": "The Carlisle round began in 2009. The 2018 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}
