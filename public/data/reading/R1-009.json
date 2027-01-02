@@ -1,1 +1,253 @@
-{"id": "R1-009", "skill": "reading", "section": 1, "title": "Everyday texts 9: bus pass in Newcastle", "scenario": "A notice, an advert and a timetable about bus pass in Newcastle.", "texts": [{"id": "R1-009-A", "title": "Desk notice", "kind": "notice", "body": "NEWCASTLE BUS PASS NOTICE\nFrom next Thursday, the bus pass desk is open from 10:00 to 16:30. Morning appointments before 10:00 are by arrangement only. Children under 12 must stay with an adult. The side room closes at 16:00. Please sign the book at the desk. This notice does not mention any fee for using the side room. The desk wrote that Lucy Walsh can leave a contact number at the quiet waiting area any time before 9.15 on Thursday. The note for this visit also mentions Forge Lane and booking reference BK0900. The December note for Oliver Mensah says the appointment in Newcastle moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions King Street and booking reference BK0901. The desk confirmed that Jamal Clarke should carry a proof of address when asking about the bus pass arrangements in Newcastle. The note for this visit also mentions Mill Lane and booking reference BK0902. The desk added that Noah Begum should bring the appointment card before 13.20 on Monday. The note for this visit also mentions Harbour Road and booking reference BK0903. Callum Fraser can leave a spare set of keys at the desk nearest the window when arriving early for the bus pass visit in Newcastle. The note for this visit also mentions Station Approach and booking reference BK0904. On Wednesday in August, The desk said, Hassan Duffy should arrive at 15.10 and wait at the room at the end of the corridor. The note for this visit also mentions Victoria Avenue and booking reference BK0905. The desk asked Leo Iqbal to bring a short covering note and to read the Newcastle notice before asking about bus pass. The note for this visit also mentions Church Path and booking reference BK0906. The Newcastle team keeps spare copies of the induction sheet at the first-floor desk in case a bus pass booking changes. The note for this visit also mentions Oak Crescent and booking reference BK0907. If a passport photograph is missing, The desk explained, the Newcastle desk can discuss bus pass but cannot finish the booking for Ryan Shah. The note for this visit also mentions Market Square and booking reference BK0908. The desk mentioned a Monday queue at the noticeboard by reception, usually worst just before 10.05, when Ibrahim Patel and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK0909."}, {"id": "R1-009-B", "title": "Session advert", "kind": "advert", "body": "Newcastle session: bus pass\n5 weekly meetings. Fee \u00a35 for local staff and \u00a311 for others. Book at the library desk or by email. The first meeting includes a printed guide. Late booking is possible only if places remain. Bring a pencil and a named folder. Noah Patel telephoned the Newcastle office in January and was told to wait at the side entrance. The note for this visit also mentions Harbour Road and booking reference BK1200. The tutor wrote that Callum Okafor can leave a proof of address at the first-floor desk any time before 14.45 on Tuesday. The note for this visit also mentions Station Approach and booking reference BK1201. The May note for Hassan Hughes says the appointment in Newcastle moved to 15.10, beside the quiet waiting area. The note for this visit also mentions Victoria Avenue and booking reference BK1202. The tutor confirmed that Leo Khan should carry a spare set of keys when asking about the bus pass arrangements in Newcastle. The note for this visit also mentions Church Path and booking reference BK1203. The tutor added that Daniel Nowak should bring the concession letter before 8.40 on Friday. The note for this visit also mentions Oak Crescent and booking reference BK1204. Ryan Campbell can leave a short covering note at the covered bay outside when arriving early for the bus pass visit in Newcastle. The note for this visit also mentions Market Square and booking reference BK1205. On Monday in January, The tutor said, Ibrahim Silva should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Quay Side and booking reference BK1206. The tutor asked Ben Ahmed to bring a passport photograph and to read the Newcastle notice before asking about bus pass. The note for this visit also mentions Forge Lane and booking reference BK1207. The Newcastle team keeps spare copies of the booking reference at the side entrance in case a bus pass booking changes. The note for this visit also mentions King Street and booking reference BK1208. If a named folder is missing, The tutor explained, the Newcastle desk can discuss bus pass but cannot finish the booking for Priya Walsh. The note for this visit also mentions Mill Lane and booking reference BK1209."}, {"id": "R1-009-C", "title": "Link timetable", "kind": "timetable", "body": "Newcastle community link\nThursday times: 08:19 town hall, 08:45 library, 09:14 bus pass desk, 09:40 station.\nThe link does not run on bank holidays. Folded bicycles are not carried. A concession fare needs a valid staff pass. The clerk wrote that Lucy Walsh can leave a contact number at the quiet waiting area any time before 9.15 on Thursday. The note for this visit also mentions Forge Lane and booking reference BK0900. The December note for Oliver Mensah says the appointment in Newcastle moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions King Street and booking reference BK0901. The clerk confirmed that Jamal Clarke should carry a proof of address when asking about the bus pass arrangements in Newcastle. The note for this visit also mentions Mill Lane and booking reference BK0902. The clerk added that Noah Begum should bring the appointment card before 13.20 on Monday. The note for this visit also mentions Harbour Road and booking reference BK0903. Callum Fraser can leave a spare set of keys at the desk nearest the window when arriving early for the bus pass visit in Newcastle. The note for this visit also mentions Station Approach and booking reference BK0904. On Wednesday in August, The clerk said, Hassan Duffy should arrive at 15.10 and wait at the room at the end of the corridor. The note for this visit also mentions Victoria Avenue and booking reference BK0905. The clerk asked Leo Iqbal to bring a short covering note and to read the Newcastle notice before asking about bus pass. The note for this visit also mentions Church Path and booking reference BK0906. The Newcastle team keeps spare copies of the induction sheet at the first-floor desk in case a bus pass booking changes. The note for this visit also mentions Oak Crescent and booking reference BK0907. If a passport photograph is missing, The clerk explained, the Newcastle desk can discuss bus pass but cannot finish the booking for Ryan Shah. The note for this visit also mentions Market Square and booking reference BK0908. The clerk mentioned a Monday queue at the noticeboard by reception, usually worst just before 10.05, when Ibrahim Patel and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK0909. For the bus pass visit in Newcastle, The clerk recommended that Ben Okafor arrive with a named folder and wait at the small office behind the counter. The note for this visit also mentions Forge Lane and booking reference BK0910. The clerk said the 13.20 slot on Wednesday is kept for Amelia Hughes, who already sent the previous receipt to the Newcastle office. The note for this visit also mentions King Street and booking reference BK0911. The clerk reminded everyone that Priya Khan's papers should include a list of questions, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK0912. The clerk pointed out that the room at the end of the corridor closes at 15.10 on Friday, so later questions from Hannah Nowak go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK0913. Before the February visit in Newcastle, The clerk asked for a signed consent slip to be checked against the booking in Sofia Campbell's name. The note for this visit also mentions Station Approach and booking reference BK0914. Grace Silva telephoned the Newcastle office in April and was told to wait at the first-floor desk. The note for this visit also mentions Victoria Avenue and booking reference BK0915."}], "questions": [{"id": "R1-009-1", "number": 1, "type": "true-false-not-given", "prompt": "Early appointments can be arranged.", "answer": "TRUE", "explanation": {"evidence": "Morning appointments before 10:00 are by arrangement only", "trap": "paraphrase", "whyWrong": "The notice says early appointments are by arrangement.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: Morning appointments before 10:00 are by arrangement only", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: TRUE."}}, {"id": "R1-009-2", "number": 2, "type": "true-false-not-given", "prompt": "The side room stays open until 16:30.", "answer": "FALSE", "explanation": {"evidence": "The side room closes at 16:00", "trap": "distractor", "whyWrong": "The desk stays open until 16:30, but the side room closes at 16:00.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: The side room closes at 16:00", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-009-3", "number": 3, "type": "true-false-not-given", "prompt": "Visitors must pay to use the side room.", "answer": "NOT GIVEN", "explanation": {"evidence": "This notice does not mention any fee for using the side room.", "trap": "ng-vs-false", "whyWrong": "The notice is silent about a side-room fee, so the answer is Not Given.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: This notice does not mention any fee for using the side room.", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: NOT GIVEN."}}, {"id": "R1-009-4", "number": 4, "type": "true-false-not-given", "prompt": "Young children may attend without an adult.", "answer": "FALSE", "explanation": {"evidence": "must stay with an adult", "trap": "paraphrase", "whyWrong": "Children below the stated age must stay with an adult.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: must stay with an adult", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-009-5", "number": 5, "type": "short-answer", "prompt": "Where must visitors sign?", "answer": "desk", "explanation": {"evidence": "sign the book at the desk", "trap": "paraphrase", "whyWrong": "They sign at the desk.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: sign the book at the desk", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: desk."}, "wordLimit": 1}, {"id": "R1-009-6", "number": 6, "type": "sentence-completion", "prompt": "Local staff pay \u00a3", "answer": "5", "explanation": {"evidence": "Fee \u00a35 for local staff", "trap": "distractor", "whyWrong": "Local staff pay \u00a35. Others pay more.", "improve": "Make the answer fit the grammar of the sentence and the word limit. In this item the evidence is: Fee \u00a35 for local staff", "avoid": "Do not copy a whole clause if the gap needs a short phrase.", "tip": "The sentence is usually a paraphrase of one line in the text or recording. Target answer for this question: 5."}, "wordLimit": 1}, {"id": "R1-009-7", "number": 7, "type": "mcq-single", "prompt": "How can people book?", "answer": "C", "explanation": {"evidence": "library desk or by email", "trap": "incomplete", "whyWrong": "Booking is possible at the library desk or by email.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: library desk or by email", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: C."}, "options": ["A Library desk only", "B Email only", "C Library desk or email"]}, {"id": "R1-009-8", "number": 8, "type": "true-false-not-given", "prompt": "A printed guide is included in the first meeting.", "answer": "TRUE", "explanation": {"evidence": "The first meeting includes a printed guide", "trap": "paraphrase", "whyWrong": "The first meeting includes a printed guide.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: The first meeting includes a printed guide", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: TRUE."}}, {"id": "R1-009-9", "number": 9, "type": "short-answer", "prompt": "When does the link reach the station?", "answer": "09:40", "explanation": {"evidence": "09:40 station", "trap": "distractor", "whyWrong": "The station time is 09:40.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: 09:40 station", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 09:40."}, "wordLimit": 1, "alternatives": ["9:40", "9.40"]}, {"id": "R1-009-10", "number": 10, "type": "true-false-not-given", "prompt": "The link runs on bank holidays.", "answer": "FALSE", "explanation": {"evidence": "does not run on bank holidays", "trap": "paraphrase", "whyWrong": "The timetable says the link does not run on bank holidays.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: does not run on bank holidays", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-009-11", "number": 11, "type": "true-false-not-given", "prompt": "Folded bicycles may be carried.", "answer": "FALSE", "explanation": {"evidence": "Folded bicycles are not carried", "trap": "paraphrase", "whyWrong": "Folded bicycles are not carried.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: Folded bicycles are not carried", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-009-12", "number": 12, "type": "matching-information", "prompt": "Which text mentions a staff pass? A notice B advert C timetable", "answer": "C", "explanation": {"evidence": "valid staff pass", "trap": "paraphrase", "whyWrong": "Only the timetable mentions a staff pass.", "improve": "Scan for the specific fact, then name the paragraph or text that contains it. In this item the evidence is: valid staff pass", "avoid": "Do not choose a paragraph that only mentions the same topic in general.", "tip": "The information may be paraphrased, so scan for meaning. Target answer for this question: C."}}, {"id": "R1-009-13", "number": 13, "type": "matching-information", "prompt": "Which text gives opening hours? A notice B advert C timetable", "answer": "A", "explanation": {"evidence": "open from 10:00 to 16:30", "trap": "paraphrase", "whyWrong": "The notice gives the opening hours.", "improve": "Scan for the specific fact, then name the paragraph or text that contains it. In this item the evidence is: open from 10:00 to 16:30", "avoid": "Do not choose a paragraph that only mentions the same topic in general.", "tip": "The information may be paraphrased, so scan for meaning. Target answer for this question: A."}}, {"id": "R1-009-14", "number": 14, "type": "sentence-completion", "prompt": "Late booking is possible only if", "answer": "places remain", "explanation": {"evidence": "only if places remain", "trap": "paraphrase", "whyWrong": "Late booking depends on places remaining.", "improve": "Make the answer fit the grammar of the sentence and the word limit. In this item the evidence is: only if places remain", "avoid": "Do not copy a whole clause if the gap needs a short phrase.", "tip": "The sentence is usually a paraphrase of one line in the text or recording. Target answer for this question: places remain."}, "wordLimit": 2}], "instructions": "Read the texts and answer questions 1\u201314."}
+{
+  "id": "R1-009",
+  "skill": "reading",
+  "section": 1,
+  "title": "Everyday texts 9: bus pass in Newcastle",
+  "scenario": "A notice, an advert and a timetable about bus pass in Newcastle.",
+  "texts": [
+    {
+      "id": "R1-009-A",
+      "title": "Haymarket TravelShop notice",
+      "kind": "notice",
+      "body": "HAYMARKET TRAVELSHOP — APPLYING FOR A BUS PASS\n\nThe TravelShop inside Haymarket Metro station is open from 07:30 to 18:00 on weekdays and from 09:00 to 16:00 on Saturdays. It is closed on Sundays.\n\nTo apply for a pass, bring photo ID and proof of a Newcastle address dated within the last three months. A council tax bill is accepted. A handwritten rent receipt is not accepted.\n\nApplicants aged 16 or over may apply alone. Anyone under 16 must apply with a parent or carer.\n\nThe photo booth beside the ticket machines closes at 17:30. A printed photo costs £4. Staff cannot print a photo from a phone.\n\nPlease take a numbered ticket from the machine by the entrance. Bags larger than a small backpack must be left in the lockers by the lifts. The lockers take a £1 coin, which is returned with the key.\n\nThe notice explains how to apply, but it does not say whether a lost pass can be replaced on the same day."
+    },
+    {
+      "id": "R1-009-B",
+      "title": "Young person 16-18 pass advert",
+      "kind": "advert",
+      "body": "Young person 16-18 bus pass — Nexus TravelShop\n\nFrom Monday 5 May, the 16-18 pass can be collected at Haymarket TravelShop. Applicants must be 16, 17 or 18 on the day they apply.\n\nThe pass costs £12 for one month and £30 for three months. Pay at the TravelShop counter or online through the Nexus account page. Cash is accepted at the counter only.\n\nEach successful applicant receives a plastic card on the day. A paper receipt is not valid for travel.\n\nThe monthly pass covers buses inside Tyne and Wear. It does not cover the Metro. If a card is faulty, the TravelShop will issue a replacement rather than a refund.\n\nPlease bring a passport-style photo if you do not want to use the booth. Photos taken in sunglasses will be refused."
+    },
+    {
+      "id": "R1-009-C",
+      "title": "Metro Saturday timetable",
+      "kind": "timetable",
+      "body": "Tyne and Wear Metro — Saturday service to Haymarket\n\nSouth Shields 09:04\nMonument 09:21\nHaymarket 09:24\nRegent Centre 09:33\nAirport 09:47\n\nThe Saturday Metro does not run a full service on Christmas Day. After 09:24 trains from Haymarket towards the Airport leave every 12 minutes.\n\nA Metro day ticket costs £4.60. Bus passes are not valid on the Metro. Folding bikes travel free at any time if they are covered. Standard bikes are not carried on Saturday afternoons.\n\nHaymarket Metro station is linked to the TravelShop by a short indoor walkway. Trains do not wait if a passenger is still buying a ticket at the gate."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R1-009-1",
+      "number": 1,
+      "type": "true-false-not-given",
+      "prompt": "The TravelShop is open on Saturday afternoons.",
+      "answer": "TRUE",
+      "explanation": {
+        "evidence": "from 09:00 to 16:00 on Saturdays",
+        "trap": "paraphrase",
+        "whyWrong": "Saturday hours run until 16:00, so the TravelShop is open on Saturday afternoons.",
+        "improve": "Match the statement to the Saturday hours, not the weekday hours.",
+        "avoid": "Do not use the weekday closing time of 18:00 for a Saturday question.",
+        "tip": "Weekday and Saturday hours are listed in the same sentence."
+      }
+    },
+    {
+      "id": "R1-009-2",
+      "number": 2,
+      "type": "true-false-not-given",
+      "prompt": "A handwritten rent receipt is accepted as proof of address.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "A handwritten rent receipt is not accepted.",
+        "trap": "paraphrase",
+        "whyWrong": "The notice rejects a handwritten rent receipt.",
+        "improve": "Look for a direct contradiction of the document named in the statement.",
+        "avoid": "Do not treat a council tax bill as the only possible document.",
+        "tip": "False needs the text to say the opposite of the statement."
+      }
+    },
+    {
+      "id": "R1-009-3",
+      "number": 3,
+      "type": "true-false-not-given",
+      "prompt": "A lost pass can be replaced on the same day.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "it does not say whether a lost pass can be replaced on the same day",
+        "trap": "ng-vs-false",
+        "whyWrong": "The notice mentions same-day replacement only to say the information is missing, so the claim is Not Given.",
+        "improve": "If the text withholds the information, choose Not Given rather than False.",
+        "avoid": "Do not use the faulty-card replacement rule in the advert as a lost-pass rule.",
+        "tip": "A faulty card and a lost pass are different situations."
+      }
+    },
+    {
+      "id": "R1-009-4",
+      "number": 4,
+      "type": "true-false-not-given",
+      "prompt": "A 15-year-old may apply for a pass alone.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "Anyone under 16 must apply with a parent or carer.",
+        "trap": "paraphrase",
+        "whyWrong": "Anyone under 16 must apply with a parent or carer, so a 15-year-old cannot apply alone.",
+        "improve": "Turn the age rule into the specific age in the question.",
+        "avoid": "Do not confuse the apply-alone age of 16 with the 16-18 pass in the advert.",
+        "tip": "Two different age rules appear across the set."
+      }
+    },
+    {
+      "id": "R1-009-5",
+      "number": 5,
+      "type": "short-answer",
+      "prompt": "How much does a printed photo cost at the booth?",
+      "answer": "£4",
+      "alternatives": ["4", "four pounds"],
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "A printed photo costs £4.",
+        "trap": "distractor",
+        "whyWrong": "A booth photo costs £4. The locker coin is £1 and the pass prices are higher.",
+        "improve": "Take the photo price from the notice, not the pass prices in the advert.",
+        "avoid": "Do not copy £12 or £30.",
+        "tip": "Several prices appear across the three texts."
+      }
+    },
+    {
+      "id": "R1-009-6",
+      "number": 6,
+      "type": "sentence-completion",
+      "prompt": "A one-month 16-18 pass costs £ ______.",
+      "answer": "12",
+      "alternatives": ["£12", "twelve"],
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "The pass costs £12 for one month and £30 for three months.",
+        "trap": "distractor",
+        "whyWrong": "A one-month pass costs £12. A three-month pass costs £30.",
+        "improve": "Check which length of pass the gap refers to.",
+        "avoid": "Do not pick the three-month price because it appears in the same sentence.",
+        "tip": "Adverts often print two pass prices side by side."
+      }
+    },
+    {
+      "id": "R1-009-7",
+      "number": 7,
+      "type": "mcq-single",
+      "prompt": "How can people pay for the 16-18 pass?",
+      "answer": "C",
+      "options": [
+        "A At the TravelShop counter only",
+        "B Online through the Nexus account page only",
+        "C At the TravelShop counter or online"
+      ],
+      "explanation": {
+        "evidence": "Pay at the TravelShop counter or online through the Nexus account page.",
+        "trap": "incomplete",
+        "whyWrong": "Both the counter and the Nexus account page are accepted payment routes.",
+        "improve": "Reject options that mention only one of the two methods.",
+        "avoid": "Do not choose counter-only because cash is mentioned later.",
+        "tip": "Cash is a counter restriction, not a ban on online payment."
+      }
+    },
+    {
+      "id": "R1-009-8",
+      "number": 8,
+      "type": "true-false-not-given",
+      "prompt": "The monthly pass covers the Metro.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "It does not cover the Metro.",
+        "trap": "paraphrase",
+        "whyWrong": "The advert says the monthly pass does not cover the Metro.",
+        "improve": "Watch for a direct negative about Metro travel.",
+        "avoid": "Do not assume a bus pass covers every local service.",
+        "tip": "A direct negative makes the statement False."
+      }
+    },
+    {
+      "id": "R1-009-9",
+      "number": 9,
+      "type": "note-completion",
+      "prompt": "A paper receipt is not valid for ______.",
+      "answer": "travel",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "A paper receipt is not valid for travel.",
+        "trap": "paraphrase",
+        "whyWrong": "The advert says a paper receipt is not valid for travel.",
+        "improve": "Copy the word that completes the note.",
+        "avoid": "Do not write plastic card or refund.",
+        "tip": "The gap needs the purpose that the receipt cannot serve."
+      }
+    },
+    {
+      "id": "R1-009-10",
+      "number": 10,
+      "type": "short-answer",
+      "prompt": "At what time does the Saturday Metro from South Shields reach Haymarket?",
+      "answer": "09:24",
+      "alternatives": ["9:24", "9.24"],
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Haymarket 09:24",
+        "trap": "distractor",
+        "whyWrong": "Haymarket is 09:24. Nearby times belong to Monument and Regent Centre.",
+        "improve": "Read the stop name before you copy the time.",
+        "avoid": "Do not take 09:21 or 09:33.",
+        "tip": "Timetables punish a quick glance at the wrong line."
+      }
+    },
+    {
+      "id": "R1-009-11",
+      "number": 11,
+      "type": "true-false-not-given",
+      "prompt": "Standard bikes are carried on Saturday afternoons.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "Standard bikes are not carried on Saturday afternoons.",
+        "trap": "paraphrase",
+        "whyWrong": "The timetable says standard bikes are not carried on Saturday afternoons.",
+        "improve": "Watch for a direct negative about standard bikes.",
+        "avoid": "Do not apply the folding-bike rule to standard bikes.",
+        "tip": "Folding bikes and standard bikes have different rules."
+      }
+    },
+    {
+      "id": "R1-009-12",
+      "number": 12,
+      "type": "matching-information",
+      "prompt": "Which text mentions a Metro day ticket price? A notice B advert C timetable",
+      "answer": "C",
+      "explanation": {
+        "evidence": "A Metro day ticket costs £4.60.",
+        "trap": "paraphrase",
+        "whyWrong": "Only the timetable gives a Metro day ticket price.",
+        "improve": "Scan each short text for the specific fact.",
+        "avoid": "Do not choose the advert because it also mentions the Metro.",
+        "tip": "A statement that a pass does not cover the Metro is not a ticket price."
+      }
+    },
+    {
+      "id": "R1-009-13",
+      "number": 13,
+      "type": "matching-information",
+      "prompt": "Which text gives the TravelShop opening hours? A notice B advert C timetable",
+      "answer": "A",
+      "explanation": {
+        "evidence": "The TravelShop inside Haymarket Metro station is open from 07:30 to 18:00 on weekdays",
+        "trap": "paraphrase",
+        "whyWrong": "The notice lists the TravelShop hours.",
+        "improve": "Opening hours for the TravelShop belong to the notice, not the Metro times.",
+        "avoid": "Do not pick the timetable because it also contains clock times.",
+        "tip": "Match the information type, not just the presence of numbers."
+      }
+    },
+    {
+      "id": "R1-009-14",
+      "number": 14,
+      "type": "sentence-completion",
+      "prompt": "Photos taken in ______ will be refused.",
+      "answer": "sunglasses",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Photos taken in sunglasses will be refused.",
+        "trap": "paraphrase",
+        "whyWrong": "The advert refuses photos taken in sunglasses.",
+        "improve": "Copy the word that completes the grammar of the sentence.",
+        "avoid": "Do not write passport-style photo.",
+        "tip": "The gap needs the refused photo condition."
+      }
+    }
+  ],
+  "instructions": "Read the texts and answer questions 1–14."
+}
