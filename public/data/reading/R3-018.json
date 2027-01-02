@@ -1,1 +1,276 @@
-{"id": "R3-018", "skill": "reading", "section": 3, "title": "Oral History in local life", "scenario": "A long passage about oral history.", "texts": [{"id": "R3-018-P", "title": "Oral History in local life", "kind": "passage", "body": "Oral History in Preston\n\nA\nIn 2010, local people began keeping notes on oral history in Preston. Before the September visit in Preston, Fatima Patel asked for a spare set of keys to be checked against the booking in Ben Okafor's name. The note for this visit also mentions Forge Lane and booking reference BK1801. If a signed consent slip is missing, Fatima Patel explained, the Preston desk can discuss oral history but cannot finish the booking for Lucy Clarke. The note for this visit also mentions Forge Lane and booking reference BK1811.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Amelia Hughes telephoned the Preston office in November and was told to wait at the desk nearest the window. The note for this visit also mentions King Street and booking reference BK1802. Fatima Patel mentioned a Monday queue at the side entrance, usually worst just before 15.10, when Oliver Begum and other visitors arrive together. The note for this visit also mentions King Street and booking reference BK1812.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Fatima Patel wrote that Priya Khan can leave a short covering note at the room at the end of the corridor any time before 14.45 on Thursday. The note for this visit also mentions Mill Lane and booking reference BK1803. For the oral history visit in Preston, Fatima Patel recommended that Jamal Fraser arrive with a contact number and wait at the first-floor desk. The note for this visit also mentions Mill Lane and booking reference BK1813.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that oral history caused that skill. The March note for Hannah Nowak says the appointment in Preston moved to 15.10, beside the side entrance. The note for this visit also mentions Harbour Road and booking reference BK1804. Fatima Patel said the 8.40 slot on Wednesday is kept for Noah Duffy, who already sent the staff pass to the Preston office. The note for this visit also mentions Harbour Road and booking reference BK1814.\n\nE\nPolicy writers must decide whether oral history is ordinary infrastructure for Preston. Fatima Patel confirmed that Sofia Campbell should carry a passport photograph when asking about the oral history arrangements in Preston. The note for this visit also mentions Station Approach and booking reference BK1805. Fatima Patel reminded everyone that Callum Iqbal's papers should include a proof of address, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK1815.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Fatima Patel added that Grace Silva should bring the booking reference before 8.40 on Monday. The note for this visit also mentions Victoria Avenue and booking reference BK1806. Fatima Patel pointed out that the small office behind the counter closes at 10.05 on Friday, so later questions from Hassan Owens go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK1816.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Aisha Ahmed can leave a named folder at the noticeboard by reception when arriving early for the oral history visit in Preston. The note for this visit also mentions Church Path and booking reference BK1807. Before the May visit in Preston, Fatima Patel asked for a spare set of keys to be checked against the booking in Leo Shah's name. The note for this visit also mentions Church Path and booking reference BK1817. On Friday in March, Fatima Patel said, Ibrahim Nowak should arrive at 10.05 and wait at the small office behind the counter. The note for this visit also mentions Quay Side and booking reference BK1840. Fatima Patel asked Ben Campbell to bring a list of questions and to read the Preston notice before asking about oral history. The note for this visit also mentions Forge Lane and booking reference BK1841. The Preston team keeps spare copies of a recent utility bill at the desk nearest the window in case a oral history booking changes. The note for this visit also mentions King Street and booking reference BK1842."}], "questions": [{"id": "R3-018-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-018-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-018-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-018-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-018-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-018-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-018-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-018-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-018-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-018-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-018-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-018-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-018-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2010", "explanation": {"evidence": "In 2010", "trap": "distractor", "whyWrong": "The notes began in 2010.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2010", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2010."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-018",
+  "skill": "reading",
+  "section": 3,
+  "title": "Oral History in local life",
+  "scenario": "A long passage about oral history.",
+  "texts": [
+    {
+      "id": "R3-018-P",
+      "title": "Oral history and the voices that a library chose to keep",
+      "kind": "passage",
+      "body": "Oral history and the voices that a library chose to keep\n\nA\nFor much of the last century, a town's recent past in Britain lived in parish registers, local newspapers and the memories of people who rarely wrote those memories down. Oral history groups existed in universities and museums, yet in many places they were treated as specialist research rather than as a public library service. In York, a small recording project began at Explore library in 2012 after a retired bus conductor told staff that whole streets of shop work were disappearing with the people who had done it. The first sessions used a borrowed recorder in a side room. Only nine interviews were finished in the opening year, and after one noisy afternoon beside a building site the organisers nearly paused the project until a quieter room could be found.\n\nB\nThe project continued because a church lunch club began inviting speakers to name a neighbour who might record, and because a market stall holder pinned the session dates beside a tray of apples. A printed leaflet on the library desk drew almost no volunteers. Later interviews with participants found that many speakers had come because a friend or a relative had asked them, not because they had seen a poster. That pattern does not show that lunch-club talk caused the later rise in recordings. It does show that a public archive can stay invisible to anyone who never sits in that particular hall.\n\nC\nWhen the library applied for a second grant, the form asked for hours of tape, visitor numbers at any exhibition and the cost of storage. Those figures were easy to add up. They could not capture the granddaughter who heard her grandfather describe a vanished street, the confidence of a speaker who had never been asked about a working life, or the decision of a family to keep a copy of the recording at home. A coordinator later wrote that the form rewarded counted hours, while a first honest conversation was awkward to tally.\n\nD\nCritics sometimes argue that memory is unreliable, that older speakers will romanticise hardship, or that a library should stick to books. Regular listeners reject that picture. For them a recorded interview is everyday local history: it sits beside the maps and the parish magazines. Later reviews refused a sentimental account of the opening months. Some rooms were noisy, a few consent forms were incomplete, and two speakers said they felt uneasy when a camera was switched on without warning. Recording those faults did not persuade the reviewers to recommend that the project be closed. It led them to ask for a quieter room, clearer consent and a rule that filming needed a separate yes.\n\nE\nA 2021 survey of regular listeners at four northern libraries found that many could name streets and workplaces that had disappeared from the modern map. People who had heard only one short clip could rarely give the same names. The authors were cautious: the survey does not prove that listening caused that knowledge. People who already cared about local history may simply have been more likely to attend. Even so, the results challenged the idea that oral history is only a specialist archive. Listeners were learning how a town had worked, shop by shop and shift by shift, from people who had lived that work.\n\nF\nNot every expansion succeeded. Two ambitious schemes sent touring vans to weekend markets and promised a recording at every stop, then struggled to staff the extra Saturdays when volunteer numbers fell. The projects that lasted were modest. They kept the same library room for several years, published session dates that speakers trusted, and trained volunteers to pause if a person needed a rest. Grand launches photographed well in a council newsletter. The quieter side rooms were the ones still recording five winters later.\n\nG\nLibrarians and councils now have to decide whether oral history is a specialist archive or ordinary public memory. A quieter room, a later weekday hour and a shared listening table can help. Users in the York interviews still wanted a person they could ask how to hear a recording without booking a research appointment. A volunteer at the local-history desk on Thursday afternoons was mentioned more often than a new catalogue app. The writers concluded that a town's recent past works best when voices are treated as public material, not as a private hobby or a last rescue after the speakers have gone.\n\nThe practical lesson from York is modest. An oral history project does not need a touring van or a launch exhibition. It needs a room that remains quiet long enough for speakers to trust the recorder, a volunteer who checks consent, and a library willing to keep the sessions when the first year looks thin. Towns that treat the work as a pilot often stop just as families start to ask for copies. Towns that treat it as ordinary public memory give people time to record a shop, a shift or a vanished street before those details fade.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-018-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why cameras improve memory",
+        "iii A fragile first library recording project",
+        "iv When grant forms missed a first honest conversation",
+        "v Why every later van scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest side rooms that kept recording",
+        "viii Learning how a town had worked",
+        "ix How speakers actually came to record"
+      ],
+      "explanation": {
+        "evidence": "after one noisy afternoon beside a building site the organisers nearly paused the project until a quieter room could be found",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the York recording project.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word library.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-018-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why cameras improve memory",
+        "iii A fragile first library recording project",
+        "iv When grant forms missed a first honest conversation",
+        "v Why every later van scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest side rooms that kept recording",
+        "viii Learning how a town had worked",
+        "ix How speakers actually came to record"
+      ],
+      "explanation": {
+        "evidence": "many speakers had come because a friend or a relative had asked them, not because they had seen a poster",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about lunch-club invitations and market-stall dates.",
+        "improve": "Look at how speakers arrived, not at the later survey.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-018-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why cameras improve memory",
+        "iii A fragile first library recording project",
+        "iv When grant forms missed a first honest conversation",
+        "v Why every later van scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest side rooms that kept recording",
+        "viii Learning how a town had worked",
+        "ix How speakers actually came to record"
+      ],
+      "explanation": {
+        "evidence": "the form rewarded counted hours, while a first honest conversation was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the grant form missed conversation and family copies.",
+        "improve": "The paragraph is about measurement, not about consent forms.",
+        "avoid": "Do not pick a heading about closure; the library was applying for a second grant.",
+        "tip": "Counted hours versus a first honest conversation is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-018-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why cameras improve memory",
+        "iii A fragile first library recording project",
+        "iv When grant forms missed a first honest conversation",
+        "v Why every later van scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest side rooms that kept recording",
+        "viii Learning how a town had worked",
+        "ix How speakers actually came to record"
+      ],
+      "explanation": {
+        "evidence": "Later reviews refused a sentimental account of the opening months.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a sentimental story and lists early faults.",
+        "improve": "Note that the reviewers still wanted the project improved, not closed.",
+        "avoid": "Do not choose a closure heading; the reviewers did not recommend that the project be closed.",
+        "tip": "Refusing sentiment is not the same as declaring the project finished."
+      }
+    },
+    {
+      "id": "R3-018-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why cameras improve memory",
+        "iii A fragile first library recording project",
+        "iv When grant forms missed a first honest conversation",
+        "v Why every later van scheme failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest side rooms that kept recording",
+        "viii Learning how a town had worked",
+        "ix How speakers actually came to record"
+      ],
+      "explanation": {
+        "evidence": "The projects that lasted were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed touring vans with modest side rooms that lasted.",
+        "improve": "The paragraph is about what survived, not about listener knowledge.",
+        "avoid": "Do not choose 'why every later van scheme failed'; some projects lasted.",
+        "tip": "A heading that says every van scheme failed is too strong."
+      }
+    },
+    {
+      "id": "R3-018-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a first honest conversation was easy to record on the grant form.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a first honest conversation was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "The coordinator said a first honest conversation was awkward to tally.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-018-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the opening recording rooms were quiet.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Some rooms were noisy",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says some rooms were noisy.",
+        "improve": "Look at paragraph D for the condition of the early sessions.",
+        "avoid": "Do not confuse later requests for a quieter room with a claim that the rooms were already quiet.",
+        "tip": "A description of noisy rooms contradicts quiet."
+      }
+    },
+    {
+      "id": "R3-018-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks university oral history groups should close.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Oral history groups existed in universities and museums, yet in many places they were treated as specialist research rather than as a public library service.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage says university groups existed, but it never says they should close.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a contrast with library work as a call to close university groups.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-018-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a shared listening table can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A quieter room, a later weekday hour and a shared listening table can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a shared listening table can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-018-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did York interviewees still want?",
+      "answer": "A",
+      "options": [
+        "A A person they could ask how to hear a recording without booking a research appointment",
+        "B A sentimental account of the opening months",
+        "C Touring vans at weekend markets"
+      ],
+      "explanation": {
+        "evidence": "Users in the York interviews still wanted a person they could ask how to hear a recording without booking a research appointment.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted an informal person to ask how to hear a recording.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the sentimental option; later reviews refused a sentimental account of the opening months.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-018-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects published session dates that speakers ______.",
+      "answer": "trusted",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published session dates that speakers trusted",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says speakers trusted the published session dates.",
+        "improve": "Find the sentence about projects that lasted.",
+        "avoid": "Do not write modest, which describes the projects rather than the dates.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-018-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later struggled to ______.",
+      "answer": "staff the extra Saturdays",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then struggled to staff the extra Saturdays when volunteer numbers fell",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to staff the extra Saturdays.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write volunteer numbers, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-018-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a small recording project begin at Explore library in York?",
+      "answer": "2012",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a small recording project began at Explore library in 2012",
+        "trap": "distractor",
+        "whyWrong": "The York project began in 2012. The 2021 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

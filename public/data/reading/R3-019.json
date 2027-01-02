@@ -1,1 +1,276 @@
-{"id": "R3-019", "skill": "reading", "section": 3, "title": "Shared Laundries in local life", "scenario": "A long passage about shared laundries.", "texts": [{"id": "R3-019-P", "title": "Shared Laundries in local life", "kind": "passage", "body": "Shared Laundries in Derby\n\nA\nIn 2011, local people began keeping notes on shared laundries in Derby. Ben Okafor added that Amelia Nowak should bring the printed timetable before 13.20 on Wednesday. The note for this visit also mentions King Street and booking reference BK1901. Ben Okafor pointed out that the first-floor desk closes at 15.10 on Monday, so later questions from Oliver Duffy go to the main desk. The note for this visit also mentions King Street and booking reference BK1911.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Priya Campbell can leave a contact number at the side entrance when arriving early for the shared laundries visit in Derby. The note for this visit also mentions Mill Lane and booking reference BK1902. Before the August visit in Derby, Ben Okafor asked for a named folder to be checked against the booking in Jamal Iqbal's name. The note for this visit also mentions Mill Lane and booking reference BK1912.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. On Friday in February, Ben Okafor said, Hannah Silva should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions Harbour Road and booking reference BK1903. Noah Owens telephoned the Derby office in October and was told to wait at the noticeboard by reception. The note for this visit also mentions Harbour Road and booking reference BK1913.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that shared laundries caused that skill. Ben Okafor asked Sofia Ahmed to bring a proof of address and to read the Derby notice before asking about shared laundries. The note for this visit also mentions Station Approach and booking reference BK1904. Ben Okafor wrote that Callum Shah can leave a list of questions at the small office behind the counter any time before 9.15 on Thursday. The note for this visit also mentions Station Approach and booking reference BK1914.\n\nE\nPolicy writers must decide whether shared laundries is ordinary infrastructure for Derby. The Derby team keeps spare copies of the appointment card at the noticeboard by reception in case a shared laundries booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK1905. The February note for Hassan Patel says the appointment in Derby moved to 10.05, beside the covered bay outside. The note for this visit also mentions Victoria Avenue and booking reference BK1915.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. If a spare set of keys is missing, Ben Okafor explained, the Derby desk can discuss shared laundries but cannot finish the booking for Aisha Walsh. The note for this visit also mentions Church Path and booking reference BK1906. Ben Okafor confirmed that Leo Okafor should carry a signed consent slip when asking about the shared laundries arrangements in Derby. The note for this visit also mentions Church Path and booking reference BK1916.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Ben Okafor mentioned a Wednesday queue at the covered bay outside, usually worst just before 10.05, when Chloe Mensah and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK1907. Ben Okafor added that Daniel Hughes should bring the printed timetable before 13.20 on Monday. The note for this visit also mentions Oak Crescent and booking reference BK1917. For the shared laundries visit in Derby, Ben Okafor recommended that Ben Ahmed arrive with a short covering note and wait at the desk nearest the window. The note for this visit also mentions Forge Lane and booking reference BK1940. Ben Okafor said the 13.20 slot on Monday is kept for Amelia Brennan, who already sent the induction sheet to the Derby office. The note for this visit also mentions King Street and booking reference BK1941. Ben Okafor reminded everyone that Priya Walsh's papers should include a passport photograph, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK1942. Ben Okafor pointed out that the first-floor desk closes at 15.10 on Wednesday, so later questions from Hannah Mensah go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK1943."}], "questions": [{"id": "R3-019-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-019-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-019-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-019-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-019-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-019-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-019-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-019-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-019-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-019-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-019-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-019-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-019-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2011", "explanation": {"evidence": "In 2011", "trap": "distractor", "whyWrong": "The notes began in 2011.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2011", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2011."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-019",
+  "skill": "reading",
+  "section": 3,
+  "title": "Shared Laundries in local life",
+  "scenario": "A long passage about shared laundries.",
+  "texts": [
+    {
+      "id": "R3-019-P",
+      "title": "Shared laundries and the wash that a flat could not finish at home",
+      "kind": "passage",
+      "body": "Shared laundries and the wash that a flat could not finish at home\n\nA\nFor decades a household wash in a British flat often meant a small machine in a kitchen, a trip to a high-street launderette, or clothes dried on a rack that left the rooms damp. Shared estate laundries had been common in post-war blocks, yet many closed as private machines became cheaper, and the remaining rooms were treated as a leftover rather than as ordinary housing kit. In Manchester, a shared laundry reopened in a Hulme basement in 2017 after tenants told the housing office that drying clothes indoors was feeding mould and that a single duvet wash at a commercial shop cost more than some households could spare that week. The first months offered two washers and one dryer. Tokens were sold at the caretaker's hatch, and after a winter flood soaked the floor the housing team nearly locked the basement for good.\n\nB\nThe laundry stayed open because a tenants' meeting began explaining the token hours, and because the corner shop pinned the opening times beside the till. A printed sheet in the housing office drew almost no response. Later interviews found that many regular users had heard about the basement from a neighbour or a caretaker, not from the estate website. That pattern does not show that neighbourhood talk caused the later rise in loads. It does show that a useful washroom can stay invisible to anyone who never walks down those particular stairs.\n\nC\nWhen the housing team asked for money to replace the dryer, the form wanted the number of loads, energy use and repair costs. Those figures were simple to collect. They could not capture the student who could wash a duvet before a work placement, the relief of a parent who finished a week's clothes before Monday, or the decision to stop drying shirts on a bedroom radiator. A coordinator later wrote that the form rewarded counted loads, while a first dry week in a damp flat was awkward to tally.\n\nD\nCritics sometimes argue that shared machines will be misused, left dirty, or fought over at busy hours. Regular users reject that picture. For them the laundry is everyday housing kit: it sits beside the bin store and the bike rack. Later inspections refused a nostalgic story of the reopening. The room was cold, the drain was slow, and one washer stood out of order for three weeks. Setting out those faults did not lead the inspectors to demand that the basement be shut. It led them to ask for a warmer room, a faster drain and a same-day notice when a machine failed.\n\nE\nA 2022 survey of regular users at four estate laundries found that many could describe a weekly wash routine and name the hours when the basement was quietest. People who had used a laundry only once could rarely give the same account. The authors were careful: the survey does not prove that the laundry caused that routine. People who already planned their week tightly may simply have been more likely to return. Even so, the results challenged the idea that a shared laundry is only a stopgap for broken machines. Users were learning how to finish a household wash without filling a small flat with steam.\n\nF\nNot every revival succeeded. Two ambitious schemes placed machines in empty shops and promised seven-day opening, then struggled to staff the extra evenings when caretaker hours were cut. The projects that lasted were modest. They kept the same basement for several years, published opening hours that tenants believed, and asked a caretaker to empty the lint traps each morning. Grand reopenings photographed well in a housing newsletter. The quieter basements were the ones still washing five winters later.\n\nG\nHousing teams now have to decide whether a shared laundry is a leftover amenity or ordinary housing infrastructure. A clearer token price, a later weekday hour and a shared folding table can help. Users in the Hulme interviews still wanted a person they could ask about a broken machine without first filling in a formal repair ticket. A caretaker at the hatch on weekday mornings was mentioned more often than a new fault-reporting app. The writers concluded that estate washing works best when a laundry is treated as ordinary housing kit, not as a last resort after damp has already damaged a flat.\n\nThe practical lesson from Hulme is modest. A shared laundry does not need a branded shopfront or a launch day. It needs a basement that stays open long enough for tenants to trust the machines, a caretaker who empties the lint traps, and a housing team willing to keep the room when the first winter looks messy. Estates that treat the laundry as a pilot often close it just as households start to depend on a dry wash. Estates that treat it as ordinary housing kit give tenants time to wash a duvet, a school uniform or a week's work clothes without filling a small flat with steam.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-019-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about fault-reporting apps",
+        "ii Why private machines improve health",
+        "iii A fragile first basement laundry",
+        "iv When forms missed a first dry week",
+        "v Why every later shop scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest basements that kept washing",
+        "viii Learning how to finish a household wash",
+        "ix How users actually heard about the basement"
+      ],
+      "explanation": {
+        "evidence": "after a winter flood soaked the floor the housing team nearly locked the basement for good",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain reopening of the Hulme laundry.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word laundry.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-019-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about fault-reporting apps",
+        "ii Why private machines improve health",
+        "iii A fragile first basement laundry",
+        "iv When forms missed a first dry week",
+        "v Why every later shop scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest basements that kept washing",
+        "viii Learning how to finish a household wash",
+        "ix How users actually heard about the basement"
+      ],
+      "explanation": {
+        "evidence": "many regular users had heard about the basement from a neighbour or a caretaker, not from the estate website",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about tenants' meetings and shop notices.",
+        "improve": "Look at how people found the basement, not at the later survey.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-019-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about fault-reporting apps",
+        "ii Why private machines improve health",
+        "iii A fragile first basement laundry",
+        "iv When forms missed a first dry week",
+        "v Why every later shop scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest basements that kept washing",
+        "viii Learning how to finish a household wash",
+        "ix How users actually heard about the basement"
+      ],
+      "explanation": {
+        "evidence": "the form rewarded counted loads, while a first dry week in a damp flat was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the form missed dry weeks and household relief.",
+        "improve": "The paragraph is about measurement, not about drainage.",
+        "avoid": "Do not pick a heading about closure; the team was asking for a new dryer.",
+        "tip": "Counted loads versus a first dry week is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-019-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about fault-reporting apps",
+        "ii Why private machines improve health",
+        "iii A fragile first basement laundry",
+        "iv When forms missed a first dry week",
+        "v Why every later shop scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest basements that kept washing",
+        "viii Learning how to finish a household wash",
+        "ix How users actually heard about the basement"
+      ],
+      "explanation": {
+        "evidence": "Later inspections refused a nostalgic story of the reopening.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a nostalgic story and lists early faults.",
+        "improve": "Note that the inspectors still wanted the laundry improved, not shut.",
+        "avoid": "Do not choose a closure heading; the inspectors did not demand that the basement be shut.",
+        "tip": "Refusing nostalgia is not the same as declaring the laundry finished."
+      }
+    },
+    {
+      "id": "R3-019-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about fault-reporting apps",
+        "ii Why private machines improve health",
+        "iii A fragile first basement laundry",
+        "iv When forms missed a first dry week",
+        "v Why every later shop scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest basements that kept washing",
+        "viii Learning how to finish a household wash",
+        "ix How users actually heard about the basement"
+      ],
+      "explanation": {
+        "evidence": "The projects that lasted were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed shop schemes with modest basements that lasted.",
+        "improve": "The paragraph is about what survived, not about wash routines.",
+        "avoid": "Do not choose 'why every later shop scheme failed'; some projects lasted.",
+        "tip": "A heading that says every shop scheme failed is too strong."
+      }
+    },
+    {
+      "id": "R3-019-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a first dry week in a damp flat was easy to record on the form.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a first dry week in a damp flat was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "The coordinator said a first dry week in a damp flat was awkward to tally.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-019-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the reopened laundry room was warm.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The room was cold",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the room was cold.",
+        "improve": "Look at paragraph D for the condition of the early laundry.",
+        "avoid": "Do not confuse later requests for a warmer room with a claim that the room was already warm.",
+        "tip": "A description of a cold room contradicts warm."
+      }
+    },
+    {
+      "id": "R3-019-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks high-street launderettes should stop selling duvet washes.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "a single duvet wash at a commercial shop cost more than some households could spare that week",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage says a commercial duvet wash was expensive, but it never says shops should stop selling washes.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a description of cost as a ban on sales.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-019-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a clearer token price can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A clearer token price, a later weekday hour and a shared folding table can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a clearer token price can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-019-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Hulme interviewees still want?",
+      "answer": "C",
+      "options": [
+        "A A nostalgic story of the reopening",
+        "B Machines placed in empty shops",
+        "C A person they could ask about a broken machine without first filling in a formal repair ticket"
+      ],
+      "explanation": {
+        "evidence": "Users in the Hulme interviews still wanted a person they could ask about a broken machine without first filling in a formal repair ticket.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted an informal person to ask about a broken machine.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the nostalgic option; later inspections refused a nostalgic story of the reopening.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-019-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects published opening hours that tenants ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published opening hours that tenants believed",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says tenants believed the published opening hours.",
+        "improve": "Find the sentence about projects that lasted.",
+        "avoid": "Do not write modest, which describes the projects rather than the hours.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-019-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later struggled to ______.",
+      "answer": "staff the extra evenings",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then struggled to staff the extra evenings when caretaker hours were cut",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to staff the extra evenings.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write caretaker hours, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-019-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a shared laundry reopen in a Hulme basement?",
+      "answer": "2017",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a shared laundry reopened in a Hulme basement in 2017",
+        "trap": "distractor",
+        "whyWrong": "The Hulme laundry reopened in 2017. The 2022 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

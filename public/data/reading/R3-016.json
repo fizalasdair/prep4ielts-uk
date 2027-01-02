@@ -1,1 +1,275 @@
-{"id": "R3-016", "skill": "reading", "section": 3, "title": "Market Halls in local life", "scenario": "A long passage about market halls.", "texts": [{"id": "R3-016-P", "title": "Market Halls in local life", "kind": "passage", "body": "Market Halls in Dundee\n\nA\nIn 2008, local people began keeping notes on market halls in Dundee. Ryan Fraser can leave a signed consent slip at the first-floor desk when arriving early for the market halls visit in Dundee. The note for this visit also mentions Market Square and booking reference BK1601. Before the March visit in Dundee, Chloe Owens asked for a passport photograph to be checked against the booking in Mei Campbell's name. The note for this visit also mentions Market Square and booking reference BK1611.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. On Monday in September, Chloe Owens said, Ibrahim Duffy should arrive at 10.05 and wait at the quiet waiting area. The note for this visit also mentions Quay Side and booking reference BK1602. Fatima Silva telephoned the Dundee office in May and was told to wait at the small office behind the counter. The note for this visit also mentions Quay Side and booking reference BK1612.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Chloe Owens asked Ben Iqbal to bring a contact number and to read the Dundee notice before asking about market halls. The note for this visit also mentions Forge Lane and booking reference BK1603. Chloe Owens wrote that Lucy Ahmed can leave a named folder at the covered bay outside any time before 14.45 on Saturday. The note for this visit also mentions Forge Lane and booking reference BK1613.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that market halls caused that skill. The Dundee team keeps spare copies of the staff pass at the small office behind the counter in case a market halls booking changes. The note for this visit also mentions King Street and booking reference BK1604. The September note for Oliver Brennan says the appointment in Dundee moved to 15.10, beside the desk nearest the window. The note for this visit also mentions King Street and booking reference BK1614.\n\nE\nPolicy writers must decide whether market halls is ordinary infrastructure for Dundee. If a proof of address is missing, Chloe Owens explained, the Dundee desk can discuss market halls but cannot finish the booking for Priya Shah. The note for this visit also mentions Mill Lane and booking reference BK1605. Chloe Owens confirmed that Jamal Walsh should carry a list of questions when asking about the market halls arrangements in Dundee. The note for this visit also mentions Mill Lane and booking reference BK1615.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Chloe Owens mentioned a Friday queue at the desk nearest the window, usually worst just before 15.10, when Hannah Patel and other visitors arrive together. The note for this visit also mentions Harbour Road and booking reference BK1606. Chloe Owens added that Noah Mensah should bring a recent utility bill before 8.40 on Wednesday. The note for this visit also mentions Harbour Road and booking reference BK1616.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. For the market halls visit in Dundee, Chloe Owens recommended that Sofia Okafor arrive with a spare set of keys and wait at the room at the end of the corridor. The note for this visit also mentions Station Approach and booking reference BK1607. Callum Clarke can leave a signed consent slip at the first-floor desk when arriving early for the market halls visit in Dundee. The note for this visit also mentions Station Approach and booking reference BK1617. Chloe Owens said the 8.40 slot on Wednesday is kept for Daniel Owens, who already sent the concession letter to the Dundee office. The note for this visit also mentions Oak Crescent and booking reference BK1640. Chloe Owens reminded everyone that Ryan Shah's papers should include a short covering note, dated and easy to read. The note for this visit also mentions Market Square and booking reference BK1641. Chloe Owens pointed out that the quiet waiting area closes at 10.05 on Friday, so later questions from Ibrahim Patel go to the main desk. The note for this visit also mentions Quay Side and booking reference BK1642."}], "questions": [{"id": "R3-016-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-016-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-016-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-016-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-016-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-016-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-016-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-016-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-016-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-016-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-016-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-016-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-016-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2008", "explanation": {"evidence": "In 2008", "trap": "distractor", "whyWrong": "The notes began in 2008.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2008", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2008."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-016",
+  "skill": "reading",
+  "section": 3,
+  "title": "Market Halls in local life",
+  "scenario": "A long passage about market halls.",
+  "texts": [
+    {
+      "id": "R3-016-P",
+      "title": "Market halls and the roof that still shelters a weekly shop",
+      "kind": "passage",
+      "body": "Market halls and the roof that still shelters a weekly shop\n\nA\nCovered market halls once stood at the centre of many British towns. Traders sold meat, cloth and household goods under one roof, so shoppers could finish a weekly round without walking between open stalls in the rain. As supermarkets spread, several halls closed or became storage. Those that survived were often treated as heritage attractions rather than as ordinary places to buy food. In Bolton, the Victorian market hall faced a closure threat in 2010 after footfall fell and two fish stalls stood empty through a wet autumn. The roof leaked above the central aisle, rents were unpaid, and after a consultant's report the council nearly voted to turn the building into a car park.\n\nB\nThe hall stayed open because a butchers' row began sharing a Saturday advertisement in the local paper, and because a nearby bus driver started telling passengers which entrance was still unlocked before nine. A tourism leaflet showed the ironwork and said almost nothing about prices. Interviews carried out later found that many regular shoppers had learned which stalls remained from a neighbour or a workmate, not from the council website. That pattern does not prove that local talk caused the later rise in Saturday trade. It does show that a working hall can look half-closed to anyone who only glances at the locked side doors.\n\nC\nWhen the council applied for regeneration money, the forms asked for stall occupancy, rental income and visitor counts on event days. Those figures were easy to collect at the entrance. They could not capture the conversation between a trader and a customer who wanted a cheaper cut, the confidence of an older shopper who knew the hall floor, or the decision to buy vegetables there rather than take a bus to an out-of-town store. A markets officer later wrote that the returns rewarded counted visitors, while a useful Tuesday shop was awkward to tally.\n\nD\nCritics sometimes describe market halls as outdated buildings that cannot compete with supermarket prices, and they argue that public money should go elsewhere. Regular shoppers reject that picture. For them the hall is everyday retail: it sits beside the bus station and the post office. Later surveys refused a sentimental account of the older trading years. Some aisles were poorly lit, a few stalls sold goods past their date, and people using wheelchairs found the side ramp steep in rain. Recording those faults did not lead the surveyors to call for the hall to close. It led them to ask for better lighting, a daily food check and a gentler ramp at the quieter entrance.\n\nE\nA 2018 study of regular shoppers in Bolton, Bury and Rochdale found that many could name the stalls they used most often and the mornings when fish was freshest. Occasional visitors who came only for a Christmas fair could rarely name those stalls. The authors were cautious: the study does not prove that shopping in the hall caused that knowledge. People who already preferred independent traders may simply have been more likely to return. Even so, the results challenged the idea that a market hall is only a backdrop for festivals. Shoppers were learning a second map of the town centre, organised around opening hours, cheap cuts and the stalls that still wrapped goods in paper.\n\nF\nTwo ambitious schemes added evening food courts and a craft market on the upper gallery, then struggled to staff the extra hours when traders would not stay after four. The changes that lasted were modest. They kept the same core trading days for several years, published stall lists that shoppers believed, and asked traders to keep one entrance open on wet weekday mornings. Grand relaunches photographed well at a civic reception. The quieter weekday hall was the one still trading when the roof repairs finished in 2021.\n\nG\nMarkets officers now have to decide whether a hall is a heritage venue or ordinary town-centre shopping. Clearer stall signs, a later Saturday finish and a shared cold store can help. Shoppers interviewed in Bolton still wanted a person at the office who could say which stalls were open without a formal enquiry. A clerk at the desk from eight until noon was mentioned more often than a new stall-finder app. The writers concluded that a market hall works best when it is treated as a place to buy food, not as a building that comes alive only when a festival is booked.\n\nThe practical lesson from Bolton is modest. A market hall does not need a new brand or a launch photograph with a mayor. It needs trading days that stay still long enough for shoppers to learn them, a trader who knows a regular customer, and a council willing to keep the roof repaired when the first winter looks disappointing. Towns that treat the hall as an experiment often close stalls just as shoppers begin to rely on a Saturday round.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-016-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about stall-finder apps",
+        "ii Why festivals improve shopping skill",
+        "iii A fragile Victorian hall under threat",
+        "iv When regeneration forms missed a useful Tuesday shop",
+        "v Why every later revival failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest trading changes that lasted",
+        "viii Learning which stalls and mornings mattered"
+      ],
+      "explanation": {
+        "evidence": "after a consultant's report the council nearly voted to turn the building into a car park",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain position of the Bolton market hall.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word hall.",
+        "tip": "The opening paragraph is about origins and threat, not later policy."
+      }
+    },
+    {
+      "id": "R3-016-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about stall-finder apps",
+        "ii Why festivals improve shopping skill",
+        "iii A fragile Victorian hall under threat",
+        "iv When regeneration forms missed a useful Tuesday shop",
+        "v Why every later revival failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest trading changes that lasted",
+        "viii Learning which stalls and mornings mattered",
+        "ix How shoppers actually learned which stalls remained"
+      ],
+      "explanation": {
+        "evidence": "many regular shoppers had learned which stalls remained from a neighbour or a workmate",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about local talk and a bus driver's advice.",
+        "improve": "Look at how shoppers found remaining stalls, not at the later study.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-016-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about stall-finder apps",
+        "ii Why festivals improve shopping skill",
+        "iii A fragile Victorian hall under threat",
+        "iv When regeneration forms missed a useful Tuesday shop",
+        "v Why every later revival failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest trading changes that lasted",
+        "viii Learning which stalls and mornings mattered",
+        "ix How shoppers actually learned which stalls remained"
+      ],
+      "explanation": {
+        "evidence": "the returns rewarded counted visitors, while a useful Tuesday shop was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why regeneration forms missed a useful Tuesday shop.",
+        "improve": "The paragraph is about measurement, not about lighting.",
+        "avoid": "Do not pick a heading about closure; the council was applying for regeneration money.",
+        "tip": "Counted visitors versus a useful Tuesday shop is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-016-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about stall-finder apps",
+        "ii Why festivals improve shopping skill",
+        "iii A fragile Victorian hall under threat",
+        "iv When regeneration forms missed a useful Tuesday shop",
+        "v Why every later revival failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest trading changes that lasted",
+        "viii Learning which stalls and mornings mattered",
+        "ix How shoppers actually learned which stalls remained"
+      ],
+      "explanation": {
+        "evidence": "Later surveys refused a sentimental account of the older trading years.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a sentimental story and lists faults.",
+        "improve": "Note that the surveyors still wanted the hall improved, not closed.",
+        "avoid": "Do not choose a closure heading; the surveyors did not call for the hall to close.",
+        "tip": "Refusing sentiment is not the same as declaring the hall finished."
+      }
+    },
+    {
+      "id": "R3-016-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about stall-finder apps",
+        "ii Why festivals improve shopping skill",
+        "iii A fragile Victorian hall under threat",
+        "iv When regeneration forms missed a useful Tuesday shop",
+        "v Why every later revival failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest trading changes that lasted",
+        "viii Learning which stalls and mornings mattered",
+        "ix How shoppers actually learned which stalls remained"
+      ],
+      "explanation": {
+        "evidence": "The changes that lasted were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed schemes with modest changes that lasted.",
+        "improve": "The paragraph is about what survived, not about shopper knowledge.",
+        "avoid": "Do not choose 'why every later revival failed'; some changes lasted.",
+        "tip": "A heading that says every revival failed is too strong."
+      }
+    },
+    {
+      "id": "R3-016-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a useful Tuesday shop was easy to record on the regeneration forms.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a useful Tuesday shop was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "The markets officer said a useful Tuesday shop was awkward to tally.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-016-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the side ramp was gentle and easy in rain.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "people using wheelchairs found the side ramp steep in rain",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says people using wheelchairs found the side ramp steep in rain.",
+        "improve": "Look at paragraph D for the condition of the hall.",
+        "avoid": "Do not confuse later requests for a gentler ramp with a claim that the ramp was already gentle.",
+        "tip": "A description of a steep ramp contradicts a claim that it was gentle."
+      }
+    },
+    {
+      "id": "R3-016-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks supermarkets should be banned from town centres.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "As supermarkets spread, several halls closed or became storage.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage says halls closed as supermarkets spread, but it never says supermarkets should be banned from town centres.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a historical description as a ban.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-016-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks clearer stall signs can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Clearer stall signs, a later Saturday finish and a shared cold store can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that clearer stall signs can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-016-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Bolton shoppers still want?",
+      "answer": "B",
+      "options": [
+        "A A sentimental account of the older trading years",
+        "B A person at the office who could say which stalls were open without a formal enquiry",
+        "C Evening food courts on the upper gallery"
+      ],
+      "explanation": {
+        "evidence": "Shoppers interviewed in Bolton still wanted a person at the office who could say which stalls were open without a formal enquiry.",
+        "trap": "paraphrase",
+        "whyWrong": "Shoppers wanted an informal person at the office to say which stalls were open.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the sentimental option; later surveys refused a sentimental account of the older trading years.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-016-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting changes published stall lists that shoppers ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published stall lists that shoppers believed",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says shoppers believed the published stall lists.",
+        "improve": "Find the sentence about changes that lasted.",
+        "avoid": "Do not write modest, which describes the changes rather than the lists.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-016-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later struggled to ______.",
+      "answer": "staff the extra hours",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then struggled to staff the extra hours when traders would not stay after four",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to staff the extra hours.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write traders would not stay, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-016-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the Bolton market hall face a closure threat?",
+      "answer": "2010",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "faced a closure threat in 2010",
+        "trap": "distractor",
+        "whyWrong": "The Bolton hall faced a closure threat in 2010. The 2018 date belongs to the later study.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the study year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

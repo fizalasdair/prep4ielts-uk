@@ -1,1 +1,281 @@
-{"id": "R3-004", "skill": "reading", "section": 3, "title": "Library Vans in local life", "scenario": "A long passage about library vans.", "texts": [{"id": "R3-004-P", "title": "Library Vans in local life", "kind": "passage", "body": "Library Vans in Sheffield\n\nA\nIn 1996, local people began keeping notes on library vans in Sheffield. If a named folder is missing, Grace Nowak explained, the Sheffield desk can discuss library vans but cannot finish the booking for Aisha Fraser. The note for this visit also mentions Church Path and booking reference BK0401. Grace Nowak confirmed that Leo Campbell should carry a spare set of keys when asking about the library vans arrangements in Sheffield. The note for this visit also mentions Church Path and booking reference BK0411.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Grace Nowak mentioned a Monday queue at the quiet waiting area, usually worst just before 15.10, when Chloe Duffy and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK0402. Grace Nowak added that Daniel Silva should bring the concession letter before 8.40 on Friday. The note for this visit also mentions Oak Crescent and booking reference BK0412.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. For the library vans visit in Sheffield, Grace Nowak recommended that Mei Iqbal arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Market Square and booking reference BK0403. Ryan Ahmed can leave a short covering note at the covered bay outside when arriving early for the library vans visit in Sheffield. The note for this visit also mentions Market Square and booking reference BK0413.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that library vans caused that skill. Grace Nowak said the 8.40 slot on Wednesday is kept for Fatima Owens, who already sent a recent utility bill to the Sheffield office. The note for this visit also mentions Quay Side and booking reference BK0404. On Monday in September, Grace Nowak said, Ibrahim Brennan should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Quay Side and booking reference BK0414.\n\nE\nPolicy writers must decide whether library vans is ordinary infrastructure for Sheffield. Grace Nowak reminded everyone that Lucy Shah's papers should include a signed consent slip, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK0405. Grace Nowak asked Ben Walsh to bring a passport photograph and to read the Sheffield notice before asking about library vans. The note for this visit also mentions Forge Lane and booking reference BK0415.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Grace Nowak pointed out that the desk nearest the window closes at 10.05 on Friday, so later questions from Oliver Patel go to the main desk. The note for this visit also mentions King Street and booking reference BK0406. The Sheffield team keeps spare copies of the booking reference at the side entrance in case a library vans booking changes. The note for this visit also mentions King Street and booking reference BK0416.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Before the July visit in Sheffield, Grace Nowak asked for a contact number to be checked against the booking in Jamal Okafor's name. The note for this visit also mentions Mill Lane and booking reference BK0407. If a named folder is missing, Grace Nowak explained, the Sheffield desk can discuss library vans but cannot finish the booking for Priya Clarke. The note for this visit also mentions Mill Lane and booking reference BK0417. Grace Owens telephoned the Sheffield office in January and was told to wait at the side entrance. The note for this visit also mentions Victoria Avenue and booking reference BK0440. Grace Nowak wrote that Aisha Shah can leave a proof of address at the first-floor desk any time before 14.45 on Thursday. The note for this visit also mentions Church Path and booking reference BK0441. The May note for Chloe Patel says the appointment in Sheffield moved to 15.10, beside the quiet waiting area. The note for this visit also mentions Oak Crescent and booking reference BK0442. Grace Nowak confirmed that Mei Okafor should carry a spare set of keys when asking about the library vans arrangements in Sheffield. The note for this visit also mentions Market Square and booking reference BK0443."}], "questions": [{"id": "R3-004-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-004-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-004-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-004-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-004-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-004-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-004-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-004-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-004-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-004-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-004-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-004-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-004-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1996", "explanation": {"evidence": "In 1996", "trap": "distractor", "whyWrong": "The notes began in 1996.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1996", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1996."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-004",
+  "skill": "reading",
+  "section": 3,
+  "title": "Library Vans in local life",
+  "scenario": "A long passage about library vans.",
+  "texts": [
+    {
+      "id": "R3-004-P",
+      "title": "Library vans and the villages between branches",
+      "kind": "passage",
+      "body": "Library vans and the villages between branches\n\nA\nMobile libraries became a familiar sight on British country roads after the Second World War, when county councils tried to reach villages that had no branch building. A converted coach would stop beside a shop, a school gate or a war memorial, open its side, and lend books for three weeks. In Herefordshire, a regular van service to the Golden Valley began in 1954, using a vehicle that had previously carried newspapers. Early stops were short, the shelves leaned on bends, and winter mud kept some farms off the route. The van still gave isolated readers a wider choice than a parish box of donated novels.\n\nB\nThe service depended on habits that never appeared in a county brochure. Drivers learned which farm dogs barked and which readers wanted large-print westerns left on the step if they were out haymaking. In the 1970s, many borrowers in the Golden Valley heard the timetable from a postman rather than from a printed leaflet. The pattern shows that a van can be well used and still be poorly understood by people who have just moved into a village. One driver kept a notebook of requests, because the official order form took six weeks to return a title from the county store.\n\nC\nFrom the 1990s, library managers were asked to justify vans with issue figures, cost per mile and the number of stops completed on time. Those measures were easy to collect from a ticket machine. They could not record a conversation with a housebound reader, the decision of a parent to bring children to the step, or the quiet use of the van as a place to ask about bus times. County librarian Ruth Adeyemi wrote in 2006 that the forms trained staff to talk about routes, and that a ten-minute talk beside a village shop was hard to count as an issue. Some drivers began to shorten stops so the daily sheet would look efficient.\n\nD\nCritics of mobile libraries often describe them as a sentimental leftover from a time before home internet. Regular borrowers reject that picture. For them the van is ordinary provision: it brings a reserved novel, a spoken-word disc, or help with a form that cannot be completed on a weak phone signal. Later reviews of the Herefordshire service did not pretend the old vehicles were comfortable. The steps were steep, the heating failed on high lanes, and readers with walking frames struggled to board. Naming those faults did not lead Adeyemi to scrap the route. It led her to request a low-floor vehicle, a handrail and a printed list of stops in larger type.\n\nE\nCuts after 2010 closed several rural branches and, in some counties, the vans that had replaced them. Herefordshire reduced the Golden Valley round from weekly to fortnightly in 2014, then restored a weekly stop at Peterchurch after a petition from the primary school. A 2017 survey of regular van users in three western counties found that many could name the next three stops on their route without looking at a card. People who borrowed only a few times a year rarely managed the same recall. The authors warned that the survey does not show that using the van caused that knowledge. People who already travelled the lanes for work may have been more willing to wait at a stop. The findings still challenged the view that a mobile library is only a box of books on wheels.\n\nF\nNot every redesign succeeded. One county replaced its vans with a volunteer car scheme, then found that volunteers could not carry large-print stock or help with catalogue searches. Another county added evening stops in market towns, then withdrew them when driver hours ran out. The more durable Herefordshire changes were modest. Managers kept the same Tuesday round for five years, published times that readers could rely on, and trained drivers to wait two extra minutes if a reader was walking from a nearby cottage. A new vehicle photographed well at relaunch. The quieter timetable was still operating in 2022.\n\nG\nCounty officers now face a choice: keep the van as a specialist rural extra, or treat it as ordinary library provision. Clearer stop signs, a later afternoon call and a folding seat outside the van can help. Borrowers interviewed in Peterchurch still wanted a person who could renew a loan without a formal appointment at the market-town branch. A driver willing to take a spoken reservation was mentioned more often than a new self-service locker in the village hall. The 2017 writers argued that a van earns trust as a moving branch, rather than as a leftover withdrawn whenever fuel prices rise.\n\nThe Golden Valley offers a limited lesson. Villages need a published round that stays unchanged long enough to be learned, a driver who knows which cottage has no letterbox, and a county willing to keep the service when issue figures dip for a season. A route treated as a trial is often cancelled just as new readers begin to rely on the stop."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-004-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "ii",
+      "options": [
+        "i Why every county scrapped vans after 2010",
+        "ii A post-war van reaching villages without a branch",
+        "iii How internet access improved rural reading",
+        "iv Informal habits that kept the Golden Valley round alive",
+        "v What issue figures could not record",
+        "vi Faults in old vehicles that reviews chose to fix",
+        "vii Cuts, a petition and a survey of route knowledge",
+        "viii Modest timetable changes that outlasted relaunches",
+        "ix What Peterchurch borrowers still wanted from a driver"
+      ],
+      "explanation": {
+        "evidence": "In Herefordshire, a regular van service to the Golden Valley began in 1954, using a vehicle that had previously carried newspapers.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the post-war start of mobile libraries and the 1954 Golden Valley service.",
+        "improve": "Choose the heading that covers the origin of the van, not the later cuts.",
+        "avoid": "Do not pick a heading about scrapping; the early service continued despite mud and short stops.",
+        "tip": "The opening paragraph is about beginnings, not about later surveys."
+      }
+    },
+    {
+      "id": "R3-004-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iv",
+      "options": [
+        "i Why every county scrapped vans after 2010",
+        "ii A post-war van reaching villages without a branch",
+        "iii How internet access improved rural reading",
+        "iv Informal habits that kept the Golden Valley round alive",
+        "v What issue figures could not record",
+        "vi Faults in old vehicles that reviews chose to fix",
+        "vii Cuts, a petition and a survey of route knowledge",
+        "viii Modest timetable changes that outlasted relaunches",
+        "ix What Peterchurch borrowers still wanted from a driver"
+      ],
+      "explanation": {
+        "evidence": "many borrowers in the Golden Valley heard the timetable from a postman rather than from a printed leaflet",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about drivers' local knowledge, word of mouth and a notebook of requests.",
+        "improve": "Look at how the round actually worked, not at the later cost forms.",
+        "avoid": "Do not choose the issue-figures heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one detail such as farm dogs."
+      }
+    },
+    {
+      "id": "R3-004-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i Why every county scrapped vans after 2010",
+        "ii A post-war van reaching villages without a branch",
+        "iii How internet access improved rural reading",
+        "iv Informal habits that kept the Golden Valley round alive",
+        "v What issue figures could not record",
+        "vi Faults in old vehicles that reviews chose to fix",
+        "vii Cuts, a petition and a survey of route knowledge",
+        "viii Modest timetable changes that outlasted relaunches",
+        "ix What Peterchurch borrowers still wanted from a driver"
+      ],
+      "explanation": {
+        "evidence": "a ten-minute talk beside a village shop was hard to count as an issue",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why route forms missed conversations, parents and questions about bus times.",
+        "improve": "The paragraph is about measurement, not about vehicle heating.",
+        "avoid": "Do not pick a heading about scrapping; managers were still running the vans.",
+        "tip": "Issues versus conversation is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-004-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why every county scrapped vans after 2010",
+        "ii A post-war van reaching villages without a branch",
+        "iii How internet access improved rural reading",
+        "iv Informal habits that kept the Golden Valley round alive",
+        "v What issue figures could not record",
+        "vi Faults in old vehicles that reviews chose to fix",
+        "vii Cuts, a petition and a survey of route knowledge",
+        "viii Modest timetable changes that outlasted relaunches",
+        "ix What Peterchurch borrowers still wanted from a driver"
+      ],
+      "explanation": {
+        "evidence": "Naming those faults did not lead Adeyemi to scrap the route.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D lists steep steps, failed heating and boarding difficulties, then describes the improvements Adeyemi requested.",
+        "improve": "Note that the writer still wanted the route improved, not ended.",
+        "avoid": "Do not choose a scrapping heading; Adeyemi did not scrap the route.",
+        "tip": "Listing faults is not the same as declaring the van finished."
+      }
+    },
+    {
+      "id": "R3-004-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "viii",
+      "options": [
+        "i Why every county scrapped vans after 2010",
+        "ii A post-war van reaching villages without a branch",
+        "iii How internet access improved rural reading",
+        "iv Informal habits that kept the Golden Valley round alive",
+        "v What issue figures could not record",
+        "vi Faults in old vehicles that reviews chose to fix",
+        "vii Cuts, a petition and a survey of route knowledge",
+        "viii Modest timetable changes that outlasted relaunches",
+        "ix What Peterchurch borrowers still wanted from a driver"
+      ],
+      "explanation": {
+        "evidence": "The more durable Herefordshire changes were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed volunteer cars and evening stops with a modest Tuesday round that lasted.",
+        "improve": "The paragraph is about what survived, not about what borrowers wanted in Peterchurch.",
+        "avoid": "Do not choose the heading that says every county scrapped vans.",
+        "tip": "A heading that says every county scrapped vans is too strong."
+      }
+    },
+    {
+      "id": "R3-004-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a ten-minute talk beside a village shop was easy to count as an issue.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a ten-minute talk beside a village shop was hard to count as an issue",
+        "trap": "paraphrase",
+        "whyWrong": "Adeyemi wrote that a ten-minute talk was hard to count as an issue.",
+        "improve": "Match the statement to the view reported in paragraph C.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-004-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the old Herefordshire vehicles had easy, shallow steps.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The steps were steep, the heating failed on high lanes, and readers with walking frames struggled to board.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the steps were steep.",
+        "improve": "Look at paragraph D for the condition of the old vehicles.",
+        "avoid": "Do not confuse the later request for a low-floor vehicle with a claim that the old steps were already easy.",
+        "tip": "A description of steep steps contradicts easy, shallow steps."
+      }
+    },
+    {
+      "id": "R3-004-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Ruth Adeyemi later moved to a city library service.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "County librarian Ruth Adeyemi wrote in 2006 that the forms trained staff to talk about routes, and that a ten-minute talk beside a village shop was hard to count as an issue.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Adeyemi as county librarian and does not say whether she later moved to a city service.",
+        "improve": "Separate a named local role from a later move that the article never mentions.",
+        "avoid": "Do not choose NO only because a city post is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-004-9",
+      "number": 9,
+      "type": "mcq-single",
+      "prompt": "Why was the weekly stop at Peterchurch restored?",
+      "answer": "C",
+      "options": [
+        "A Because a new self-service locker opened in the village hall",
+        "B Because evening stops in market towns had spare driver hours",
+        "C Because the primary school organised a petition"
+      ],
+      "explanation": {
+        "evidence": "then restored a weekly stop at Peterchurch after a petition from the primary school",
+        "trap": "wrong-option",
+        "whyWrong": "The weekly stop returned after a school petition. Evening stops were later withdrawn when driver hours ran out.",
+        "improve": "Eliminate options the passage links to other, unsuccessful changes.",
+        "avoid": "Do not choose the locker; borrowers mentioned a driver more often than a locker.",
+        "tip": "The correct option is a paraphrase of paragraph E."
+      }
+    },
+    {
+      "id": "R3-004-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Peterchurch borrowers still want?",
+      "answer": "A",
+      "options": [
+        "A A person who could renew a loan without a formal appointment at the market-town branch",
+        "B A volunteer car scheme instead of a van",
+        "C A county slogan and a launch beside the cathedral"
+      ],
+      "explanation": {
+        "evidence": "Borrowers interviewed in Peterchurch still wanted a person who could renew a loan without a formal appointment at the market-town branch.",
+        "trap": "wrong-option",
+        "whyWrong": "Borrowers wanted informal renewal with a person. The volunteer car scheme could not carry large-print stock or help with catalogue searches.",
+        "improve": "Eliminate options the passage rejects or treats as unnecessary.",
+        "avoid": "Do not choose the volunteer scheme; that redesign failed.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-004-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Managers trained drivers to wait two extra minutes if a reader was walking from a nearby ______.",
+      "answer": "cottage",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "trained drivers to wait two extra minutes if a reader was walking from a nearby cottage",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says drivers waited if a reader was walking from a nearby cottage.",
+        "improve": "Find the sentence about durable Herefordshire changes.",
+        "avoid": "Do not write cathedral, which belongs to the closing lesson about launches.",
+        "tip": "The gap needs the noun that completes the summary."
+      }
+    },
+    {
+      "id": "R3-004-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Herefordshire reduced the Golden Valley round from weekly to fortnightly in ______.",
+      "answer": "2014",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Herefordshire reduced the Golden Valley round from weekly to fortnightly in 2014",
+        "trap": "distractor",
+        "whyWrong": "The round was reduced in 2014. The 2017 date belongs to the later survey.",
+        "improve": "Match the year to the reduction of the round.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Stay inside the one-word limit."
+      }
+    },
+    {
+      "id": "R3-004-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the regular van service to the Golden Valley begin?",
+      "answer": "1954",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a regular van service to the Golden Valley began in 1954",
+        "trap": "distractor",
+        "whyWrong": "The Golden Valley service began in 1954. The 2006 date belongs to Adeyemi's comments on forms.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the year of the librarian's report.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}
