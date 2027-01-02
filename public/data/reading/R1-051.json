@@ -21,7 +21,7 @@
       "id": "R1-051-C",
       "title": "Saturday schoolwear shuttle timetable",
       "kind": "timetable",
-      "body": "Saturday schoolwear shuttle — York station to Goodramgate\n\nYork railway station 09:08\nExhibition Square 09:19\nGoodramgate Schoolwear 09:27\nStonebow 09:36\nYork railway station 09:51\n\nThe Saturday shuttle does not run on the August bank holiday weekend. Folding scooters are carried only if they fit under a seat. A half fare is available to anyone showing a current York Academy letter.\n\nThe Goodramgate stop is outside the Minster bookshop, a one-minute walk from the shop door. The driver will not wait if Exhibition Square has already made the shuttle late."
+      "body": "Saturday schoolwear shuttle — York station to Goodramgate\n\nYork railway station 09:08\nExhibition Square 09:19\nGoodramgate Schoolwear 09:27\nStonebow 09:36\nYork railway station 09:51\n\nThe Saturday shuttle does not run on the August bank holiday weekend. Folding scooters are carried only if they fit under a seat. Anyone showing a current York Academy letter pays a half fare.\n\nThe Goodramgate stop is outside the Minster bookshop, a one-minute walk from the shop door. The driver will not wait if Exhibition Square has already made the shuttle late."
     }
   ],
   "questions": [
@@ -208,7 +208,7 @@
       "prompt": "Which text mentions a half fare? A notice B advert C timetable",
       "answer": "C",
       "explanation": {
-        "evidence": "A half fare is available to anyone showing a current York Academy letter.",
+        "evidence": "Anyone showing a current York Academy letter pays a half fare.",
         "trap": "paraphrase",
         "whyWrong": "Only the timetable offers a half fare.",
         "improve": "Scan each short text for the specific fare.",

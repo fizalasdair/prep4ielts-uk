@@ -9,7 +9,7 @@
       "id": "R1-005-A",
       "title": "Castle College evening enrolment notice",
       "kind": "notice",
-      "body": "CASTLE COLLEGE — EVENING CLASS ENROLMENT\n\nThe enrolment office on Maid Marian Way is open from 16:30 to 20:00 on Tuesdays and Thursdays. It is closed on other evenings and all day on Sundays.\n\nBring photo ID and a recent utility bill. A student card from another college is accepted as photo ID. A screenshot of a bill on a phone is not accepted.\n\nLearners aged 19 or over pay the adult fee. Anyone aged 16 to 18 pays the concession fee if they show a current school letter.\n\nThe pottery studio on the second floor closes at 21:15. Tools must be washed and returned to the labelled trays before you leave. Clay left on the tables will be thrown away.\n\nPlease sign the fire register by the studio door at the start of every class. Coats should be hung in the corridor, not on the backs of chairs.\n\nThe notice explains enrolment documents, but it does not say whether parking is free in the college car park after 18:00."
+      "body": "CASTLE COLLEGE — EVENING CLASS ENROLMENT\n\nThe enrolment office on Maid Marian Way is open from 16:30 to 20:00 on Tuesdays and Thursdays. It is closed on other evenings and all day on Sundays.\n\nBring photo ID and a recent utility bill. A student card from another college is accepted as photo ID. A photo of a bill shown on a mobile phone is refused.\n\nLearners aged 19 or over pay the adult fee. Anyone aged 16 to 18 pays the concession fee if they show a current school letter.\n\nThe pottery studio on the second floor closes at 21:15. Tools must be washed and returned to the labelled trays before you leave. Clay left on the tables will be thrown away.\n\nPlease sign the fire register by the studio door at the start of every class. Coats should be hung in the corridor, not on the backs of chairs.\n\nThe notice explains enrolment documents, but it does not say whether parking is free in the college car park after 18:00."
     },
     {
       "id": "R1-005-B",
@@ -44,15 +44,15 @@
       "id": "R1-005-2",
       "number": 2,
       "type": "true-false-not-given",
-      "prompt": "A screenshot of a bill on a phone is accepted as proof of address.",
+      "prompt": "A photo of a bill shown on a mobile phone is accepted as proof of address.",
       "answer": "FALSE",
       "explanation": {
-        "evidence": "A screenshot of a bill on a phone is not accepted.",
+        "evidence": "A photo of a bill shown on a mobile phone is refused.",
         "trap": "paraphrase",
-        "whyWrong": "The notice rejects a phone screenshot of a bill.",
+        "whyWrong": "The notice refuses a photo of a bill shown on a mobile phone.",
         "improve": "Look for a direct contradiction of the document named in the statement.",
         "avoid": "Do not treat a utility bill as accepted in every form.",
-        "tip": "The same document can be accepted on paper and refused as a screenshot."
+        "tip": "The same document can be accepted on paper and refused as a phone photo."
       }
     },
     {

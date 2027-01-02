@@ -9,19 +9,19 @@
       "id": "R1-059-A",
       "title": "Sadler Gate heating desk notice",
       "kind": "notice",
-      "body": "SADLER GATE HEATING — DERBY BOILER SERVICING\n\nThe booking desk at 9 Sadler Gate is staffed from 08:00 to 17:00 on weekdays and from 09:00 to 12:00 on Saturdays. There is no Sunday desk.\n\nHome visits cover gas boilers in Derby city homes. Oil boilers must be inspected at the Alfreton Road workshop, not at the house.\n\nBring the last service sheet if you still have it. A clear photo of the boiler data plate is enough if the paper sheet has been lost.\n\nTenants may request a visit, but the landlord must send written consent before the engineer arrives. A voicemail from a neighbour is not accepted as that consent.\n\nThe spare-parts hatch on the yard side closes at 16:15, even when the front desk stays open until 17:00.\n\nPlease wipe muddy boots on the mat inside the door. Engineers cannot start work if a dog is loose in the kitchen.\n\nStaff can show the weekly engineer board beside the kettle. This notice does not say whether a same-day emergency visit can be booked after 15:00."
+      "body": "SADLER GATE HEATING — DERBY BOILER SERVICING\n\nThe booking desk at 9 Sadler Gate is staffed from 08:00 to 17:00 on weekdays and from 09:00 to 12:00 on Saturdays. There is no Sunday desk.\n\nEngineers visit gas boilers in Derby city homes. Oil boilers are inspected at the Alfreton Road workshop, never at the house.\n\nBring the last service sheet if you still have it. If that paper has gone missing, a clear photo of the boiler data plate will do.\n\nTenants may request a visit, but the landlord must send written consent before the engineer arrives. A neighbour's voicemail does not count as that consent.\n\nThe spare-parts hatch on the yard side closes at 16:15, even when the front desk stays open until 17:00.\n\nWipe muddy boots on the mat inside the door. Work cannot start if a dog is loose in the kitchen.\n\nStaff can show the weekly engineer board beside the kettle. The notice is silent on whether a same-day emergency visit can be booked after 15:00."
     },
     {
       "id": "R1-059-B",
       "title": "Autumn boiler service advert",
       "kind": "advert",
-      "body": "Autumn boiler service — Sadler Gate Heating, Derby\n\nWeekday mornings from 6 October to 14 November. Each visit lasts about 45 minutes.\n\nThe charge is £54 for homes on the Derby Warm Streets list and £86 for other homes. Pay by card at Sadler Gate or by bank transfer. Postal orders are refused.\n\nEach household receives a printed carbon-monoxide checklist after the visit. The engineer explains the readings; other family members do not need to stay by the boiler.\n\nMorning slots are capped at 18 homes. A later October date can be offered only while those slots remain. If a visit is cancelled because of flooding on the street, the firm will rearrange the morning rather than return the fee.\n\nPlease leave a clear path from the front door to the boiler. Cats must be shut in another room."
+      "body": "Autumn boiler service — Sadler Gate Heating, Derby\n\nWeekday mornings from 6 October to 14 November. Each visit lasts about 45 minutes.\n\nHomes on the Derby Warm Streets list pay £54. Other homes pay £86. Pay by card at Sadler Gate or by bank transfer. Postal orders are refused.\n\nAfter the visit, each household is handed a printed carbon-monoxide checklist. The engineer talks through the readings; other family members need not stay by the boiler.\n\nMorning slots are capped at 18 homes. Another October date is offered only if a morning still has room. If flooding stops the van reaching the street, the firm will rearrange the morning and will not return the fee.\n\nLeave a clear path from the front door to the boiler. Cats must be shut in another room."
     },
     {
       "id": "R1-059-C",
       "title": "Thursday engineer van timetable",
       "kind": "timetable",
-      "body": "Sadler Gate engineer van — Thursday round in Derby\n\nSadler Gate depot 07:35\nFriar Gate 07:52\nNormanton Road 08:18\nOsmaston Road 08:41\nSadler Gate depot 09:09\n\nThe Thursday van does not run on Christmas Eve or New Year's Eve. Step ladders travel only if they fit behind the rear seats. A reduced call-out charge applies when the customer shows a current Warm Streets card.\n\nThe Normanton Road stop is outside the parade of shops. The van leaves on time even if the previous job overran."
+      "body": "Sadler Gate engineer van — Thursday round in Derby\n\nSadler Gate depot 07:35\nFriar Gate 07:52\nNormanton Road 08:18\nOsmaston Road 08:41\nSadler Gate depot 09:09\n\nThe Thursday van stays in the depot on Christmas Eve and New Year's Eve. Step ladders go on board only when they fit behind the rear seats. Customers who show a current Warm Streets card pay a lower call-out charge.\n\nThe Normanton Road stop is beside the newsagent on the corner. If the previous job ran over, the van still leaves at the printed time."
     }
   ],
   "questions": [
@@ -47,7 +47,7 @@
       "prompt": "Oil boilers can be inspected during a home visit.",
       "answer": "FALSE",
       "explanation": {
-        "evidence": "Oil boilers must be inspected at the Alfreton Road workshop, not at the house.",
+        "evidence": "Oil boilers are inspected at the Alfreton Road workshop, never at the house.",
         "trap": "paraphrase",
         "whyWrong": "Oil boilers must go to the Alfreton Road workshop, not a home visit.",
         "improve": "Read the sentence that separates gas boilers from oil boilers.",
@@ -62,7 +62,7 @@
       "prompt": "A same-day emergency visit can be booked after 15:00.",
       "answer": "NOT GIVEN",
       "explanation": {
-        "evidence": "This notice does not say whether a same-day emergency visit can be booked after 15:00.",
+        "evidence": "The notice is silent on whether a same-day emergency visit can be booked after 15:00.",
         "trap": "ng-vs-false",
         "whyWrong": "The notice mentions a same-day visit only to say the information is missing, so the claim is Not Given.",
         "improve": "If the text refuses to give the information, choose Not Given rather than False.",
@@ -77,9 +77,9 @@
       "prompt": "A neighbour's voicemail is enough landlord consent for a tenant's visit.",
       "answer": "FALSE",
       "explanation": {
-        "evidence": "A voicemail from a neighbour is not accepted as that consent.",
+        "evidence": "A neighbour's voicemail does not count as that consent.",
         "trap": "paraphrase",
-        "whyWrong": "The notice rejects a neighbour's voicemail as landlord consent.",
+        "whyWrong": "The notice says a neighbour's voicemail does not count as landlord consent.",
         "improve": "Look for a direct refusal in the tenant rule.",
         "avoid": "Do not assume any recorded message counts as written consent.",
         "tip": "False needs the text to contradict the statement."
@@ -94,7 +94,7 @@
       "alternatives": ["the mat inside the door", "mat inside door"],
       "wordLimit": 4,
       "explanation": {
-        "evidence": "Please wipe muddy boots on the mat inside the door.",
+        "evidence": "Wipe muddy boots on the mat inside the door.",
         "trap": "paraphrase",
         "whyWrong": "Muddy boots are wiped on the mat inside the door.",
         "improve": "Copy the short place phrase that answers where.",
@@ -111,12 +111,12 @@
       "alternatives": ["£54"],
       "wordLimit": 1,
       "explanation": {
-        "evidence": "The charge is £54 for homes on the Derby Warm Streets list",
+        "evidence": "Homes on the Derby Warm Streets list pay £54.",
         "trap": "distractor",
         "whyWrong": "Warm Streets homes pay £54. Other homes pay £86.",
         "improve": "Check which group the gap refers to before you copy a number.",
-        "avoid": "Do not pick £86 because it appears in the same sentence.",
-        "tip": "Adverts often print two charges side by side."
+        "avoid": "Do not pick £86 because it appears in the next sentence.",
+        "tip": "Adverts often print two charges close together."
       }
     },
     {
@@ -146,9 +146,9 @@
       "prompt": "Each household receives a printed carbon-monoxide checklist after the visit.",
       "answer": "TRUE",
       "explanation": {
-        "evidence": "Each household receives a printed carbon-monoxide checklist after the visit.",
+        "evidence": "After the visit, each household is handed a printed carbon-monoxide checklist.",
         "trap": "paraphrase",
-        "whyWrong": "The advert states that a printed checklist is given after the visit.",
+        "whyWrong": "The advert states that a printed checklist is handed over after the visit.",
         "improve": "Look for the same fact in the advert.",
         "avoid": "Do not confuse the checklist with the last service sheet mentioned in the notice.",
         "tip": "TRUE means the text agrees with the statement."
@@ -178,10 +178,10 @@
       "prompt": "The Thursday van runs on Christmas Eve.",
       "answer": "FALSE",
       "explanation": {
-        "evidence": "The Thursday van does not run on Christmas Eve or New Year's Eve.",
+        "evidence": "The Thursday van stays in the depot on Christmas Eve and New Year's Eve.",
         "trap": "paraphrase",
-        "whyWrong": "The timetable cancels the Thursday van on Christmas Eve.",
-        "improve": "Watch for negative verbs such as does not run.",
+        "whyWrong": "The timetable keeps the Thursday van in the depot on Christmas Eve.",
+        "improve": "Watch for wording that keeps the van off the road.",
         "avoid": "Do not assume every Thursday has a van round.",
         "tip": "A cancelled date makes the statement False."
       }
@@ -193,11 +193,11 @@
       "prompt": "Step ladders are always carried on the van.",
       "answer": "FALSE",
       "explanation": {
-        "evidence": "Step ladders travel only if they fit behind the rear seats.",
+        "evidence": "Step ladders go on board only when they fit behind the rear seats.",
         "trap": "distractor",
         "whyWrong": "Ladders travel only when they fit behind the rear seats, so they are not always carried.",
         "improve": "Words such as always fail if the text adds a condition.",
-        "avoid": "Do not ignore the only-if clause.",
+        "avoid": "Do not ignore the only-when clause.",
         "tip": "A condition turns an always statement into False."
       }
     },
@@ -205,12 +205,12 @@
       "id": "R1-059-12",
       "number": 12,
       "type": "matching-information",
-      "prompt": "Which text mentions a reduced call-out charge? A notice B advert C timetable",
+      "prompt": "Which text mentions a lower call-out charge? A notice B advert C timetable",
       "answer": "C",
       "explanation": {
-        "evidence": "A reduced call-out charge applies when the customer shows a current Warm Streets card.",
+        "evidence": "Customers who show a current Warm Streets card pay a lower call-out charge.",
         "trap": "paraphrase",
-        "whyWrong": "Only the timetable offers a reduced call-out charge.",
+        "whyWrong": "Only the timetable offers a lower call-out charge.",
         "improve": "Scan each short text for the call-out charge.",
         "avoid": "Do not choose the advert because it also mentions the Warm Streets list.",
         "tip": "The same scheme can appear in two texts for different charges."
@@ -235,15 +235,14 @@
       "id": "R1-059-14",
       "number": 14,
       "type": "sentence-completion",
-      "prompt": "A later October date can be offered only while ______.",
-      "answer": "those slots remain",
-      "alternatives": ["slots remain"],
-      "wordLimit": 3,
+      "prompt": "Another October date is offered only if a morning still has ______.",
+      "answer": "room",
+      "wordLimit": 1,
       "explanation": {
-        "evidence": "A later October date can be offered only while those slots remain.",
+        "evidence": "Another October date is offered only if a morning still has room.",
         "trap": "paraphrase",
-        "whyWrong": "A later October date depends on slots remaining.",
-        "improve": "Copy the words that complete the grammar of the sentence.",
+        "whyWrong": "A later October date depends on a morning still having room.",
+        "improve": "Copy the word that completes the grammar of the sentence.",
         "avoid": "Do not write the cap of 18 homes.",
         "tip": "The gap needs the condition, not the maximum number of visits."
       }

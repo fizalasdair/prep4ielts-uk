@@ -29,15 +29,15 @@
       "id": "R1-012-1",
       "number": 1,
       "type": "matching-information",
-      "prompt": "Which text mentions a green lanyard? A notice B advert C timetable",
+      "prompt": "Which text mentions spare lanyards in a labelled drawer? A notice B advert C timetable",
       "answer": "A",
       "explanation": {
-        "evidence": "Volunteers wear a green lanyard while on duty.",
+        "evidence": "Staff keep spare lanyards in the labelled drawer under the office hatch.",
         "trap": "paraphrase",
-        "whyWrong": "The notice says volunteers wear a green lanyard. The timetable mentions the lanyard as well, but the first full description is in the notice.",
-        "improve": "If two texts mention the same object, pick the one the question is really testing, or scan for the fullest mention.",
-        "avoid": "Do not choose the advert, which never mentions a lanyard.",
-        "tip": "The timetable uses the lanyard as a travel pass, but the notice is the text that first describes it."
+        "whyWrong": "Only the notice says spare lanyards are kept in the labelled drawer under the office hatch.",
+        "improve": "Scan each short text for the specific storage place.",
+        "avoid": "Do not choose the timetable because it also mentions a green lanyard.",
+        "tip": "A travel pass and a storage drawer are different details."
       }
     },
     {
@@ -89,7 +89,7 @@
       "id": "R1-012-5",
       "number": 5,
       "type": "short-answer",
-      "prompt": "Where must new volunteers attend a two-hour session before gallery work?",
+      "prompt": "What two-hour session must new volunteers attend before gallery work?",
       "answer": "induction",
       "alternatives": ["an induction", "the induction"],
       "wordLimit": 2,

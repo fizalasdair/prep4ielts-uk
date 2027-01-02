@@ -95,7 +95,7 @@
       "wordLimit": 3,
       "explanation": {
         "evidence": "Outdoor shoes must be left in the wet-side trays.",
-        "trap": "hyphen",
+        "trap": "spelling",
         "whyWrong": "Outdoor shoes go in the wet-side trays.",
         "improve": "Copy the short noun phrase that answers where.",
         "avoid": "Do not write the foyer, which is where pushchairs stay.",
