@@ -1,1 +1,276 @@
-{"id": "R3-053", "skill": "reading", "section": 3, "title": "Harbour Museums in local life", "scenario": "A long passage about harbour museums.", "texts": [{"id": "R3-053-P", "title": "Harbour Museums in local life", "kind": "passage", "body": "Harbour Museums in Aberdeen\n\nA\nIn 1995, local people began keeping notes on harbour museums in Aberdeen. Callum Shah pointed out that the noticeboard by reception closes at 15.10 on Monday, so later questions from Hassan Owens go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK5301. The Aberdeen team keeps spare copies of the printed timetable at the covered bay outside in case a harbour museums booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK5311.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Before the October visit in Aberdeen, Callum Shah asked for a short covering note to be checked against the booking in Leo Shah's name. The note for this visit also mentions Church Path and booking reference BK5302. If a contact number is missing, Callum Shah explained, the Aberdeen desk can discuss harbour museums but cannot finish the booking for Aisha Walsh. The note for this visit also mentions Church Path and booking reference BK5312.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Daniel Patel telephoned the Aberdeen office in December and was told to wait at the covered bay outside. The note for this visit also mentions Oak Crescent and booking reference BK5303. Callum Shah mentioned a Monday queue at the room at the end of the corridor, usually worst just before 10.05, when Chloe Mensah and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK5313.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that harbour museums caused that skill. Callum Shah wrote that Ryan Okafor can leave a passport photograph at the desk nearest the window any time before 9.15 on Thursday. The note for this visit also mentions Market Square and booking reference BK5304. For the harbour museums visit in Aberdeen, Callum Shah recommended that Mei Clarke arrive with a proof of address and wait at the side entrance. The note for this visit also mentions Market Square and booking reference BK5314.\n\nE\nPolicy writers must decide whether harbour museums is ordinary infrastructure for Aberdeen. The April note for Ibrahim Hughes says the appointment in Aberdeen moved to 10.05, beside the room at the end of the corridor. The note for this visit also mentions Quay Side and booking reference BK5305. Callum Shah said the 13.20 slot on Wednesday is kept for Fatima Begum, who already sent the appointment card to the Aberdeen office. The note for this visit also mentions Quay Side and booking reference BK5315.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Callum Shah confirmed that Ben Khan should carry a named folder when asking about the harbour museums arrangements in Aberdeen. The note for this visit also mentions Forge Lane and booking reference BK5306. Callum Shah reminded everyone that Lucy Fraser's papers should include a spare set of keys, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK5316.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Callum Shah added that Amelia Nowak should bring the previous receipt before 13.20 on Monday. The note for this visit also mentions King Street and booking reference BK5307. Callum Shah pointed out that the noticeboard by reception closes at 15.10 on Friday, so later questions from Oliver Duffy go to the main desk. The note for this visit also mentions King Street and booking reference BK5317. Callum Okafor can leave a list of questions at the quiet waiting area when arriving early for the harbour museums visit in Aberdeen. The note for this visit also mentions Station Approach and booking reference BK5340. On Friday in April, Callum Shah said, Hassan Hughes should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions Victoria Avenue and booking reference BK5341. Callum Shah asked Leo Khan to bring a signed consent slip and to read the Aberdeen notice before asking about harbour museums. The note for this visit also mentions Church Path and booking reference BK5342."}], "questions": [{"id": "R3-053-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-053-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-053-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-053-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-053-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-053-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-053-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-053-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-053-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-053-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-053-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-053-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-053-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1995", "explanation": {"evidence": "In 1995", "trap": "distractor", "whyWrong": "The notes began in 1995.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1995", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1995."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-053",
+  "skill": "reading",
+  "section": 3,
+  "title": "Harbour Museums in local life",
+  "scenario": "A long passage about harbour museums.",
+  "texts": [
+    {
+      "id": "R3-053-P",
+      "title": "Coal, rum and rope: what Whitehaven's harbour museum chose to keep",
+      "kind": "passage",
+      "body": "Coal, rum and rope: what Whitehaven's harbour museum chose to keep\n\nA\nWhitehaven's harbour once moved coal, rum and tobacco through warehouses that stood almost on the quay. By the late 1980s several of those buildings were empty, the coal trade had gone, and a planning paper described the western quay as a site for flats with a view of the water. Local historians objected because the warehouses still held iron rings, loading doors and a rum cellar that no drawing in the county archive could replace. In 1996 the council voted to repair one warehouse rather than clear it. The vote was close. Two members argued that a museum would never pay its heating bill. The building that survived, known locally as the Rum Store, opened to the public in May 1999 with a small grant and a borrowed display case.\n\nB\nThe first displays pleased visitors who wanted ships and disappointed people who had worked on the quay. Labels described graceful schooners and ignored the coal dust that had filled the same rooms. A retired docker named Arthur Pennington wrote to the curator and listed the jobs the labels had missed: trimming coal in a hold, rolling barrels, and sweeping the quay after a night tide. His letter did not close the museum. It forced a rewrite of the opening gallery. By 2002 the schooner models remained, but a second room showed wage books, a coal shovel and a photograph of women mending nets beside the harbour wall. Pennington later said the rewrite mattered more than the grant, because a harbour museum that only sells a sailing picture teaches visitors the wrong harbour.\n\nC\nOral history became the museum's main method after 2006. Volunteers recorded conversations in kitchens in Kells and Woodhouse, often with people who had never visited the Rum Store. The recordings were uneven. Some speakers remembered dates precisely. Others mixed two strikes into one story. The curator, Helen Dacre, refused to tidy those contradictions into a single official account. She placed short extracts beside objects and printed the speaker's name and the year of recording. School groups were asked to listen to two accounts of the same storm and to say where the stories differed. Teachers who returned said pupils remembered the disagreement longer than the date of a launch.\n\nD\nHands-on work caused a different argument. In 2010 the museum put a coil of old rope, a wooden block and a replica tally stick on an open table. Conservators worried that children would pull the rope apart. Education staff argued that a harbour is a place of knots, weight and wet timber, and that glass cases alone could not teach that. A compromise followed: original rope stayed in a case, while a modern rope of the same thickness could be handled. The tally stick on the table was a replica made by a joiner in Cleator Moor. Families stayed longer in the handling room than in the gallery of ship portraits.\n\nE\nThe museum's hardest year was 2012, when a winter storm drove water across the quay and into the rum cellar. Objects on the lowest shelf were moved in the night. The building closed for fourteen weeks. Income from the small shop stopped, and two seasonal staff were not rehired that spring. A county grant paid for a new damp barrier, but it did not pay for the lost shop takings. Dacre later wrote that the flood taught the trustees a dull lesson: a harbour museum sits in the weather it describes, and a leaking cellar is a conservation problem before it is a story for visitors. After reopening, the cellar was shown only on dry days, and the lowest shelf stayed empty.\n\nF\nTourism brought money and a second pressure. Coach parties from the Lake District wanted a short visit, a gift and a photograph on the quay. Local visitors wanted the wage books left on display and the oral history extracts kept audible. In 2018 the trustees shortened the coach tour to forty minutes and kept a quieter afternoon for residents. Some traders on the harbour complained that coaches spent less in the cafes. Dacre answered that a museum which rushes every visitor through the schooner gallery will eventually have nothing left that a coach cannot see in a leaflet. The afternoon sessions filled once the library and two churches printed the times on their own noticeboards.\n\nG\nWhitehaven's Rum Store is still a small museum with a leaking history and a limited budget. Its value, the trustees now argue, lies in keeping industrial evidence beside the prettier story of sail. The 1996 vote saved a warehouse. Pennington's letter changed what that warehouse said. The flood showed that the building itself is part of the collection. Coach income helps, but it cannot be allowed to set the whole timetable. A harbour museum earns its place when a visitor can stand in a rum cellar, hear two dockers disagree about a storm, and leave knowing that the quay was a workplace before it was a view.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-053-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "i",
+      "options": [
+        "i A close vote that saved one warehouse from clearance",
+        "ii Why coach parties wanted the wage books removed",
+        "iii A docker's letter that changed what the first gallery said",
+        "iv How oral history kept contradictory accounts of the same events",
+        "v A handling compromise between conservators and teachers",
+        "vi The storm that closed the Rum Store for fourteen weeks",
+        "vii Coach visits, local afternoons and who sets the timetable",
+        "viii Why the museum stopped showing industrial evidence",
+        "ix What the trustees now say a harbour museum must keep"
+      ],
+      "explanation": {
+        "evidence": "In 1996 the council voted to repair one warehouse rather than clear it.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A traces the empty warehouses, the close vote and the opening of the Rum Store.",
+        "improve": "Choose the heading about saving the building, not about later displays.",
+        "avoid": "Do not pick a heading about oral history; that method starts after 2006.",
+        "tip": "The opening paragraph is about the warehouse vote."
+      }
+    },
+    {
+      "id": "R3-053-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iii",
+      "options": [
+        "i A close vote that saved one warehouse from clearance",
+        "ii Why coach parties wanted the wage books removed",
+        "iii A docker's letter that changed what the first gallery said",
+        "iv How oral history kept contradictory accounts of the same events",
+        "v A handling compromise between conservators and teachers",
+        "vi The storm that closed the Rum Store for fourteen weeks",
+        "vii Coach visits, local afternoons and who sets the timetable",
+        "viii Why the museum stopped showing industrial evidence",
+        "ix What the trustees now say a harbour museum must keep"
+      ],
+      "explanation": {
+        "evidence": "It forced a rewrite of the opening gallery.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about Pennington's letter and the rewritten gallery.",
+        "improve": "Look at the missing jobs: coal trimming, barrels and sweeping the quay.",
+        "avoid": "Do not choose the handling heading; that argument is in paragraph D.",
+        "tip": "A letter that forced a rewrite is the main point of paragraph B."
+      }
+    },
+    {
+      "id": "R3-053-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A close vote that saved one warehouse from clearance",
+        "ii Why coach parties wanted the wage books removed",
+        "iii A docker's letter that changed what the first gallery said",
+        "iv How oral history kept contradictory accounts of the same events",
+        "v A handling compromise between conservators and teachers",
+        "vi The storm that closed the Rum Store for fourteen weeks",
+        "vii Coach visits, local afternoons and who sets the timetable",
+        "viii Why the museum stopped showing industrial evidence",
+        "ix What the trustees now say a harbour museum must keep"
+      ],
+      "explanation": {
+        "evidence": "Helen Dacre, refused to tidy those contradictions into a single official account",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains oral history and Dacre's refusal to smooth contradictions.",
+        "improve": "School groups compared two accounts of the same storm.",
+        "avoid": "Do not pick the flood heading; the storm damage is paragraph E.",
+        "tip": "Uneven recordings are evidence, not a reason to close the museum."
+      }
+    },
+    {
+      "id": "R3-053-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vi",
+      "options": [
+        "i A close vote that saved one warehouse from clearance",
+        "ii Why coach parties wanted the wage books removed",
+        "iii A docker's letter that changed what the first gallery said",
+        "iv How oral history kept contradictory accounts of the same events",
+        "v A handling compromise between conservators and teachers",
+        "vi The storm that closed the Rum Store for fourteen weeks",
+        "vii Coach visits, local afternoons and who sets the timetable",
+        "viii Why the museum stopped showing industrial evidence",
+        "ix What the trustees now say a harbour museum must keep"
+      ],
+      "explanation": {
+        "evidence": "The building closed for fourteen weeks.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E describes the 2012 storm, the closure and the empty lowest shelf.",
+        "improve": "Note the damp barrier and the lost shop takings.",
+        "avoid": "Do not choose a heading about coach tours; those appear in paragraph F.",
+        "tip": "Fourteen weeks is the length of the closure after the flood."
+      }
+    },
+    {
+      "id": "R3-053-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A close vote that saved one warehouse from clearance",
+        "ii Why coach parties wanted the wage books removed",
+        "iii A docker's letter that changed what the first gallery said",
+        "iv How oral history kept contradictory accounts of the same events",
+        "v A handling compromise between conservators and teachers",
+        "vi The storm that closed the Rum Store for fourteen weeks",
+        "vii Coach visits, local afternoons and who sets the timetable",
+        "viii Why the museum stopped showing industrial evidence",
+        "ix What the trustees now say a harbour museum must keep"
+      ],
+      "explanation": {
+        "evidence": "In 2018 the trustees shortened the coach tour to forty minutes and kept a quieter afternoon for residents.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F sets coach parties against local visitors and the timetable.",
+        "improve": "Dacre's reply is about what a rushed schooner gallery would lose.",
+        "avoid": "Do not choose the heading that says wage books were removed; local visitors wanted them kept.",
+        "tip": "The afternoon sessions filled only after libraries and churches printed the times."
+      }
+    },
+    {
+      "id": "R3-053-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer says the first labels gave full attention to the coal dust in the warehouse rooms.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Labels described graceful schooners and ignored the coal dust that had filled the same rooms.",
+        "trap": "paraphrase",
+        "whyWrong": "The labels ignored the coal dust.",
+        "improve": "Match the statement to the first displays in paragraph B.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-053-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims original rope was left on the open table for children to handle.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "original rope stayed in a case, while a modern rope of the same thickness could be handled",
+        "trap": "paraphrase",
+        "whyWrong": "Original rope stayed in a case. Only a modern rope could be handled.",
+        "improve": "Read the compromise in paragraph D carefully.",
+        "avoid": "Do not confuse the replica tally stick with original rope.",
+        "tip": "The contrast between case and handling table is the key."
+      }
+    },
+    {
+      "id": "R3-053-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Arthur Pennington later became a trustee of the Rum Store.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "A retired docker named Arthur Pennington wrote to the curator and listed the jobs the labels had missed",
+        "trap": "ng-vs-false",
+        "whyWrong": "Pennington wrote a letter and later commented on the rewrite. The passage does not say he became a trustee.",
+        "improve": "Separate a named docker from a later role the article never mentions.",
+        "avoid": "Do not choose NO only because a trusteeship is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-053-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes coach income should not be allowed to set the museum's whole timetable.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Coach income helps, but it cannot be allowed to set the whole timetable.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that coach income cannot be allowed to set the whole timetable.",
+        "improve": "Find the trustees' argument in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-053-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did the county grant pay for after the 2012 flood?",
+      "answer": "C",
+      "options": [
+        "A The lost takings from the small shop",
+        "B The wages of the two seasonal staff who were not rehired",
+        "C A new damp barrier"
+      ],
+      "explanation": {
+        "evidence": "A county grant paid for a new damp barrier, but it did not pay for the lost shop takings.",
+        "trap": "wrong-option",
+        "whyWrong": "The grant paid for a damp barrier. It did not cover shop takings, and the seasonal staff were not rehired.",
+        "improve": "Eliminate items the passage says the grant did not pay for.",
+        "avoid": "Do not choose shop takings; the passage says the grant did not pay for them.",
+        "tip": "The correct option is stated directly in paragraph E."
+      }
+    },
+    {
+      "id": "R3-053-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "After reopening, the rum cellar was shown only on ______.",
+      "answer": "dry days",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "the cellar was shown only on dry days",
+        "trap": "paraphrase",
+        "whyWrong": "The cellar was shown only on dry days.",
+        "improve": "Find the sentence about reopening after the flood.",
+        "avoid": "Do not write lowest shelf, which stayed empty.",
+        "tip": "Stay inside the two-word limit."
+      }
+    },
+    {
+      "id": "R3-053-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "In 2018 the trustees shortened the coach tour to ______.",
+      "answer": "forty minutes",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "shortened the coach tour to forty minutes",
+        "trap": "paraphrase",
+        "whyWrong": "The coach tour was shortened to forty minutes.",
+        "improve": "Copy the length given in paragraph F.",
+        "avoid": "Do not write quieter afternoon, which was the separate session for residents.",
+        "tip": "The gap needs the duration of the shortened tour."
+      }
+    },
+    {
+      "id": "R3-053-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the Rum Store open to the public?",
+      "answer": "1999",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "opened to the public in May 1999",
+        "trap": "distractor",
+        "whyWrong": "The Rum Store opened in 1999. The 1996 date belongs to the council vote.",
+        "improve": "Match the year to the opening, not to the vote.",
+        "avoid": "Do not copy the year of the flood.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

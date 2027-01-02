@@ -1,1 +1,276 @@
-{"id": "R3-059", "skill": "reading", "section": 3, "title": "Coastal Buses in local life", "scenario": "A long passage about coastal buses.", "texts": [{"id": "R3-059-P", "title": "Coastal Buses in local life", "kind": "passage", "body": "Coastal Buses in Derby\n\nA\nIn 2001, local people began keeping notes on coastal buses in Derby. Ben Campbell said the 13.20 slot on Monday is kept for Amelia Owens, who already sent the induction sheet to the Derby office. The note for this visit also mentions King Street and booking reference BK5901. On Friday in October, Ben Campbell said, Oliver Brennan should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions King Street and booking reference BK5911.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Ben Campbell reminded everyone that Priya Shah's papers should include a passport photograph, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK5902. Ben Campbell asked Jamal Walsh to bring a proof of address and to read the Derby notice before asking about coastal buses. The note for this visit also mentions Mill Lane and booking reference BK5912.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Ben Campbell pointed out that the first-floor desk closes at 15.10 on Wednesday, so later questions from Hannah Patel go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK5903. The Derby team keeps spare copies of the appointment card at the noticeboard by reception in case a coastal buses booking changes. The note for this visit also mentions Harbour Road and booking reference BK5913.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that coastal buses caused that skill. Before the August visit in Derby, Ben Campbell asked for a named folder to be checked against the booking in Sofia Okafor's name. The note for this visit also mentions Station Approach and booking reference BK5904. If a spare set of keys is missing, Ben Campbell explained, the Derby desk can discuss coastal buses but cannot finish the booking for Callum Clarke. The note for this visit also mentions Station Approach and booking reference BK5914.\n\nE\nPolicy writers must decide whether coastal buses is ordinary infrastructure for Derby. Grace Hughes telephoned the Derby office in October and was told to wait at the noticeboard by reception. The note for this visit also mentions Victoria Avenue and booking reference BK5905. Ben Campbell mentioned a Wednesday queue at the covered bay outside, usually worst just before 10.05, when Hassan Begum and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK5915.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Ben Campbell wrote that Aisha Khan can leave a list of questions at the small office behind the counter any time before 9.15 on Saturday. The note for this visit also mentions Church Path and booking reference BK5906. For the coastal buses visit in Derby, Ben Campbell recommended that Leo Fraser arrive with a short covering note and wait at the desk nearest the window. The note for this visit also mentions Church Path and booking reference BK5916.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. The February note for Chloe Nowak says the appointment in Derby moved to 10.05, beside the covered bay outside. The note for this visit also mentions Oak Crescent and booking reference BK5907. Ben Campbell said the 13.20 slot on Friday is kept for Daniel Duffy, who already sent the induction sheet to the Derby office. The note for this visit also mentions Oak Crescent and booking reference BK5917. Ben Campbell confirmed that Ben Okafor should carry a signed consent slip when asking about the coastal buses arrangements in Derby. The note for this visit also mentions Forge Lane and booking reference BK5940. Ben Campbell added that Amelia Hughes should bring the printed timetable before 13.20 on Friday. The note for this visit also mentions King Street and booking reference BK5941. Priya Khan can leave a contact number at the side entrance when arriving early for the coastal buses visit in Derby. The note for this visit also mentions Mill Lane and booking reference BK5942. On Monday in February, Ben Campbell said, Hannah Nowak should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions Harbour Road and booking reference BK5943."}], "questions": [{"id": "R3-059-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-059-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-059-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-059-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-059-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-059-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-059-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-059-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-059-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-059-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-059-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-059-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-059-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2001", "explanation": {"evidence": "In 2001", "trap": "distractor", "whyWrong": "The notes began in 2001.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2001", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2001."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-059",
+  "skill": "reading",
+  "section": 3,
+  "title": "Coastal Buses in local life",
+  "scenario": "A long passage about coastal buses.",
+  "texts": [
+    {
+      "id": "R3-059-P",
+      "title": "The February bus: coastal routes beyond the summer timetable",
+      "kind": "passage",
+      "body": "The February bus: coastal routes beyond the summer timetable\n\nA\nIn February 2023 a retired fisherman in Craster needed to reach a clinic in Alnwick. The summer bus that runs along the Northumberland coast was still months away. The winter service stopped in the village only on market days, and the last return left Alnwick before the clinic's afternoon list had finished. He asked a neighbour for a lift. The neighbour was working. He cancelled the appointment. Stories of that kind rarely appear in visitor leaflets, which show beaches, castles and a cheerful open-top bus. They do appear in the notebooks of parish clerks, who hear from residents who cannot drive and who live beyond the railway.\n\nB\nFor much of the twentieth century the coast was served by a railway that stopped at more stations than the present line. When several of those stations closed, buses were presented as the replacement. In practice the replacement followed inland roads on many winter days, because coastal lanes were narrow, exposed and slow. A route restored in 2015 ran from Alnmouth to Seahouses between Easter and October, aimed at walkers on the coastal path. It was popular in August. It did nothing for a January journey to a dentist, a school or a food shop in Alnwick. Residents in Bamburgh and Beadnell said the coast had been given a visitor service and had lost a daily one.\n\nC\nThe two groups of passengers want different things, and both claims are reasonable. Walkers want a bus that meets a morning train at Alnmouth and returns before dusk, with space for rucksacks. Residents want a bus that runs on a wet Tuesday in February, waits at the clinic, and reaches villages that the summer coach skips because they have no car park for visitors. County officers have often planned the route around the first group, because ticket sales in July are easy to show. A full summer coach can hide an empty winter one. The writer argues that those July figures are a poor guide to whether the coast still has public transport.\n\nD\nA winter trial in 2020 added three weekday journeys between Alnwick and Seahouses, calling at Craster, Embleton and Beadnell. For one season, clinic appointments and college classes became possible without a car. Passenger numbers were modest. Officers compared those numbers with August totals and judged the trial a weak performer. The extra journeys were cut back the following winter. Drivers who had worked the trial said the comparison was unfair. A bus that carries eight people to a clinic can be full in the sense that matters, even if it never matches a holiday coach. The trial ended because the measure of success had been borrowed from the visitor season.\n\nE\nCoastal driving sets limits that an inland timetable can ignore. Fog on the cliff road can add twenty minutes. A tractor or a delivery van on a single-track stretch can hold a bus at a passing place. In high wind the open sections above Newton are unpleasant for anyone waiting without a shelter. Drivers on the 2020 trial asked for realistic running times and for two extra minutes at Beadnell so that older passengers could board without being hurried. Those requests were treated as operational detail. They were also the difference between a timetable people could trust and a timetable that looked neat on a county map.\n\nF\nIn 2024 Northumberland introduced a combined ticket that covered the coastal railway and a connecting bus from Alnmouth. The ticket helped visitors arriving from Newcastle. It did not restore the winter weekday journeys that the 2020 trial had shown were useful. The writer concludes that a coastal bus should be planned around clinics, school terms and food shops first, with summer extras added afterwards. A route that exists only when the weather is kind will keep serving people who already have a car and a choice. A route that runs in February will serve the residents who cancelled an appointment because the last bus had already left.\n\nThe parish clerks who keep those notebooks are not asking for a holiday coach. They want a weekday bus that still calls at Craster when the coastal path is empty, a waiting shelter at Beadnell, and a return from Alnwick that leaves after the clinic list, not before it. Until those ordinary journeys are treated as the core of the timetable, the Northumberland coast will keep a visitor service in August and a gap in February. Walkers can share that core service. Residents cannot share a route that disappears when the season ends. County maps that colour the summer line as if it ran all year hide the gap from anyone who does not live there. A winter timetable printed in the village shop would at least make the gap visible. Visibility is not the same as a bus, but it is a start. The fisherman in Craster still needs the lift he could not get in February 2023.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-059-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "ii",
+      "options": [
+        "i Why the railway still stops at every coastal village",
+        "ii A February clinic journey that could not be made",
+        "iii A restored route aimed at summer walkers",
+        "iv Two passenger groups and two kinds of timetable",
+        "v A winter trial measured against August totals",
+        "vi Why fog never affects a coastal bus",
+        "vii Limits set by weather, passing places and waiting",
+        "viii How the 2024 ticket restored winter journeys",
+        "ix Why visitor leaflets already record clinic stories"
+      ],
+      "explanation": {
+        "evidence": "He cancelled the appointment.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A tells of a Craster resident who could not reach a clinic because the winter bus did not fit the appointment.",
+        "improve": "Read the February journey, not the later ticket scheme.",
+        "avoid": "Do not choose a heading about visitor leaflets recording clinic stories; the passage says those stories rarely appear in leaflets.",
+        "tip": "The opening paragraph is about a missed appointment, not about railway history."
+      }
+    },
+    {
+      "id": "R3-059-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iii",
+      "options": [
+        "i Why the railway still stops at every coastal village",
+        "ii A February clinic journey that could not be made",
+        "iii A restored route aimed at summer walkers",
+        "iv Two passenger groups and two kinds of timetable",
+        "v A winter trial measured against August totals",
+        "vi Why fog never affects a coastal bus",
+        "vii Limits set by weather, passing places and waiting",
+        "viii How the 2024 ticket restored winter journeys",
+        "ix Why visitor leaflets already record clinic stories"
+      ],
+      "explanation": {
+        "evidence": "A route restored in 2015 ran from Alnmouth to Seahouses between Easter and October, aimed at walkers on the coastal path.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains how a seasonal walker route replaced a daily coastal service.",
+        "improve": "The paragraph is about the restored summer route and the daily service residents lost.",
+        "avoid": "Do not choose a heading that says the railway still stops at every village.",
+        "tip": "Easter to October is the clue that this is a visitor route."
+      }
+    },
+    {
+      "id": "R3-059-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i Why the railway still stops at every coastal village",
+        "ii A February clinic journey that could not be made",
+        "iii A restored route aimed at summer walkers",
+        "iv Two passenger groups and two kinds of timetable",
+        "v A winter trial measured against August totals",
+        "vi Why fog never affects a coastal bus",
+        "vii Limits set by weather, passing places and waiting",
+        "viii How the 2024 ticket restored winter journeys",
+        "ix Why visitor leaflets already record clinic stories"
+      ],
+      "explanation": {
+        "evidence": "The two groups of passengers want different things, and both claims are reasonable.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C sets walkers' summer needs against residents' winter needs.",
+        "improve": "Look at the contrast between the two passenger groups.",
+        "avoid": "Do not pick the winter-trial heading; that is paragraph D.",
+        "tip": "Two groups and two timetables are the point of this paragraph."
+      }
+    },
+    {
+      "id": "R3-059-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "v",
+      "options": [
+        "i Why the railway still stops at every coastal village",
+        "ii A February clinic journey that could not be made",
+        "iii A restored route aimed at summer walkers",
+        "iv Two passenger groups and two kinds of timetable",
+        "v A winter trial measured against August totals",
+        "vi Why fog never affects a coastal bus",
+        "vii Limits set by weather, passing places and waiting",
+        "viii How the 2024 ticket restored winter journeys",
+        "ix Why visitor leaflets already record clinic stories"
+      ],
+      "explanation": {
+        "evidence": "Officers compared those numbers with August totals and judged the trial a weak performer.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D describes the 2020 winter trial and the decision to judge it by August figures.",
+        "improve": "The paragraph is about how the trial was measured.",
+        "avoid": "Do not choose a heading about the 2024 ticket; that comes later.",
+        "tip": "August totals are the unfair measure named in this paragraph."
+      }
+    },
+    {
+      "id": "R3-059-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i Why the railway still stops at every coastal village",
+        "ii A February clinic journey that could not be made",
+        "iii A restored route aimed at summer walkers",
+        "iv Two passenger groups and two kinds of timetable",
+        "v A winter trial measured against August totals",
+        "vi Why fog never affects a coastal bus",
+        "vii Limits set by weather, passing places and waiting",
+        "viii How the 2024 ticket restored winter journeys",
+        "ix Why visitor leaflets already record clinic stories"
+      ],
+      "explanation": {
+        "evidence": "Coastal driving sets limits that an inland timetable can ignore.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E lists fog, passing places and exposed waits as limits on a coastal timetable.",
+        "improve": "Match the heading to driving conditions, not to ticket sales.",
+        "avoid": "Do not choose the heading that says fog never affects a coastal bus.",
+        "tip": "Weather and road width are the operational limits here."
+      }
+    },
+    {
+      "id": "R3-059-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks July ticket sales are a good guide to whether the coast still has public transport.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The writer argues that those July figures are a poor guide to whether the coast still has public transport.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer says July figures are a poor guide.",
+        "improve": "Find the sentence about July figures.",
+        "avoid": "Do not treat easy ticket sales as the writer's preferred measure.",
+        "tip": "Poor guide contradicts a claim that the figures are a good guide."
+      }
+    },
+    {
+      "id": "R3-059-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that officers judged the 2020 winter trial a strong performer.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "judged the trial a weak performer",
+        "trap": "paraphrase",
+        "whyWrong": "Officers judged the trial a weak performer after comparing it with August totals.",
+        "improve": "Find the officers' judgement of the trial.",
+        "avoid": "Do not confuse the drivers' view with the officers' view.",
+        "tip": "Weak is the opposite of strong."
+      }
+    },
+    {
+      "id": "R3-059-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes the open-top summer bus should be banned.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "which show beaches, castles and a cheerful open-top bus",
+        "trap": "ng-vs-false",
+        "whyWrong": "The open-top bus appears in visitor leaflets. The writer never says it should be banned.",
+        "improve": "Check whether the writer comments on banning the summer bus.",
+        "avoid": "Do not choose No unless the writer disagrees with the claim.",
+        "tip": "NOT GIVEN means the passage does not answer the question."
+      }
+    },
+    {
+      "id": "R3-059-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a coastal bus should be planned around clinics, school terms and food shops first.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "The writer concludes that a coastal bus should be planned around clinics, school terms and food shops first, with summer extras added afterwards.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a coastal bus should be planned around clinics, school terms and food shops first.",
+        "improve": "Find the concluding sentence about how the route should be planned.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-059-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did drivers on the 2020 trial ask for?",
+      "answer": "C",
+      "options": [
+        "A A summer-only timetable copied from an inland town",
+        "B Fewer minutes at Beadnell so the bus could finish early",
+        "C Realistic running times and two extra minutes at Beadnell"
+      ],
+      "explanation": {
+        "evidence": "Drivers on the 2020 trial asked for realistic running times and for two extra minutes at Beadnell",
+        "trap": "wrong-option",
+        "whyWrong": "The drivers asked for realistic running times and two extra minutes at Beadnell.",
+        "improve": "Eliminate options that reverse the drivers' request.",
+        "avoid": "Do not choose the option about finishing early; they asked for more time, not less.",
+        "tip": "The correct option paraphrases the drivers' request."
+      }
+    },
+    {
+      "id": "R3-059-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Fog on the cliff road can add ______ minutes.",
+      "answer": "twenty",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Fog on the cliff road can add twenty minutes.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says fog can add twenty minutes.",
+        "improve": "Find the sentence about fog.",
+        "avoid": "Do not write two, which is the extra time drivers wanted at Beadnell.",
+        "tip": "Stay inside the one-word limit."
+      }
+    },
+    {
+      "id": "R3-059-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "The extra winter journeys were cut back the following ______.",
+      "answer": "winter",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "The extra journeys were cut back the following winter.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the journeys were cut back the following winter.",
+        "improve": "Find the sentence about the cut.",
+        "avoid": "Do not write August, which is the month used for comparison.",
+        "tip": "The gap needs the season named in the passage."
+      }
+    },
+    {
+      "id": "R3-059-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year was the coastal route restored for walkers?",
+      "answer": "2015",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "A route restored in 2015 ran from Alnmouth to Seahouses between Easter and October",
+        "trap": "distractor",
+        "whyWrong": "The walker route was restored in 2015. The 2020 date belongs to the winter trial.",
+        "improve": "Match the year to the restored walker route.",
+        "avoid": "Do not copy the trial year or the combined-ticket year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

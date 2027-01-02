@@ -1,1 +1,281 @@
-{"id": "R3-044", "skill": "reading", "section": 3, "title": "Youth Workshops in local life", "scenario": "A long passage about youth workshops.", "texts": [{"id": "R3-044-P", "title": "Youth Workshops in local life", "kind": "passage", "body": "Youth Workshops in Sheffield\n\nA\nIn 2011, local people began keeping notes on youth workshops in Sheffield. Grace Brennan wrote that Aisha Ahmed can leave a proof of address at the first-floor desk any time before 14.45 on Thursday. The note for this visit also mentions Church Path and booking reference BK4401. For the youth workshops visit in Sheffield, Grace Brennan recommended that Leo Shah arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Church Path and booking reference BK4411.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. The January note for Chloe Brennan says the appointment in Sheffield moved to 15.10, beside the quiet waiting area. The note for this visit also mentions Oak Crescent and booking reference BK4402. Grace Brennan said the 8.40 slot on Wednesday is kept for Daniel Patel, who already sent a recent utility bill to the Sheffield office. The note for this visit also mentions Oak Crescent and booking reference BK4412.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Grace Brennan confirmed that Mei Walsh should carry a spare set of keys when asking about the youth workshops arrangements in Sheffield. The note for this visit also mentions Market Square and booking reference BK4403. Grace Brennan reminded everyone that Ryan Okafor's papers should include a signed consent slip, dated and easy to read. The note for this visit also mentions Market Square and booking reference BK4413.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that youth workshops caused that skill. Grace Brennan added that Fatima Mensah should bring the concession letter before 8.40 on Monday. The note for this visit also mentions Quay Side and booking reference BK4404. Grace Brennan pointed out that the desk nearest the window closes at 10.05 on Friday, so later questions from Ibrahim Hughes go to the main desk. The note for this visit also mentions Quay Side and booking reference BK4414.\n\nE\nPolicy writers must decide whether youth workshops is ordinary infrastructure for Sheffield. Lucy Clarke can leave a short covering note at the covered bay outside when arriving early for the youth workshops visit in Sheffield. The note for this visit also mentions Forge Lane and booking reference BK4405. Before the March visit in Sheffield, Grace Brennan asked for a contact number to be checked against the booking in Ben Khan's name. The note for this visit also mentions Forge Lane and booking reference BK4415.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. On Wednesday in September, Grace Brennan said, Oliver Begum should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions King Street and booking reference BK4406. Amelia Nowak telephoned the Sheffield office in May and was told to wait at the side entrance. The note for this visit also mentions King Street and booking reference BK4416.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Grace Brennan asked Jamal Fraser to bring a passport photograph and to read the Sheffield notice before asking about youth workshops. The note for this visit also mentions Mill Lane and booking reference BK4407. Grace Brennan wrote that Priya Campbell can leave a proof of address at the first-floor desk any time before 14.45 on Tuesday. The note for this visit also mentions Mill Lane and booking reference BK4417. The Sheffield team keeps spare copies of the booking reference at the side entrance in case a youth workshops booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK4440. If a named folder is missing, Grace Brennan explained, the Sheffield desk can discuss youth workshops but cannot finish the booking for Aisha Clarke. The note for this visit also mentions Church Path and booking reference BK4441. Grace Brennan mentioned a Wednesday queue at the quiet waiting area, usually worst just before 15.10, when Chloe Begum and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK4442. For the youth workshops visit in Sheffield, Grace Brennan recommended that Mei Fraser arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Market Square and booking reference BK4443."}], "questions": [{"id": "R3-044-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-044-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-044-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-044-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-044-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-044-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-044-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-044-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-044-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-044-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-044-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-044-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-044-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2011", "explanation": {"evidence": "In 2011", "trap": "distractor", "whyWrong": "The notes began in 2011.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2011", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2011."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-044",
+  "skill": "reading",
+  "section": 3,
+  "title": "Youth Workshops in local life",
+  "scenario": "A long passage about youth workshops.",
+  "texts": [
+    {
+      "id": "R3-044-P",
+      "title": "Saturday tools and borrowed rooms: youth workshops in Hull",
+      "kind": "passage",
+      "body": "Saturday tools and borrowed rooms: youth workshops in Hull\n\nA\nAfter the floods of June 2007, several youth clubs in west Hull closed for repair, and teenagers who had used those rooms drifted to the shopping centre or the river path. A youth worker named Priya Shah borrowed the hall behind St Paul church on Hessle Road and opened a Saturday workshop that October. She had a box of donated spanners, two sewing machines and no budget for instructors. Twelve young people came to the first session, mostly to mend bikes that had stood in floodwater. The hall was cold, the kettle belonged to the church, and after one poorly attended November the vicar nearly asked for the keys back.\n\nB\nThe workshop continued because Shah let the young people choose the next task. One group rebuilt a radio from spare parts and broadcast a ten-minute show through a borrowed transmitter in the church porch. Another painted a mural of the Hessle Road shops as they remembered them before the water rose. Attendance grew by word of mouth from siblings and from a PE teacher who mentioned the hall at the end of a lesson. A glossy council leaflet about positive activities produced almost no visitors. Shah later said the mural mattered more than any poster, because passers-by could see that the room was in use.\n\nC\nSchool attendance officers took an interest in 2009. They asked Shah to accept referrals of pupils who were missing lessons, and they wanted a weekly sheet showing improved behaviour. Shah agreed to keep a simple register, but she refused to turn the workshop into a punishment. She argued that a young person who arrived under threat would not stay long enough to finish a bike. Some officers accepted that view. Others said a room with no behaviour targets could not receive education funding. The workshop kept its open door, and the officers kept their forms. Two years later a small grant from a housing association paid for timber and fabric, on the condition that the hall stayed open to anyone aged thirteen to nineteen.\n\nD\nYoung people who spoke to a student researcher in 2012 rarely mentioned skills first. They talked about having somewhere warm to sit, someone who remembered a nickname, and a task that could be left unfinished until the next Saturday. Several said they had learned to measure twice because a ruined shelf was embarrassing in front of friends, not because a tutor had set a test. The researcher was careful: the interviews do not show that every visitor gained a qualification. They do show that the workshop held people who had already left other clubs, and that the tools were a reason to return rather than the whole point of coming.\n\nE\nIn 2016 a national charity offered Hull a larger grant if the workshop adopted a twelve-week course with certificates and weekly outcome scores. Shah accepted, hired two sessional tutors, and watched the Saturday regulars thin out. Several said the new sessions felt like school, with a start time that could not slip and a worksheet that had to be finished. The grant ended after one year. The certificate course closed. The older open workshop, which had continued on a smaller budget in a side room, still had a waiting list of bikes. Shah later wrote that a short funded course can teach a technique, while a room that stays open teaches people to come back.\n\nF\nThe Hessle Road workshop now shares a former shop unit with a tool library. Sessions run on Wednesday evenings as well as Saturdays, and young people aged sixteen and over can borrow a drill overnight if they have completed a short safety talk. There is still no certificate on the wall. There is a board of jobs waiting: a broken gate, a costume for a school play, a bench for the churchyard. Shah no longer leads every session. Two former visitors, now in their twenties, open the shutters and keep the tea money. They measure success by who returns in January, when the novelty of a new term has faded and the room is simply a place to finish what was started.\n\nA youth workshop in a city that has lost other indoor rooms does not need a national brand or a wall of certificates. It needs a hall that stays available on the same evening, adults who remember names, and a landlord willing to keep the shutters open when a grant ends. Places that treat the workshop as a short course often empty it as soon as the worksheets stop. Places that treat it as a borrowed room with tools give young people time to return after the first project is finished."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-044-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iv",
+      "explanation": {
+        "evidence": "A youth worker named Priya Shah borrowed the hall behind St Paul church on Hessle Road and opened a Saturday workshop that October.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the floods, the closed clubs and the first Saturday.",
+        "improve": "Choose the heading that covers the opening of the workshop.",
+        "avoid": "Do not pick the mural heading; that is paragraph B.",
+        "tip": "The first paragraph is about a borrowed hall, not about certificates."
+      },
+      "options": [
+        "i Why a certificate course emptied the Saturday room",
+        "ii Young people choosing the next task",
+        "iii Why every Hull youth club closed after the floods",
+        "iv A borrowed hall after clubs shut for repair",
+        "v Attendance officers who wanted behaviour sheets",
+        "vi Interviews that put company before qualifications",
+        "vii How the workshop now shares a shop unit",
+        "viii Why tools matter more than a warm room",
+        "ix A mural that showed the hall was in use"
+      ]
+    },
+    {
+      "id": "R3-044-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "explanation": {
+        "evidence": "The workshop continued because Shah let the young people choose the next task.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about bikes, radio, a mural and word of mouth.",
+        "improve": "Look at who chose the work, not at the later grant.",
+        "avoid": "Do not choose the attendance-officer heading; that is paragraph C.",
+        "tip": "Choice of task is the main point of this paragraph."
+      },
+      "options": [
+        "i Why a certificate course emptied the Saturday room",
+        "ii Young people choosing the next task",
+        "iii Why every Hull youth club closed after the floods",
+        "iv A borrowed hall after clubs shut for repair",
+        "v Attendance officers who wanted behaviour sheets",
+        "vi Interviews that put company before qualifications",
+        "vii How the workshop now shares a shop unit",
+        "viii Why tools matter more than a warm room",
+        "ix A mural that showed the hall was in use"
+      ]
+    },
+    {
+      "id": "R3-044-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "explanation": {
+        "evidence": "They asked Shah to accept referrals of pupils who were missing lessons, and they wanted a weekly sheet showing improved behaviour.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C is the argument with attendance officers.",
+        "improve": "The paragraph is about referrals and targets, not about the 2016 charity.",
+        "avoid": "Do not pick the certificate-course heading; that is paragraph E.",
+        "tip": "Open door versus behaviour sheets is the contrast here."
+      },
+      "options": [
+        "i Why a certificate course emptied the Saturday room",
+        "ii Young people choosing the next task",
+        "iii Why every Hull youth club closed after the floods",
+        "iv A borrowed hall after clubs shut for repair",
+        "v Attendance officers who wanted behaviour sheets",
+        "vi Interviews that put company before qualifications",
+        "vii How the workshop now shares a shop unit",
+        "viii Why tools matter more than a warm room",
+        "ix A mural that showed the hall was in use"
+      ]
+    },
+    {
+      "id": "R3-044-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "explanation": {
+        "evidence": "Young people who spoke to a student researcher in 2012 rarely mentioned skills first.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D reports interviews about warmth, nicknames and unfinished tasks.",
+        "improve": "The researcher was careful not to claim that every visitor gained a qualification.",
+        "avoid": "Do not choose the heading that says tools matter more than a warm room.",
+        "tip": "The interviews put company first."
+      },
+      "options": [
+        "i Why a certificate course emptied the Saturday room",
+        "ii Young people choosing the next task",
+        "iii Why every Hull youth club closed after the floods",
+        "iv A borrowed hall after clubs shut for repair",
+        "v Attendance officers who wanted behaviour sheets",
+        "vi Interviews that put company before qualifications",
+        "vii How the workshop now shares a shop unit",
+        "viii Why tools matter more than a warm room",
+        "ix A mural that showed the hall was in use"
+      ]
+    },
+    {
+      "id": "R3-044-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "i",
+      "explanation": {
+        "evidence": "Shah accepted, hired two sessional tutors, and watched the Saturday regulars thin out.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E describes the twelve-week course and the loss of regulars.",
+        "improve": "The older open workshop still had a waiting list of bikes.",
+        "avoid": "Do not choose a heading that says every club closed after the floods.",
+        "tip": "A short funded course is contrasted with a room that stays open."
+      },
+      "options": [
+        "i Why a certificate course emptied the Saturday room",
+        "ii Young people choosing the next task",
+        "iii Why every Hull youth club closed after the floods",
+        "iv A borrowed hall after clubs shut for repair",
+        "v Attendance officers who wanted behaviour sheets",
+        "vi Interviews that put company before qualifications",
+        "vii How the workshop now shares a shop unit",
+        "viii Why tools matter more than a warm room",
+        "ix A mural that showed the hall was in use"
+      ]
+    },
+    {
+      "id": "R3-044-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The floods that preceded the workshop happened in June 2007.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "After the floods of June 2007, several youth clubs in west Hull closed for repair",
+        "trap": "paraphrase",
+        "whyWrong": "The passage dates the floods to June 2007.",
+        "improve": "Match the month and year to the floods.",
+        "avoid": "Do not choose Not Given when the date is stated.",
+        "tip": "YES agrees with the writer."
+      }
+    },
+    {
+      "id": "R3-044-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "Shah agreed to turn the workshop into a punishment for missed lessons.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "she refused to turn the workshop into a punishment",
+        "trap": "paraphrase",
+        "whyWrong": "Shah kept a simple register but refused to make the workshop a punishment.",
+        "improve": "Read the sentence after the request for a weekly sheet.",
+        "avoid": "Do not confuse keeping a register with accepting punishment.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-044-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes Priya Shah was born in Hull.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "A youth worker named Priya Shah borrowed the hall behind St Paul church on Hessle Road",
+        "trap": "missing information",
+        "whyWrong": "Shah is named as the youth worker. Her birthplace is not discussed.",
+        "improve": "If the passage never mentions birthplace, the statement is Not Given.",
+        "avoid": "Do not choose NO unless the writer contradicts the claim.",
+        "tip": "NOT GIVEN means the writer does not address the point."
+      }
+    },
+    {
+      "id": "R3-044-9",
+      "number": 9,
+      "type": "mcq-single",
+      "prompt": "What did several young people say about the 2016 sessions?",
+      "answer": "B",
+      "explanation": {
+        "evidence": "Several said the new sessions felt like school, with a start time that could not slip and a worksheet that had to be finished.",
+        "trap": "paraphrase",
+        "whyWrong": "They said the new sessions felt like school.",
+        "improve": "Eliminate options about the mural and the kettle.",
+        "avoid": "Do not choose an option from the opening months.",
+        "tip": "The correct option paraphrases paragraph E."
+      },
+      "options": [
+        "A The new sessions were too cold because the church kettle had gone",
+        "B The new sessions felt like school",
+        "C The new sessions let them choose the next task"
+      ]
+    },
+    {
+      "id": "R3-044-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "How do the current leaders measure success?",
+      "answer": "C",
+      "explanation": {
+        "evidence": "They measure success by who returns in January",
+        "trap": "paraphrase",
+        "whyWrong": "They measure success by who returns in January.",
+        "improve": "Eliminate the certificate option; there is still no certificate on the wall.",
+        "avoid": "Do not choose the grant option; the 2016 grant ended after one year.",
+        "tip": "Return visits matter more than novelty."
+      },
+      "options": [
+        "A By the number of certificates on the wall",
+        "B By the size of the 2016 charity grant",
+        "C By who returns in January"
+      ]
+    },
+    {
+      "id": "R3-044-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Young people aged sixteen and over can borrow a drill overnight after a short ______.",
+      "answer": "safety talk",
+      "explanation": {
+        "evidence": "can borrow a drill overnight if they have completed a short safety talk",
+        "trap": "paraphrase",
+        "whyWrong": "A short safety talk is required before an overnight loan.",
+        "improve": "Find the sentence about the tool library.",
+        "avoid": "Do not write tea money, which the leaders keep.",
+        "tip": "Stay inside the two-word limit."
+      },
+      "wordLimit": 2
+    },
+    {
+      "id": "R3-044-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "A housing association grant paid for timber and fabric if the hall stayed open to anyone aged ______.",
+      "answer": "thirteen to nineteen",
+      "explanation": {
+        "evidence": "the hall stayed open to anyone aged thirteen to nineteen",
+        "trap": "paraphrase",
+        "whyWrong": "The grant required the hall to stay open to anyone aged thirteen to nineteen.",
+        "improve": "Copy the age range from paragraph C.",
+        "avoid": "Do not write sixteen and over, which applies to overnight loans.",
+        "tip": "Stay inside the three-word limit."
+      },
+      "wordLimit": 3
+    },
+    {
+      "id": "R3-044-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a student researcher interview young people at the workshop?",
+      "answer": "2012",
+      "explanation": {
+        "evidence": "Young people who spoke to a student researcher in 2012 rarely mentioned skills first.",
+        "trap": "distractor",
+        "whyWrong": "The interviews were in 2012. The charity grant came in 2016.",
+        "improve": "Match the year to the researcher, not to the later grant.",
+        "avoid": "Do not copy 2007 or 2016.",
+        "tip": "Long passages often contain more than one date."
+      },
+      "wordLimit": 1
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

@@ -1,1 +1,281 @@
-{"id": "R3-048", "skill": "reading", "section": 3, "title": "Community Ovens in local life", "scenario": "A long passage about community ovens.", "texts": [{"id": "R3-048-P", "title": "Community Ovens in local life", "kind": "passage", "body": "Community Ovens in Brighton\n\nA\nIn 2015, local people began keeping notes on community ovens in Brighton. Lucy Okafor can leave a signed consent slip at the first-floor desk when arriving early for the community ovens visit in Brighton. The note for this visit also mentions Forge Lane and booking reference BK4801. Before the November visit in Brighton, Fatima Begum asked for a passport photograph to be checked against the booking in Ben Clarke's name. The note for this visit also mentions Forge Lane and booking reference BK4811.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. On Wednesday in May, Fatima Begum said, Oliver Hughes should arrive at 10.05 and wait at the quiet waiting area. The note for this visit also mentions King Street and booking reference BK4802. Amelia Begum telephoned the Brighton office in January and was told to wait at the small office behind the counter. The note for this visit also mentions King Street and booking reference BK4812.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Fatima Begum asked Jamal Khan to bring a contact number and to read the Brighton notice before asking about community ovens. The note for this visit also mentions Mill Lane and booking reference BK4803. Fatima Begum wrote that Priya Fraser can leave a named folder at the covered bay outside any time before 14.45 on Tuesday. The note for this visit also mentions Mill Lane and booking reference BK4813.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that community ovens caused that skill. The Brighton team keeps spare copies of the staff pass at the small office behind the counter in case a community ovens booking changes. The note for this visit also mentions Harbour Road and booking reference BK4804. The May note for Hannah Duffy says the appointment in Brighton moved to 15.10, beside the desk nearest the window. The note for this visit also mentions Harbour Road and booking reference BK4814.\n\nE\nPolicy writers must decide whether community ovens is ordinary infrastructure for Brighton. If a proof of address is missing, Fatima Begum explained, the Brighton desk can discuss community ovens but cannot finish the booking for Callum Campbell. The note for this visit also mentions Station Approach and booking reference BK4805. Fatima Begum confirmed that Sofia Iqbal should carry a list of questions when asking about the community ovens arrangements in Brighton. The note for this visit also mentions Station Approach and booking reference BK4815.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Fatima Begum mentioned a Monday queue at the desk nearest the window, usually worst just before 15.10, when Hassan Silva and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK4806. Fatima Begum added that Grace Owens should bring a recent utility bill before 8.40 on Friday. The note for this visit also mentions Victoria Avenue and booking reference BK4816.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. For the community ovens visit in Brighton, Fatima Begum recommended that Leo Ahmed arrive with a spare set of keys and wait at the room at the end of the corridor. The note for this visit also mentions Church Path and booking reference BK4807. Aisha Shah can leave a signed consent slip at the first-floor desk when arriving early for the community ovens visit in Brighton. The note for this visit also mentions Church Path and booking reference BK4817. Fatima Begum said the 8.40 slot on Friday is kept for Fatima Nowak, who already sent the concession letter to the Brighton office. The note for this visit also mentions Quay Side and booking reference BK4840. Fatima Begum reminded everyone that Lucy Campbell's papers should include a short covering note, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK4841. Fatima Begum pointed out that the quiet waiting area closes at 10.05 on Monday, so later questions from Oliver Silva go to the main desk. The note for this visit also mentions King Street and booking reference BK4842."}], "questions": [{"id": "R3-048-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-048-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-048-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-048-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-048-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-048-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-048-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-048-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-048-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-048-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-048-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-048-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-048-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2015", "explanation": {"evidence": "In 2015", "trap": "distractor", "whyWrong": "The notes began in 2015.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2015", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2015."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-048",
+  "skill": "reading",
+  "section": 3,
+  "title": "Community Ovens in local life",
+  "scenario": "A long passage about community ovens.",
+  "texts": [
+    {
+      "id": "R3-048-P",
+      "title": "A clay mouth in the park: community ovens in Lewes",
+      "kind": "passage",
+      "body": "A clay mouth in the park: community ovens in Lewes\n\nA\nThe oven in Convent Field, Lewes, is a clay dome on a brick plinth, with a black iron door and a chimney no taller than a garden wall. It was fired for the first time on a wet Saturday in October 2011, after a retired baker from Malling Street spent three evenings teaching volunteers how to judge heat by the colour of the inner wall. The town council had paid for the bricks. The clay came from a supplier in East Sussex who usually sold to pizza restaurants. Nobody that morning was sure the dome would hold. When the first loaves came out pale on the base and dark at the crust, the baker laughed and said the oven needed another twenty firings before it would behave.\n\nB\nA community oven is a calendar as much as a machine. In Lewes the regular pattern settled within two years. Friday evenings belong to pizza, when families bring toppings in boxes. Saturday mornings belong to bread, when a smaller group mixes dough at home and arrives with baskets. Once a year, after the apple harvest, the oven takes trays of sliced fruit for drying. Those dates are chalked on a board beside the plinth. The board matters because the oven cannot be booked through a website. People learn the pattern by turning up, and a newcomer who arrives on a bread Saturday with a pizza tray is gently redirected rather than refused.\n\nC\nHygiene rules nearly ended the project in the spring of 2014. An inspector from the district council asked where dough was proved, where hands were washed, and whether cooked food could be sold. The volunteers had been treating the oven as a neighbourhood hobby. The inspector treated it as a food business the moment a loaf was exchanged for a donation. The group responded by installing a portable sink, writing a simple cleaning rota, and stopping any sale of cooked food. Donations for flour continued. The oven stayed open. The episode taught the bakers that a clay dome in a park sits inside public rules, however informal the Saturday gathering may feel.\n\nD\nFuel is a quieter argument. Bought logs are dry and predictable, but they cost money the group does not always have. Fallen ash from the banks of the Ouse is free, yet it is often damp and burns with too much smoke. The baker who trained the first volunteers insisted on a mix: a core of dry hardwood, with ash used only when it had been stacked under cover for a summer. In 2018 a well-meaning volunteer filled the dome with green willow and produced a bitter smoke that drifted across the playground. After that morning the fuel store was locked, and only two named people were allowed to choose the wood.\n\nE\nOwnership of the heat is never quite settled. The plinth belongs to the council. The tools belong to the baking group. The skill belongs to whoever has fired the oven often enough to read the inner wall. When the council proposed, in 2023, to move the oven into a covered pavilion so that hirers could use it in rain, the bakers objected. A pavilion, they argued, would turn a shared firing into a booked event with a key holder and a fee. The council wanted weatherproof use. The bakers wanted the oven to remain a place where someone could join a Saturday without filling in a form. The proposal was deferred. The dome still stands in the open.\n\nF\nWinter use is thinner, but it has a different value. Hall hire in Lewes is expensive, and a Friday pizza evening in January gives teenagers somewhere warm to stand that is not a shop doorway. The oven throws heat for a couple of metres. People eat standing up. Parents have said that the gathering feels safer than a park bench because an adult is always tending the fire. That observation is not a crime statistic. It is a description of how a small public heat source changes the evening use of a field that would otherwise empty after dusk.\n\nG\nThe group now trains new firers in pairs. A novice watches three firings, then lights the oven under supervision, then keeps a written note of how long the dome took to clear of smoke. The note is not a certificate. It is a memory aid, because heat judgement is easy to lose over a wet month when the oven stays cold. Volunteers who skip the notes tend to rush the first loaves. The baker from Malling Street no longer attends every Saturday. His method remains: wait until the inner wall turns pale, sweep the coals aside, and do not open the door to admire the bread. Lewes did not invent the community oven. What the Convent Field dome shows is that the useful unit is not the clay itself. It is the rota, the fuel rule, the hygiene sink and the refusal to turn every firing into a hire."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-048-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "ii",
+      "options": [
+        "i How Friday pizza became a tourist tax",
+        "ii A first firing that still needed practice",
+        "iii The weekly pattern chalked beside the plinth",
+        "iv Why the oven was moved indoors",
+        "v Hygiene rules that nearly closed the project",
+        "vi Fuel, smoke and a locked wood store",
+        "vii A pavilion plan the bakers resisted",
+        "viii Winter heat in a field that empties after dusk",
+        "ix Training new firers to read a hot wall",
+        "x A ban on all donations for flour"
+      ],
+      "explanation": {
+        "evidence": "It was fired for the first time on a wet Saturday in October 2011",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the first firing and the pale, dark loaves.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-048-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iii",
+      "options": [
+        "i How Friday pizza became a tourist tax",
+        "ii A first firing that still needed practice",
+        "iii The weekly pattern chalked beside the plinth",
+        "iv Why the oven was moved indoors",
+        "v Hygiene rules that nearly closed the project",
+        "vi Fuel, smoke and a locked wood store",
+        "vii A pavilion plan the bakers resisted",
+        "viii Winter heat in a field that empties after dusk",
+        "ix Training new firers to read a hot wall",
+        "x A ban on all donations for flour"
+      ],
+      "explanation": {
+        "evidence": "Those dates are chalked on a board beside the plinth.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B sets out the weekly and yearly pattern of use.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-048-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i How Friday pizza became a tourist tax",
+        "ii A first firing that still needed practice",
+        "iii The weekly pattern chalked beside the plinth",
+        "iv Why the oven was moved indoors",
+        "v Hygiene rules that nearly closed the project",
+        "vi Fuel, smoke and a locked wood store",
+        "vii A pavilion plan the bakers resisted",
+        "viii Winter heat in a field that empties after dusk",
+        "ix Training new firers to read a hot wall",
+        "x A ban on all donations for flour"
+      ],
+      "explanation": {
+        "evidence": "Hygiene rules nearly ended the project in the spring of 2014.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C describes the inspection and the changes that kept the oven open.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-048-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i How Friday pizza became a tourist tax",
+        "ii A first firing that still needed practice",
+        "iii The weekly pattern chalked beside the plinth",
+        "iv Why the oven was moved indoors",
+        "v Hygiene rules that nearly closed the project",
+        "vi Fuel, smoke and a locked wood store",
+        "vii A pavilion plan the bakers resisted",
+        "viii Winter heat in a field that empties after dusk",
+        "ix Training new firers to read a hot wall",
+        "x A ban on all donations for flour"
+      ],
+      "explanation": {
+        "evidence": "When the council proposed, in 2023, to move the oven into a covered pavilion",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E explains the bakers' objection to a pavilion and a fee.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-048-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph G",
+      "answer": "ix",
+      "options": [
+        "i How Friday pizza became a tourist tax",
+        "ii A first firing that still needed practice",
+        "iii The weekly pattern chalked beside the plinth",
+        "iv Why the oven was moved indoors",
+        "v Hygiene rules that nearly closed the project",
+        "vi Fuel, smoke and a locked wood store",
+        "vii A pavilion plan the bakers resisted",
+        "viii Winter heat in a field that empties after dusk",
+        "ix Training new firers to read a hot wall",
+        "x A ban on all donations for flour"
+      ],
+      "explanation": {
+        "evidence": "The group now trains new firers in pairs.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph G describes how novices learn to fire the oven.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-048-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer says the first loaves were perfectly baked.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the first loaves came out pale on the base and dark at the crust",
+        "trap": "paraphrase",
+        "whyWrong": "The first loaves were pale underneath and dark on the crust.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-048-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes the oven can be booked through a website.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the oven cannot be booked through a website",
+        "trap": "paraphrase",
+        "whyWrong": "The passage states that the oven cannot be booked through a website.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-048-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that the pavilion proposal was deferred.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "The proposal was deferred.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that the proposal was deferred.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-048-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the retired baker still attends every Saturday.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The baker from Malling Street no longer attends every Saturday.",
+        "trap": "paraphrase",
+        "whyWrong": "The baker no longer attends every Saturday.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-048-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "Why did the bakers object to the covered pavilion?",
+      "answer": "B",
+      "options": [
+        "A They wanted a fee for every firing",
+        "B They feared a shared firing would become a booked event",
+        "C They wanted the oven moved to Malling Street"
+      ],
+      "explanation": {
+        "evidence": "A pavilion, they argued, would turn a shared firing into a booked event with a key holder and a fee.",
+        "trap": "paraphrase",
+        "whyWrong": "The bakers objected because a pavilion would turn a shared firing into a booked event.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose an option because one word matches.",
+        "tip": "The correct option is usually a paraphrase of the passage."
+      }
+    },
+    {
+      "id": "R3-048-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "After the inspector's visit, the group stopped any ______ of cooked food.",
+      "answer": "sale",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "stopping any sale of cooked food",
+        "trap": "paraphrase",
+        "whyWrong": "The group stopped any sale of cooked food.",
+        "improve": "Find the words that complete the summary grammar.",
+        "avoid": "Do not lift a nearby word that does not fit the gap.",
+        "tip": "Stay inside the word limit and copy the passage wording."
+      }
+    },
+    {
+      "id": "R3-048-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "A novice watches ______ before lighting the oven under supervision.",
+      "answer": "three firings",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "A novice watches three firings, then lights the oven under supervision",
+        "trap": "paraphrase",
+        "whyWrong": "A novice watches three firings first.",
+        "improve": "Find the words that complete the summary grammar.",
+        "avoid": "Do not lift a nearby word that does not fit the gap.",
+        "tip": "Stay inside the word limit and copy the passage wording."
+      }
+    },
+    {
+      "id": "R3-048-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year was the oven first fired?",
+      "answer": "2011",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "October 2011",
+        "trap": "distractor",
+        "whyWrong": "The first firing was in October 2011. The 2014 date belongs to the hygiene inspection.",
+        "improve": "Answer the question word: who, where, when or how many.",
+        "avoid": "Do not copy a different date or number from later in the passage.",
+        "tip": "Stay inside the word limit."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

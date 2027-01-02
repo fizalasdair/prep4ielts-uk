@@ -1,1 +1,287 @@
-{"id": "R3-049", "skill": "reading", "section": 3, "title": "Bike Kitchens in local life", "scenario": "A long passage about bike kitchens.", "texts": [{"id": "R3-049-P", "title": "Bike Kitchens in local life", "kind": "passage", "body": "Bike Kitchens in Newcastle\n\nA\nIn 2016, local people began keeping notes on bike kitchens in Newcastle. Ben Fraser mentioned a Wednesday queue at the noticeboard by reception, usually worst just before 10.05, when Oliver Nowak and other visitors arrive together. The note for this visit also mentions King Street and booking reference BK4901. Ben Fraser added that Amelia Duffy should bring the appointment card before 13.20 on Monday. The note for this visit also mentions King Street and booking reference BK4911.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. For the bike kitchens visit in Newcastle, Ben Fraser recommended that Jamal Campbell arrive with a named folder and wait at the small office behind the counter. The note for this visit also mentions Mill Lane and booking reference BK4902. Priya Iqbal can leave a spare set of keys at the desk nearest the window when arriving early for the bike kitchens visit in Newcastle. The note for this visit also mentions Mill Lane and booking reference BK4912.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Ben Fraser said the 13.20 slot on Friday is kept for Noah Silva, who already sent the previous receipt to the Newcastle office. The note for this visit also mentions Harbour Road and booking reference BK4903. On Wednesday in April, Ben Fraser said, Hannah Owens should arrive at 15.10 and wait at the room at the end of the corridor. The note for this visit also mentions Harbour Road and booking reference BK4913.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that bike kitchens caused that skill. Ben Fraser reminded everyone that Callum Ahmed's papers should include a list of questions, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK4904. Ben Fraser asked Sofia Shah to bring a short covering note and to read the Newcastle notice before asking about bike kitchens. The note for this visit also mentions Station Approach and booking reference BK4914.\n\nE\nPolicy writers must decide whether bike kitchens is ordinary infrastructure for Newcastle. Ben Fraser pointed out that the room at the end of the corridor closes at 15.10 on Monday, so later questions from Hassan Brennan go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK4905. The Newcastle team keeps spare copies of the induction sheet at the first-floor desk in case a bike kitchens booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK4915.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Before the February visit in Newcastle, Ben Fraser asked for a signed consent slip to be checked against the booking in Leo Walsh's name. The note for this visit also mentions Church Path and booking reference BK4906. If a passport photograph is missing, Ben Fraser explained, the Newcastle desk can discuss bike kitchens but cannot finish the booking for Aisha Okafor. The note for this visit also mentions Church Path and booking reference BK4916.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Daniel Mensah telephoned the Newcastle office in April and was told to wait at the first-floor desk. The note for this visit also mentions Oak Crescent and booking reference BK4907. Ben Fraser mentioned a Monday queue at the noticeboard by reception, usually worst just before 10.05, when Chloe Hughes and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK4917. Ben Fraser wrote that Lucy Ahmed can leave a contact number at the quiet waiting area any time before 9.15 on Saturday. The note for this visit also mentions Forge Lane and booking reference BK4940. The December note for Oliver Brennan says the appointment in Newcastle moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions King Street and booking reference BK4941. Ben Fraser confirmed that Jamal Walsh should carry a proof of address when asking about the bike kitchens arrangements in Newcastle. The note for this visit also mentions Mill Lane and booking reference BK4942."}], "questions": [{"id": "R3-049-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-049-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-049-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-049-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-049-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-049-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-049-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-049-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-049-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-049-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-049-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-049-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-049-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2016", "explanation": {"evidence": "In 2016", "trap": "distractor", "whyWrong": "The notes began in 2016.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2016", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2016."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-049",
+  "skill": "reading",
+  "section": 3,
+  "title": "Bike Kitchens in local life",
+  "scenario": "A long passage about bike kitchens.",
+  "texts": [
+    {
+      "id": "R3-049-P",
+      "title": "Grease, stands and patience: bike kitchens in Sheffield",
+      "kind": "passage",
+      "body": "Grease, stands and patience: bike kitchens in Sheffield\n\nA\nOn Tuesday evenings a railway arch off Shoreham Street in Sheffield fills with upturned bicycles, the smell of chain oil and the clatter of spanners on concrete. The project began in a church hall in Nether Edge in March 2016, when two mechanics grew tired of seeing usable bikes dumped beside the station. They borrowed six stands, a box of patches and a notice that said visitors must do the work themselves. Twelve people came to the first session. Four left with a bike that rolled. The others left with a lesson about seized bolts and a promise to return. The hall caretaker allowed the mess on condition that the floor was swept before choir practice the next morning.\n\nB\nA bike kitchen is easy to mistake for a free repair shop. The Sheffield volunteers refuse that description. If a visitor asks someone else to true a wheel, the usual reply is to stand beside them and show the first spoke. The point is competence, not throughput. A session that sends out twenty repaired bikes and teaches nobody how to fix a puncture has, in the volunteers' view, failed. That ethic slows the queue. It also means a nervous rider can spend an hour on a brake cable and leave able to do the same job at home. Children under fourteen must come with an adult. Delivery riders often arrive late, eat a sandwich over a workstand, and stay until the last inner tube is fitted.\n\nC\nDonated parts create their own rules. A wheel that arrives on Monday may have come from a bike that was stolen, abandoned or simply replaced. The kitchen keeps incoming frames for twenty-eight days and checks serial numbers against a police list when a number is visible. Frames without numbers are photographed and logged. After twenty-eight days a frame may be stripped for parts. The delay frustrates people who want a quick rebuild. It also protects the project from becoming a quiet market for stolen goods. Volunteers who skip the log are asked to stop handling donations until they have sat through the intake briefing again.\n\nD\nCommercial shops in the city have mixed views. Some owners send customers who cannot afford a workshop bill, especially students with a buckled wheel before an exam week. Others argue that free labour undercuts paid mechanics. The kitchen's answer is narrow. It does not service expensive bikes, it does not fit electric motors, and it does not promise same-day work. A rider who needs a hydraulic bleed or a motor diagnostic is directed to a shop. A rider who needs a puncture lesson is kept at the stand. That boundary has reduced, though not ended, the complaint that volunteers are taking paid work.\n\nE\nThe move from the church hall to the Shoreham Street arch happened in September 2019, after choir practice and greasy floors became impossible to reconcile. The arch is colder, damper and louder. It is also available on Thursday evenings, which the hall never was. Attendance rose once the second night opened. Damp, however, rusts tools. The volunteers now oil every spanner before locking the cupboard, and they keep a dehumidifier running through the winter. The extra electricity cost is covered by a jar of donations and by the sale of refurbished bikes that have cleared the twenty-eight-day hold. Nobody is paid a wage.\n\nF\nA 2022 tally of first-time visitors found that more than half had never patched a tube before they arrived. A follow-up conversation three months later reached only a minority of those visitors, so the coordinators refused to publish a success rate. What they did record was simpler. Many returning visitors brought a friend. Several delivery riders began carrying a spare tube after a session. One school group asked for a daytime workshop and was refused, because the kitchen has no daytime insurance. The tally was useful as a picture of who walks in. It was not treated as proof that the kitchen changes cycling rates across the city.\n\nG\nThe current pressure is space. The arch holds eight stands. On a wet Thursday the queue reaches the pavement, and people leave. A larger unit on the same street would cost more rent than the donations can carry. The coordinators have chosen to keep the two evenings and to cap each session at twenty visitors, with a chalk list at the door. The cap disappoints late arrivals. It also keeps the teaching ratio workable. A volunteer can watch two stands. A volunteer cannot watch six strangers with angle grinders, which the kitchen does not allow in any case. Sheffield's bike kitchen will not clear the city's dumped bicycles. It can keep a smaller promise: that a person who arrives with a seized chain can leave knowing how a chain is cleaned, and that a donated frame is not stripped before its owner has had a chance to claim it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-049-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "i",
+      "options": [
+        "i A first session in a church hall",
+        "ii Teaching competence rather than offering free repairs",
+        "iii Why electric motors are fitted on Thursdays",
+        "iv Rules for donated frames and serial numbers",
+        "v A narrow boundary with commercial shops",
+        "vi The move to a colder railway arch",
+        "vii A 2022 tally the coordinators would not overclaim",
+        "viii A cap that keeps teaching workable",
+        "ix How the kitchen cleared every dumped bike",
+        "x Why choir practice funded the stands"
+      ],
+      "explanation": {
+        "evidence": "The project began in a church hall in Nether Edge in March 2016",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the start of the kitchen in a church hall.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-049-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "options": [
+        "i A first session in a church hall",
+        "ii Teaching competence rather than offering free repairs",
+        "iii Why electric motors are fitted on Thursdays",
+        "iv Rules for donated frames and serial numbers",
+        "v A narrow boundary with commercial shops",
+        "vi The move to a colder railway arch",
+        "vii A 2022 tally the coordinators would not overclaim",
+        "viii A cap that keeps teaching workable",
+        "ix How the kitchen cleared every dumped bike",
+        "x Why choir practice funded the stands"
+      ],
+      "explanation": {
+        "evidence": "The point is competence, not throughput.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains that visitors must do the work themselves.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-049-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A first session in a church hall",
+        "ii Teaching competence rather than offering free repairs",
+        "iii Why electric motors are fitted on Thursdays",
+        "iv Rules for donated frames and serial numbers",
+        "v A narrow boundary with commercial shops",
+        "vi The move to a colder railway arch",
+        "vii A 2022 tally the coordinators would not overclaim",
+        "viii A cap that keeps teaching workable",
+        "ix How the kitchen cleared every dumped bike",
+        "x Why choir practice funded the stands"
+      ],
+      "explanation": {
+        "evidence": "The kitchen keeps incoming frames for twenty-eight days",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C sets out the hold, the serial-number check and the log.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-049-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vi",
+      "options": [
+        "i A first session in a church hall",
+        "ii Teaching competence rather than offering free repairs",
+        "iii Why electric motors are fitted on Thursdays",
+        "iv Rules for donated frames and serial numbers",
+        "v A narrow boundary with commercial shops",
+        "vi The move to a colder railway arch",
+        "vii A 2022 tally the coordinators would not overclaim",
+        "viii A cap that keeps teaching workable",
+        "ix How the kitchen cleared every dumped bike",
+        "x Why choir practice funded the stands"
+      ],
+      "explanation": {
+        "evidence": "The move from the church hall to the Shoreham Street arch happened in September 2019",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E describes the move to the arch and the problems of damp.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-049-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph G",
+      "answer": "viii",
+      "options": [
+        "i A first session in a church hall",
+        "ii Teaching competence rather than offering free repairs",
+        "iii Why electric motors are fitted on Thursdays",
+        "iv Rules for donated frames and serial numbers",
+        "v A narrow boundary with commercial shops",
+        "vi The move to a colder railway arch",
+        "vii A 2022 tally the coordinators would not overclaim",
+        "viii A cap that keeps teaching workable",
+        "ix How the kitchen cleared every dumped bike",
+        "x Why choir practice funded the stands"
+      ],
+      "explanation": {
+        "evidence": "cap each session at twenty visitors",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph G explains the visitor cap and the teaching ratio.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-049-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer says a visitor can ask a volunteer to true a wheel for them.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "If a visitor asks someone else to true a wheel, the usual reply is to stand beside them and show the first spoke.",
+        "trap": "paraphrase",
+        "whyWrong": "The usual reply is to show the visitor the first spoke.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-049-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that the kitchen fits electric motors.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "it does not fit electric motors",
+        "trap": "paraphrase",
+        "whyWrong": "The kitchen does not fit electric motors.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-049-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the 2022 tally proved that the kitchen changes cycling rates.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "It was not treated as proof that the kitchen changes cycling rates across the city.",
+        "trap": "paraphrase",
+        "whyWrong": "The tally was not treated as proof of a city-wide change.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-049-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a volunteer can watch two stands.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A volunteer can watch two stands.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a volunteer can watch two stands.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-049-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "Why was a school daytime workshop refused?",
+      "answer": "A",
+      "options": [
+        "A The kitchen has no daytime insurance",
+        "B Children under fourteen are never admitted",
+        "C The arch is closed on Thursdays"
+      ],
+      "explanation": {
+        "evidence": "One school group asked for a daytime workshop and was refused, because the kitchen has no daytime insurance.",
+        "trap": "paraphrase",
+        "whyWrong": "The workshop was refused because the kitchen has no daytime insurance.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose an option because one word matches.",
+        "tip": "The correct option is usually a paraphrase of the passage."
+      }
+    },
+    {
+      "id": "R3-049-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Incoming frames are kept for ______ days before they may be stripped.",
+      "answer": "twenty-eight",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "The kitchen keeps incoming frames for twenty-eight days",
+        "trap": "paraphrase",
+        "whyWrong": "Frames are kept for twenty-eight days.",
+        "improve": "Find the words that complete the summary grammar.",
+        "avoid": "Do not lift a nearby word that does not fit the gap.",
+        "tip": "Stay inside the word limit and copy the passage wording."
+      },
+      "alternatives": [
+        "28"
+      ]
+    },
+    {
+      "id": "R3-049-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "The hall caretaker required the floor to be swept before ______ the next morning.",
+      "answer": "choir practice",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "the floor was swept before choir practice the next morning",
+        "trap": "paraphrase",
+        "whyWrong": "The floor had to be swept before choir practice.",
+        "improve": "Find the words that complete the summary grammar.",
+        "avoid": "Do not lift a nearby word that does not fit the gap.",
+        "tip": "Stay inside the word limit and copy the passage wording."
+      }
+    },
+    {
+      "id": "R3-049-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "How many people came to the first session?",
+      "answer": "Twelve",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Twelve people came to the first session.",
+        "trap": "distractor",
+        "whyWrong": "Twelve people came to the first session. Four left with a bike that rolled.",
+        "improve": "Answer the question word: who, where, when or how many.",
+        "avoid": "Do not copy a different date or number from later in the passage.",
+        "tip": "Stay inside the word limit."
+      },
+      "alternatives": [
+        "12"
+      ]
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

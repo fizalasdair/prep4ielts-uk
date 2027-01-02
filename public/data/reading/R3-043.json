@@ -1,1 +1,270 @@
-{"id": "R3-043", "skill": "reading", "section": 3, "title": "Mobile Banks in local life", "scenario": "A long passage about mobile banks.", "texts": [{"id": "R3-043-P", "title": "Mobile Banks in local life", "kind": "passage", "body": "Mobile Banks in Glasgow\n\nA\nIn 2010, local people began keeping notes on mobile banks in Glasgow. Callum Ahmed said the 13.20 slot on Wednesday is kept for Grace Nowak, who already sent the induction sheet to the Glasgow office. The note for this visit also mentions Victoria Avenue and booking reference BK4301. On Monday in June, Callum Ahmed said, Hassan Duffy should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions Victoria Avenue and booking reference BK4311.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Callum Ahmed reminded everyone that Aisha Campbell's papers should include a passport photograph, dated and easy to read. The note for this visit also mentions Church Path and booking reference BK4302. Callum Ahmed asked Leo Iqbal to bring a proof of address and to read the Glasgow notice before asking about mobile banks. The note for this visit also mentions Church Path and booking reference BK4312.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Callum Ahmed pointed out that the first-floor desk closes at 15.10 on Friday, so later questions from Chloe Silva go to the main desk. The note for this visit also mentions Oak Crescent and booking reference BK4303. The Glasgow team keeps spare copies of the appointment card at the noticeboard by reception in case a mobile banks booking changes. The note for this visit also mentions Oak Crescent and booking reference BK4313.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that mobile banks caused that skill. Before the April visit in Glasgow, Callum Ahmed asked for a named folder to be checked against the booking in Mei Ahmed's name. The note for this visit also mentions Market Square and booking reference BK4304. If a spare set of keys is missing, Callum Ahmed explained, the Glasgow desk can discuss mobile banks but cannot finish the booking for Ryan Shah. The note for this visit also mentions Market Square and booking reference BK4314.\n\nE\nPolicy writers must decide whether mobile banks is ordinary infrastructure for Glasgow. Fatima Brennan telephoned the Glasgow office in June and was told to wait at the noticeboard by reception. The note for this visit also mentions Quay Side and booking reference BK4305. Callum Ahmed mentioned a Friday queue at the covered bay outside, usually worst just before 10.05, when Ibrahim Patel and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK4315.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Callum Ahmed wrote that Lucy Walsh can leave a list of questions at the small office behind the counter any time before 9.15 on Tuesday. The note for this visit also mentions Forge Lane and booking reference BK4306. For the mobile banks visit in Glasgow, Callum Ahmed recommended that Ben Okafor arrive with a short covering note and wait at the desk nearest the window. The note for this visit also mentions Forge Lane and booking reference BK4316.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. The October note for Oliver Mensah says the appointment in Glasgow moved to 10.05, beside the covered bay outside. The note for this visit also mentions King Street and booking reference BK4307. Callum Ahmed said the 13.20 slot on Monday is kept for Amelia Hughes, who already sent the induction sheet to the Glasgow office. The note for this visit also mentions King Street and booking reference BK4317. Callum Ahmed confirmed that Sofia Ahmed should carry a signed consent slip when asking about the mobile banks arrangements in Glasgow. The note for this visit also mentions Station Approach and booking reference BK4340. Callum Ahmed added that Grace Brennan should bring the printed timetable before 13.20 on Monday. The note for this visit also mentions Victoria Avenue and booking reference BK4341. Aisha Walsh can leave a contact number at the side entrance when arriving early for the mobile banks visit in Glasgow. The note for this visit also mentions Church Path and booking reference BK4342. On Wednesday in October, Callum Ahmed said, Chloe Mensah should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions Oak Crescent and booking reference BK4343."}], "questions": [{"id": "R3-043-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-043-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-043-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-043-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-043-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-043-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-043-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-043-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-043-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-043-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-043-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-043-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-043-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2010", "explanation": {"evidence": "In 2010", "trap": "distractor", "whyWrong": "The notes began in 2010.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2010", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2010."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-043",
+  "skill": "reading",
+  "section": 3,
+  "title": "Mobile Banks in local life",
+  "scenario": "A long passage about mobile banks.",
+  "texts": [
+    {
+      "id": "R3-043-P",
+      "title": "When the counter left the high street: mobile banks in the Borders",
+      "kind": "passage",
+      "body": "When the counter left the high street: mobile banks in the Borders\n\nA\nBetween 2015 and 2018 four high-street banks closed their last branches in Hawick, and two more shut counters in Jedburgh and Kelso. Pensioners who had walked to a cashier for decades were told to use a website, a telephone line or a post office that already had a queue for parcels. Cash still mattered in those towns. Market traders paid suppliers in notes, and some older customers did not own a smartphone. In March 2018 a converted coach began a weekly circuit through the Borders, stopping in village squares for forty minutes at a time. The first timetable listed eleven places. After a snowy January the operator nearly dropped the three smallest hamlets, arguing that the fuel cost more than the transactions.\n\nB\nThe coach stayed on the full circuit because a Hawick grocer kept a paper copy of the times beside the till, and because the driver learned to wait if a regular customer was still crossing the square. The bank's own website listed the stops, yet several village halls had no reliable signal, and printed leaflets ran out within a fortnight. Interviews carried out in 2019 found that most passengers had heard of a stop from a neighbour, a carer or the postman. Few had used the app. Local talk, in other words, carried the timetable further than the official page. A van can visit a square every Tuesday and still be unknown to anyone who never stands near the war memorial at noon.\n\nC\nCustomers used the coach for a narrow set of tasks. They withdrew pensions, paid in cheques from distant relatives, and asked for a new card when an old one expired. They rarely asked about savings rates. What they valued was a person who could look at a passbook and explain a figure without rushing the next caller. One retired shepherd in Newcastleton said he trusted the Tuesday visit because the same clerk had learned his signature. When that clerk was replaced by agency staff for a month, withdrawals fell. The operator later restored a named crew on the western loop, accepting that familiarity was part of the service rather than a luxury.\n\nD\nA mobile bank is only as reliable as the road. In February 2020 ice closed the route over Carter Bar, and three villages missed their stop. Customers who needed cash that week travelled to Hawick by taxi, at a cost some of them described as a day's shopping. The coach also struggled with privacy. People queued on the pavement, and conversations about overdrafts could be heard through an open hatch. A community council in Denholm asked for a folding screen and a second step for passengers with sticks. The bank fitted the step within six weeks. The screen arrived the following autumn, after a local newspaper printed a photograph of a queue in the rain.\n\nE\nCritics of mobile banks argue that a van is a poor substitute for a branch and that public money should push customers online. Regular users reject that choice as false. Many of them can use a cash machine in town, yet they still want a counter for cheques, large withdrawals and questions that a machine cannot answer. A 2021 review of the Borders circuit refused a simple story of rescue. The coach could not arrange a mortgage, could not open some business accounts, and could not stay if a customer needed twenty minutes. Recording those limits did not lead the reviewers to recommend ending the circuit. It led them to ask for a longer stop in Hawick and a published plan for cancelled visits.\n\nF\nNot every later idea worked. One bank trialled a second coach with video screens and a Saturday evening slot, then withdrew it when overtime costs rose and Saturday trade proved thin. The arrangements that lasted were plainer. They kept the same weekday stops for several years, printed times in the parish magazine, and sent a text to the village shop if ice closed a road. Dramatic launches with balloons photographed well. The quieter Tuesday coach was the vehicle still arriving in 2023.\n\nG\nCouncils and banks now have to decide whether a mobile bank is a temporary patch or a standing rural service. A named crew, a sheltered queue and a clear notice when a stop is cancelled can help. Customers in the Hawick interviews still wanted someone they could ask about a frozen card without booking a city appointment. A clerk at the coach hatch was requested more often than a new telephone menu. The writers of the 2021 review concluded that rural banking works best when the van is treated as a weekly counter, rather than as a short apology for a closed branch."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-043-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iv",
+      "explanation": {
+        "evidence": "Between 2015 and 2018 four high-street banks closed their last branches in Hawick",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A covers the closures, the first coach circuit, and the threat to drop hamlets.",
+        "improve": "Choose the heading that covers the start of the circuit.",
+        "avoid": "Do not pick the heading about ice and privacy; that is paragraph D.",
+        "tip": "The opening paragraph is about closures and a fragile first timetable."
+      },
+      "options": [
+        "i Why a second Saturday coach was withdrawn",
+        "ii How villagers actually heard about a stop",
+        "iii Why smartphones improved memory of a route",
+        "iv Branch closures and a coach that nearly dropped hamlets",
+        "v Tasks customers brought to the hatch",
+        "vi Limits that reviewers chose to record rather than ignore",
+        "vii Ice, privacy and a queue in the rain",
+        "viii What Hawick customers still wanted from a clerk",
+        "ix Why every Borders village lost its Tuesday stop"
+      ]
+    },
+    {
+      "id": "R3-043-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "explanation": {
+        "evidence": "most passengers had heard of a stop from a neighbour, a carer or the postman",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about how people learned the times.",
+        "improve": "Look at the grocer, the postman and the unused app.",
+        "avoid": "Do not choose the heading about tasks at the hatch; that is paragraph C.",
+        "tip": "Word of mouth is the main point of this paragraph."
+      },
+      "options": [
+        "i Why a second Saturday coach was withdrawn",
+        "ii How villagers actually heard about a stop",
+        "iii Why smartphones improved memory of a route",
+        "iv Branch closures and a coach that nearly dropped hamlets",
+        "v Tasks customers brought to the hatch",
+        "vi Limits that reviewers chose to record rather than ignore",
+        "vii Ice, privacy and a queue in the rain",
+        "viii What Hawick customers still wanted from a clerk",
+        "ix Why every Borders village lost its Tuesday stop"
+      ]
+    },
+    {
+      "id": "R3-043-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vii",
+      "explanation": {
+        "evidence": "In February 2020 ice closed the route over Carter Bar, and three villages missed their stop.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D covers cancelled roads, privacy at the hatch, and the rain photograph.",
+        "improve": "The paragraph is about reliability and dignity, not about mortgages.",
+        "avoid": "Do not pick the Saturday-coach heading; that is paragraph F.",
+        "tip": "A missed Tuesday is as important here as the folding screen."
+      },
+      "options": [
+        "i Why a second Saturday coach was withdrawn",
+        "ii How villagers actually heard about a stop",
+        "iii Why smartphones improved memory of a route",
+        "iv Branch closures and a coach that nearly dropped hamlets",
+        "v Tasks customers brought to the hatch",
+        "vi Limits that reviewers chose to record rather than ignore",
+        "vii Ice, privacy and a queue in the rain",
+        "viii What Hawick customers still wanted from a clerk",
+        "ix Why every Borders village lost its Tuesday stop"
+      ]
+    },
+    {
+      "id": "R3-043-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vi",
+      "explanation": {
+        "evidence": "The coach could not arrange a mortgage, could not open some business accounts, and could not stay if a customer needed twenty minutes.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E lists what the coach could not do, then records the reviewers' response.",
+        "improve": "Note that the reviewers did not recommend ending the circuit.",
+        "avoid": "Do not choose a heading that says every village lost its stop.",
+        "tip": "Listing limits is not the same as calling for closure."
+      },
+      "options": [
+        "i Why a second Saturday coach was withdrawn",
+        "ii How villagers actually heard about a stop",
+        "iii Why smartphones improved memory of a route",
+        "iv Branch closures and a coach that nearly dropped hamlets",
+        "v Tasks customers brought to the hatch",
+        "vi Limits that reviewers chose to record rather than ignore",
+        "vii Ice, privacy and a queue in the rain",
+        "viii What Hawick customers still wanted from a clerk",
+        "ix Why every Borders village lost its Tuesday stop"
+      ]
+    },
+    {
+      "id": "R3-043-5",
+      "number": 5,
+      "type": "yes-no-not-given",
+      "prompt": "Ice closed the Carter Bar route in February 2020.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "In February 2020 ice closed the route over Carter Bar",
+        "trap": "paraphrase",
+        "whyWrong": "The passage dates the ice closure to February 2020.",
+        "improve": "Match the month and year to the road closure.",
+        "avoid": "Do not choose Not Given when the date is stated.",
+        "tip": "YES agrees with the writer."
+      }
+    },
+    {
+      "id": "R3-043-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The 2021 reviewers recommended ending the Borders circuit.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Recording those limits did not lead the reviewers to recommend ending the circuit.",
+        "trap": "paraphrase",
+        "whyWrong": "The reviewers asked for a longer stop and a cancellation plan, not an ending.",
+        "improve": "Read the sentence that follows the list of limits.",
+        "avoid": "Do not treat criticism of gaps as a call to scrap the van.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-043-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer says the Saturday evening coach remained in service.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "then withdrew it when overtime costs rose and Saturday trade proved thin",
+        "trap": "paraphrase",
+        "whyWrong": "The second coach was withdrawn.",
+        "improve": "Find the paragraph about later ideas that failed.",
+        "avoid": "Do not confuse the withdrawn Saturday coach with the Tuesday circuit.",
+        "tip": "A withdrawn trial contradicts remained in service."
+      }
+    },
+    {
+      "id": "R3-043-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes Hawick should build a new railway station.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "four high-street banks closed their last branches in Hawick",
+        "trap": "missing information",
+        "whyWrong": "Hawick is named as a town that lost branches. A railway station is not discussed.",
+        "improve": "If the passage never mentions a station, the statement is Not Given.",
+        "avoid": "Do not choose NO unless the writer contradicts the claim.",
+        "tip": "NOT GIVEN means the writer does not address the point."
+      }
+    },
+    {
+      "id": "R3-043-9",
+      "number": 9,
+      "type": "mcq-single",
+      "prompt": "What did the retired shepherd in Newcastleton value about the Tuesday visit?",
+      "answer": "A",
+      "explanation": {
+        "evidence": "he trusted the Tuesday visit because the same clerk had learned his signature",
+        "trap": "paraphrase",
+        "whyWrong": "He trusted the visit because the same clerk knew his signature.",
+        "improve": "Eliminate options about mortgages and Saturday evenings.",
+        "avoid": "Do not choose an option that the passage never links to the shepherd.",
+        "tip": "Familiarity with a named clerk is the point."
+      },
+      "options": [
+        "A The same clerk had learned his signature",
+        "B The coach could arrange a mortgage",
+        "C The Saturday evening slot suited his farm work"
+      ]
+    },
+    {
+      "id": "R3-043-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did customers in the Hawick interviews still want?",
+      "answer": "C",
+      "explanation": {
+        "evidence": "Customers in the Hawick interviews still wanted someone they could ask about a frozen card without booking a city appointment.",
+        "trap": "paraphrase",
+        "whyWrong": "They wanted a person they could ask about a frozen card without a city appointment.",
+        "improve": "Eliminate the telephone-menu option; a clerk was requested more often.",
+        "avoid": "Do not choose the mortgage option; the coach could not arrange a mortgage.",
+        "tip": "The correct option paraphrases paragraph G."
+      },
+      "options": [
+        "A A new telephone menu for frozen cards",
+        "B A mortgage arranged at the coach hatch",
+        "C Someone they could ask about a frozen card without booking a city appointment"
+      ]
+    },
+    {
+      "id": "R3-043-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "The bank fitted a second ______ for passengers with sticks.",
+      "answer": "step",
+      "explanation": {
+        "evidence": "The bank fitted the step within six weeks.",
+        "trap": "paraphrase",
+        "whyWrong": "The community council asked for a second step, and the bank fitted it.",
+        "improve": "Find the request from Denholm.",
+        "avoid": "Do not write screen, which arrived the following autumn.",
+        "tip": "The gap needs the noun that follows second in the request."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-043-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Withdrawals fell when the usual clerk was replaced by ______ for a month.",
+      "answer": "agency staff",
+      "explanation": {
+        "evidence": "When that clerk was replaced by agency staff for a month, withdrawals fell.",
+        "trap": "paraphrase",
+        "whyWrong": "Agency staff replaced the named clerk for a month.",
+        "improve": "Copy the phrase that follows replaced by.",
+        "avoid": "Do not write named crew, which was later restored.",
+        "tip": "Stay inside the two-word limit."
+      },
+      "wordLimit": 2
+    },
+    {
+      "id": "R3-043-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a converted coach begin a weekly circuit through the Borders?",
+      "answer": "2018",
+      "explanation": {
+        "evidence": "In March 2018 a converted coach began a weekly circuit through the Borders",
+        "trap": "distractor",
+        "whyWrong": "The coach began in 2018. Branch closures ran from 2015 to 2018.",
+        "improve": "Match the year to the start of the circuit.",
+        "avoid": "Do not copy 2015 or 2021.",
+        "tip": "Long passages often contain more than one date."
+      },
+      "wordLimit": 1
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}
