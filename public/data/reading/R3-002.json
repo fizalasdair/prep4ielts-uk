@@ -1,1 +1,276 @@
-{"id": "R3-002", "skill": "reading", "section": 3, "title": "Repair Cafes in local life", "scenario": "A long passage about repair cafes.", "texts": [{"id": "R3-002-P", "title": "Repair Cafes in local life", "kind": "passage", "body": "Repair Cafes in Cardiff\n\nA\nIn 1994, local people began keeping notes on repair cafes in Cardiff. Before the May visit in Cardiff, Hannah Hughes asked for a spare set of keys to be checked against the booking in Sofia Ahmed's name. The note for this visit also mentions Station Approach and booking reference BK0201. If a signed consent slip is missing, Hannah Hughes explained, the Cardiff desk can discuss repair cafes but cannot finish the booking for Callum Shah. The note for this visit also mentions Station Approach and booking reference BK0211.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Grace Brennan telephoned the Cardiff office in July and was told to wait at the desk nearest the window. The note for this visit also mentions Victoria Avenue and booking reference BK0202. Hannah Hughes mentioned a Wednesday queue at the side entrance, usually worst just before 15.10, when Hassan Patel and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK0212.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Hannah Hughes wrote that Aisha Walsh can leave a short covering note at the room at the end of the corridor any time before 14.45 on Saturday. The note for this visit also mentions Church Path and booking reference BK0203. For the repair cafes visit in Cardiff, Hannah Hughes recommended that Leo Okafor arrive with a contact number and wait at the first-floor desk. The note for this visit also mentions Church Path and booking reference BK0213.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that repair cafes caused that skill. The November note for Chloe Mensah says the appointment in Cardiff moved to 15.10, beside the side entrance. The note for this visit also mentions Oak Crescent and booking reference BK0204. Hannah Hughes said the 8.40 slot on Friday is kept for Daniel Hughes, who already sent the staff pass to the Cardiff office. The note for this visit also mentions Oak Crescent and booking reference BK0214.\n\nE\nPolicy writers must decide whether repair cafes is ordinary infrastructure for Cardiff. Hannah Hughes confirmed that Mei Clarke should carry a passport photograph when asking about the repair cafes arrangements in Cardiff. The note for this visit also mentions Market Square and booking reference BK0205. Hannah Hughes reminded everyone that Ryan Khan's papers should include a proof of address, dated and easy to read. The note for this visit also mentions Market Square and booking reference BK0215.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Hannah Hughes added that Fatima Begum should bring the booking reference before 8.40 on Wednesday. The note for this visit also mentions Quay Side and booking reference BK0206. Hannah Hughes pointed out that the small office behind the counter closes at 10.05 on Monday, so later questions from Ibrahim Nowak go to the main desk. The note for this visit also mentions Quay Side and booking reference BK0216.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Lucy Fraser can leave a named folder at the noticeboard by reception when arriving early for the repair cafes visit in Cardiff. The note for this visit also mentions Forge Lane and booking reference BK0207. Before the January visit in Cardiff, Hannah Hughes asked for a spare set of keys to be checked against the booking in Ben Campbell's name. The note for this visit also mentions Forge Lane and booking reference BK0217. On Monday in November, Hannah Hughes said, Hannah Mensah should arrive at 10.05 and wait at the small office behind the counter. The note for this visit also mentions Harbour Road and booking reference BK0240. Hannah Hughes asked Sofia Clarke to bring a list of questions and to read the Cardiff notice before asking about repair cafes. The note for this visit also mentions Station Approach and booking reference BK0241. The Cardiff team keeps spare copies of a recent utility bill at the desk nearest the window in case a repair cafes booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK0242."}], "questions": [{"id": "R3-002-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-002-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-002-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-002-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-002-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-002-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-002-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-002-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-002-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-002-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-002-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-002-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-002-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1994", "explanation": {"evidence": "In 1994", "trap": "distractor", "whyWrong": "The notes began in 1994.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1994", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1994."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-002",
+  "skill": "reading",
+  "section": 3,
+  "title": "Repair Cafes in local life",
+  "scenario": "A long passage about repair cafes.",
+  "texts": [
+    {
+      "id": "R3-002-P",
+      "title": "Repair cafes and the skill of keeping things going",
+      "kind": "passage",
+      "body": "Repair cafes and the skill of keeping things going\n\nA\nThe first repair cafe opened in Amsterdam in October 2009, organised by the journalist Martine Postma after she noticed how quickly household goods were thrown away. Visitors brought a lamp, a coat or a radio, sat with a volunteer, and watched the repair rather than handing the object over a counter. Brighton hosted a cafe in March 2013, and similar sessions spread through church halls, libraries and scout huts. In Exeter, a monthly cafe began in 2016 in the hall beside St Sidwell parish rooms. The first winter was thin: twelve visitors in November, a borrowed soldering iron, and a kettle that nobody could revive. Organisers kept the date on the parish noticeboard when the hall looked empty.\n\nB\nWhat kept the Exeter cafe alive was not a grant but a habit of return. A retired electrician named Colin Drake started coming every month because a neighbour had mentioned the hall after Sunday service. Several visitors later said they had heard about the session from a colleague at the hospital laundry, not from the council website. That pattern of word of mouth does not show that leaflets failed. It does show that a repair session can stay unknown to people who walk past the same street every week. Drake kept a paper list of spare fuses in a biscuit tin, and regulars learned to ask him before they queued at the welcome table.\n\nC\nAs more cafes opened, funders asked for totals: items received, items fixed, volunteer hours, and the estimated weight of waste diverted from landfill. Those figures were simple to enter on a spreadsheet. They could not record the moment a teenager learned to replace a zip, or the relief of an older visitor who left with a working radio and a cup of tea. Helen Pryce, who coordinated the Exeter sessions from 2018, wrote in a local report that the forms rewarded speed, and that a careful conversation with a nervous owner was hard to enter as a number. Some volunteers began to rush jobs so the monthly total would look respectable.\n\nD\nCritics sometimes describe repair cafes as a charming hobby that cannot compete with cheap new goods. Regular visitors reject that picture. For them the cafe is a practical stop on the way home from the market: a toaster is opened, a cause is named, and a decision is made about whether the object is worth keeping. Later accounts of the early years did not pretend the halls were ideal. Some rooms were poorly heated, electrical testing equipment was shared between three tables, and people who used wheelchairs found the parish steps difficult. Naming those problems did not lead Pryce to close the cafe. It led her to hire a portable ramp, buy a second tester, and move the welcome table nearer the door.\n\nE\nA 2021 survey of regular visitors at cafes in Exeter, Taunton and Salisbury found that many could explain, in plain language, why a fuse blows or why a zip jams. People who came only once struggled more with those explanations. The researchers warned that the survey does not show that attending a cafe caused that knowledge. People who already enjoyed mending may have been more likely to return. The findings still challenged the claim that a repair cafe is only a free workshop, because visitors treated a fault as a question rather than as a reason to buy a replacement.\n\nF\nNot every British cafe lasted. Two well-publicised sessions in larger towns added evening openings and a spare-parts stall, then closed when the volunteer rota collapsed during a winter of illness. The Exeter cafe survived because it stayed monthly, published the same Saturday morning slot for six years, and asked visitors to book a table only when they brought a large item such as a sewing machine. Loud openings drew cameras and a short speech from a local member. The quieter monthly habit was still in place when the hall boiler was replaced in 2023.\n\nG\nWaste officers now face a choice: treat repair cafes as a voluntary extra, or count them as part of local waste policy. Clearer signs on the hall door, a later Saturday finish and a shared cupboard for tools can help. Visitors interviewed in Exeter still wanted a named person who could say, without an appointment, whether a cracked phone screen was worth bringing. A volunteer at the welcome table, present from 10:00 until 12:30, was requested more often than a new online booking form. The 2021 writers argued that a repair cafe earns trust as a neighbourhood skill, rather than as a one-off event tied to a grant announcement.\n\nExeter offers a limited lesson. A repair cafe needs a hall that stays available, a volunteer who can test a kettle safely, and organisers willing to keep the date when the first winter looks disappointing. A short campaign often stops before visitors bring more difficult objects. A regular Saturday habit gives people time to learn that a broken zip or a silent radio can still be mended close to home."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-002-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iv",
+      "options": [
+        "i Why every British cafe closed after one winter",
+        "ii How visitors actually heard about the Exeter sessions",
+        "iii How cheap goods improved repair skills",
+        "iv How a Dutch idea reached a thin first winter in Exeter",
+        "v What funders could not put on a spreadsheet",
+        "vi Faults in early halls that organisers chose to fix",
+        "vii A survey of visitors who could explain common faults",
+        "viii Why a modest monthly slot outlasted louder launches",
+        "ix What Exeter visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "The first winter was thin: twelve visitors in November, a borrowed soldering iron, and a kettle that nobody could revive.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A traces the cafe from Amsterdam and Brighton to a poorly attended first winter in Exeter.",
+        "improve": "Choose the heading that covers the origin story, not a later survey.",
+        "avoid": "Do not pick a heading about closure; the organisers kept the date.",
+        "tip": "The opening paragraph is about beginnings, not about funding forms."
+      }
+    },
+    {
+      "id": "R3-002-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "options": [
+        "i Why every British cafe closed after one winter",
+        "ii How visitors actually heard about the Exeter sessions",
+        "iii How cheap goods improved repair skills",
+        "iv How a Dutch idea reached a thin first winter in Exeter",
+        "v What funders could not put on a spreadsheet",
+        "vi Faults in early halls that organisers chose to fix",
+        "vii A survey of visitors who could explain common faults",
+        "viii Why a modest monthly slot outlasted louder launches",
+        "ix What Exeter visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "Several visitors later said they had heard about the session from a colleague at the hospital laundry, not from the council website.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about word of mouth, including Drake hearing of the hall from a neighbour.",
+        "improve": "Look at how people found the cafe, not at the later knowledge survey.",
+        "avoid": "Do not choose the spreadsheet heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail such as the biscuit tin."
+      }
+    },
+    {
+      "id": "R3-002-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i Why every British cafe closed after one winter",
+        "ii How visitors actually heard about the Exeter sessions",
+        "iii How cheap goods improved repair skills",
+        "iv How a Dutch idea reached a thin first winter in Exeter",
+        "v What funders could not put on a spreadsheet",
+        "vi Faults in early halls that organisers chose to fix",
+        "vii A survey of visitors who could explain common faults",
+        "viii Why a modest monthly slot outlasted louder launches",
+        "ix What Exeter visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "a careful conversation with a nervous owner was hard to enter as a number",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why repair totals missed teaching moments and careful talk with owners.",
+        "improve": "The paragraph is about measurement, not about hall heating.",
+        "avoid": "Do not pick a heading about closure; the cafe was expanding.",
+        "tip": "Speed versus conversation is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-002-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why every British cafe closed after one winter",
+        "ii How visitors actually heard about the Exeter sessions",
+        "iii How cheap goods improved repair skills",
+        "iv How a Dutch idea reached a thin first winter in Exeter",
+        "v What funders could not put on a spreadsheet",
+        "vi Faults in early halls that organisers chose to fix",
+        "vii A survey of visitors who could explain common faults",
+        "viii Why a modest monthly slot outlasted louder launches",
+        "ix What Exeter visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "Naming those problems did not lead Pryce to close the cafe.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D lists cold rooms, shared testers and difficult steps, then describes the fixes Pryce made.",
+        "improve": "Note that the writer still wanted the cafe improved, not ended.",
+        "avoid": "Do not choose a failure heading; Pryce did not close the cafe.",
+        "tip": "Listing faults is not the same as declaring the project finished."
+      }
+    },
+    {
+      "id": "R3-002-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "viii",
+      "options": [
+        "i Why every British cafe closed after one winter",
+        "ii How visitors actually heard about the Exeter sessions",
+        "iii How cheap goods improved repair skills",
+        "iv How a Dutch idea reached a thin first winter in Exeter",
+        "v What funders could not put on a spreadsheet",
+        "vi Faults in early halls that organisers chose to fix",
+        "vii A survey of visitors who could explain common faults",
+        "viii Why a modest monthly slot outlasted louder launches",
+        "ix What Exeter visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "The Exeter cafe survived because it stayed monthly, published the same Saturday morning slot for six years",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts closed evening sessions with the modest Exeter cafe that kept one Saturday slot.",
+        "improve": "The paragraph is about what survived, not about visitor knowledge.",
+        "avoid": "Do not choose the heading that says every cafe closed; Exeter was still running in 2023.",
+        "tip": "A heading that says every cafe closed is too strong."
+      }
+    },
+    {
+      "id": "R3-002-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a careful conversation with a nervous owner was easy to record as a number.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a careful conversation with a nervous owner was hard to enter as a number",
+        "trap": "paraphrase",
+        "whyWrong": "Pryce wrote that a careful conversation was hard to enter as a number.",
+        "improve": "Match the statement to the view reported in paragraph C.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-002-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the early Exeter hall was well heated.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Some rooms were poorly heated",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says some rooms were poorly heated.",
+        "improve": "Look at paragraph D for the condition of the early hall.",
+        "avoid": "Do not confuse later improvements with a claim that the rooms were already warm.",
+        "tip": "A description of poor heating contradicts well heated."
+      }
+    },
+    {
+      "id": "R3-002-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Martine Postma later visited the Exeter cafe.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "The first repair cafe opened in Amsterdam in October 2009, organised by the journalist Martine Postma after she noticed how quickly household goods were thrown away.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Postma as the Amsterdam organiser and does not say whether she visited Exeter.",
+        "improve": "Separate a named origin from a later visit that the article never mentions.",
+        "avoid": "Do not choose NO only because a visit is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-002-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks clearer signs on the hall door can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Clearer signs on the hall door, a later Saturday finish and a shared cupboard for tools can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that clearer signs on the hall door can help.",
+        "improve": "Find the sentence that lists practical improvements in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-002-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Exeter interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A mayor at every monthly session",
+        "B A named person who could advise, without an appointment, on a cracked phone screen",
+        "C Evening openings and a spare-parts stall"
+      ],
+      "explanation": {
+        "evidence": "Visitors interviewed in Exeter still wanted a named person who could say, without an appointment, whether a cracked phone screen was worth bringing.",
+        "trap": "wrong-option",
+        "whyWrong": "Interviewees wanted informal advice on whether a cracked phone screen was worth bringing. Evening openings belonged to cafes that later closed.",
+        "improve": "Eliminate options the passage links to failed launches or to a mayor.",
+        "avoid": "Do not choose the spare-parts stall; those sessions closed when the rota collapsed.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-002-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "The Exeter cafe asked visitors to book a table only when they brought a large item such as a ______.",
+      "answer": "sewing machine",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "asked visitors to book a table only when they brought a large item such as a sewing machine",
+        "trap": "paraphrase",
+        "whyWrong": "The passage names a sewing machine as the example of a large item that needed a booked table.",
+        "improve": "Find the sentence about the modest Exeter arrangement.",
+        "avoid": "Do not write kettle, which nobody could revive in the first winter.",
+        "tip": "The gap needs the two-word example that completes the summary."
+      }
+    },
+    {
+      "id": "R3-002-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two well-publicised sessions later closed when the ______ collapsed.",
+      "answer": "volunteer rota",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "then closed when the volunteer rota collapsed during a winter of illness",
+        "trap": "paraphrase",
+        "whyWrong": "The sessions closed when the volunteer rota collapsed.",
+        "improve": "Copy the noun phrase that follows when.",
+        "avoid": "Do not write winter of illness, which is the timing, not what collapsed.",
+        "tip": "Stay inside the two-word limit."
+      }
+    },
+    {
+      "id": "R3-002-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the monthly cafe begin in Exeter?",
+      "answer": "2016",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "In Exeter, a monthly cafe began in 2016",
+        "trap": "distractor",
+        "whyWrong": "The Exeter cafe began in 2016. The 2013 date belongs to Brighton, and 2009 belongs to Amsterdam.",
+        "improve": "Match the year to the place named in the question.",
+        "avoid": "Do not copy the Brighton or Amsterdam year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

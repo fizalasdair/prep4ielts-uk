@@ -1,1 +1,282 @@
-{"id": "R3-005", "skill": "reading", "section": 3, "title": "School Streets in local life", "scenario": "A long passage about school streets.", "texts": [{"id": "R3-005-P", "title": "School Streets in local life", "kind": "passage", "body": "School Streets in Nottingham\n\nA\nIn 1997, local people began keeping notes on school streets in Nottingham. Leo Campbell pointed out that the noticeboard by reception closes at 15.10 on Monday, so later questions from Chloe Owens go to the main desk. The note for this visit also mentions Oak Crescent and booking reference BK0501. The Nottingham team keeps spare copies of the printed timetable at the covered bay outside in case a school streets booking changes. The note for this visit also mentions Oak Crescent and booking reference BK0511.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Before the October visit in Nottingham, Leo Campbell asked for a short covering note to be checked against the booking in Mei Shah's name. The note for this visit also mentions Market Square and booking reference BK0502. If a contact number is missing, Leo Campbell explained, the Nottingham desk can discuss school streets but cannot finish the booking for Ryan Walsh. The note for this visit also mentions Market Square and booking reference BK0512.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Fatima Patel telephoned the Nottingham office in December and was told to wait at the covered bay outside. The note for this visit also mentions Quay Side and booking reference BK0503. Leo Campbell mentioned a Monday queue at the room at the end of the corridor, usually worst just before 10.05, when Ibrahim Mensah and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK0513.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that school streets caused that skill. Leo Campbell wrote that Lucy Okafor can leave a passport photograph at the desk nearest the window any time before 9.15 on Thursday. The note for this visit also mentions Forge Lane and booking reference BK0504. For the school streets visit in Nottingham, Leo Campbell recommended that Ben Clarke arrive with a proof of address and wait at the side entrance. The note for this visit also mentions Forge Lane and booking reference BK0514.\n\nE\nPolicy writers must decide whether school streets is ordinary infrastructure for Nottingham. The April note for Oliver Hughes says the appointment in Nottingham moved to 10.05, beside the room at the end of the corridor. The note for this visit also mentions King Street and booking reference BK0505. Leo Campbell said the 13.20 slot on Wednesday is kept for Amelia Begum, who already sent the appointment card to the Nottingham office. The note for this visit also mentions King Street and booking reference BK0515.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Leo Campbell confirmed that Jamal Khan should carry a named folder when asking about the school streets arrangements in Nottingham. The note for this visit also mentions Mill Lane and booking reference BK0506. Leo Campbell reminded everyone that Priya Fraser's papers should include a spare set of keys, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK0516.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Leo Campbell added that Noah Nowak should bring the previous receipt before 13.20 on Monday. The note for this visit also mentions Harbour Road and booking reference BK0507. Leo Campbell pointed out that the noticeboard by reception closes at 15.10 on Friday, so later questions from Hannah Duffy go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK0517. Aisha Okafor can leave a list of questions at the quiet waiting area when arriving early for the school streets visit in Nottingham. The note for this visit also mentions Church Path and booking reference BK0540. On Friday in April, Leo Campbell said, Chloe Hughes should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions Oak Crescent and booking reference BK0541. Leo Campbell asked Mei Khan to bring a signed consent slip and to read the Nottingham notice before asking about school streets. The note for this visit also mentions Market Square and booking reference BK0542."}], "questions": [{"id": "R3-005-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-005-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-005-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-005-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-005-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-005-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-005-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-005-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-005-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-005-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-005-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-005-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-005-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1997", "explanation": {"evidence": "In 1997", "trap": "distractor", "whyWrong": "The notes began in 1997.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1997", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1997."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-005",
+  "skill": "reading",
+  "section": 3,
+  "title": "School Streets in local life",
+  "scenario": "A long passage about school streets.",
+  "texts": [
+    {
+      "id": "R3-005-P",
+      "title": "School streets and the short closure at the gate",
+      "kind": "passage",
+      "body": "School streets and the short closure at the gate\n\nA\nA school street is a short length of road outside a school that is closed to most motor traffic at drop-off and pick-up. The idea travelled from continental schemes that cleared cars from school gates, and British councils began timed closures in the 2010s. Edinburgh introduced restrictions outside primary schools in 2015, using folding barriers and volunteer stewards. London boroughs followed, often with camera enforcement rather than volunteers. In Hackney, a trial outside a primary school on Lauriston Road began in September 2018. The first fortnight was messy: delivery vans ignored the signs, some parents parked around the corner, and two stewards resigned after arguments at the barrier.\n\nB\nWhat made the Lauriston Road trial survive was not the camera, which arrived later, but a small group of parents who stood at the closure each morning. Several families said they had learned the new drop-off point from a class WhatsApp group, not from the council letter. That pattern does not prove that official letters failed. It does show that a timed closure can be lawful and still be poorly understood in the first weeks. The stewards kept a paper list of exempt vehicles, including a resident who needed to reach a driveway inside the closed stretch, because the online exemption form was slow to update.\n\nC\nAs more boroughs adopted the scheme, officers were asked for counts of cars, measured nitrogen dioxide and the number of penalty notices issued. Those figures were easy to put in a committee report. They could not record a child walking the last hundred metres without weaving between bumpers, or a parent who felt able to let a ten-year-old finish the journey alone. Transport planner Nadia Okonkwo wrote that the reports rewarded enforcement totals, and that a calmer gate was hard to enter as a number. Some schools began to judge success only by how few cars were photographed.\n\nD\nCritics of school streets often describe the closures as an inconvenience for residents and a punishment for parents who live too far to walk. Supporters reject that picture. For them the timed closure is ordinary safety work: it clears the gate, slows the surrounding streets and makes cycling to school less frightening. Later reviews of the Hackney trials did not pretend the first months were smooth. Signs were small, exemptions were confusing, and some disabled residents found the diversion longer than they had been told. Naming those faults did not lead Okonkwo to recommend ending the closures. It led her to ask for larger signs, a simpler exemption card and a named officer who could answer calls during the restricted hours.\n\nE\nA 2021 study of six London school streets found lower traffic on the closed stretch during the restricted times, and little evidence that cars simply vanished from the neighbourhood. Some surrounding roads saw a modest rise at pick-up. The authors were cautious: the study does not show that every school street improves air quality across a whole ward. Weather, nearby building work and changes in school rolls can move the figures. The results still challenged the claim that a closure only shifts danger to the next corner. On the Lauriston Road stretch itself, recorded conflicts between cars and children fell after the first term.\n\nF\nNot every scheme lasted. Two borough trials that relied entirely on volunteer stewards collapsed when parents could no longer spare the mornings. Another borough installed cameras without a residents' meeting, then suspended the scheme after a wave of complaints about fines. The more durable Hackney arrangements were modest. Officers kept the same restricted hours for three years, published a map of the diversion, and allowed deliveries before 08:00. Grand launches with photographs of empty roads attracted attention. The quieter routine was the one still operating in 2023.\n\nG\nBorough officers now face a choice: keep a school street as a temporary experiment, or treat it as ordinary street management. Clearer signs, a published exemption list and a stewarded first month can help. Parents interviewed in Hackney still wanted a person at the gate who could explain the rule without a formal complaint. A steward in a high-visibility vest was mentioned more often than a new page on the borough website. The writers of the 2021 study concluded that a school street works best when residents can see the hours, the exemptions and the reason for the closure, rather than meeting a barrier with no explanation.\n\nA school street does not need a new borough slogan or a launch photograph of an empty carriageway. It needs hours that stay still long enough for families to learn them, a diversion that residents can follow, and a council willing to keep the closure when the first fortnight looks chaotic. Boroughs that treat the scheme as a short trial often suspend it just as children begin to walk the last stretch with more confidence. Boroughs that treat it as ordinary safety work give the street time to become part of how a school day starts and ends."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-005-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i Why every borough ended closures after one term",
+        "ii A claim that cameras made stewards unnecessary from the first day",
+        "iii A messy first fortnight on Lauriston Road",
+        "iv How parents and a paper exemption list kept the trial going",
+        "v What committee reports could not record",
+        "vi Early faults that reviews chose to correct",
+        "vii What the 2021 traffic study did and did not show",
+        "viii Why modest hours and maps outlasted fragile trials",
+        "ix Why website pages replaced stewards at the gate"
+      ],
+      "explanation": {
+        "evidence": "The first fortnight was messy: delivery vans ignored the signs, some parents parked around the corner, and two stewards resigned after arguments at the barrier.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A traces school streets from Edinburgh and London to a difficult first fortnight in Hackney.",
+        "improve": "Choose the heading that covers the start of the trial, not the later traffic study.",
+        "avoid": "Do not pick a heading about ending closures; the trial survived the messy fortnight.",
+        "tip": "The opening paragraph is about beginnings, not about later enforcement totals."
+      }
+    },
+    {
+      "id": "R3-005-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iv",
+      "options": [
+        "i Why every borough ended closures after one term",
+        "ii A claim that cameras made stewards unnecessary from the first day",
+        "iii A messy first fortnight on Lauriston Road",
+        "iv How parents and a paper exemption list kept the trial going",
+        "v What committee reports could not record",
+        "vi Early faults that reviews chose to correct",
+        "vii What the 2021 traffic study did and did not show",
+        "viii Why modest hours and maps outlasted fragile trials",
+        "ix Why website pages replaced stewards at the gate"
+      ],
+      "explanation": {
+        "evidence": "Several families said they had learned the new drop-off point from a class WhatsApp group, not from the council letter.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about parent stewards, word of mouth and a paper list of exempt vehicles.",
+        "improve": "Look at how the trial was kept going, not at the later nitrogen dioxide counts.",
+        "avoid": "Do not choose the committee-report heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one detail such as the WhatsApp group."
+      }
+    },
+    {
+      "id": "R3-005-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i Why every borough ended closures after one term",
+        "ii A claim that cameras made stewards unnecessary from the first day",
+        "iii A messy first fortnight on Lauriston Road",
+        "iv How parents and a paper exemption list kept the trial going",
+        "v What committee reports could not record",
+        "vi Early faults that reviews chose to correct",
+        "vii What the 2021 traffic study did and did not show",
+        "viii Why modest hours and maps outlasted fragile trials",
+        "ix Why website pages replaced stewards at the gate"
+      ],
+      "explanation": {
+        "evidence": "a calmer gate was hard to enter as a number",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why car counts and penalty totals missed a calmer gate and children walking without weaving between bumpers.",
+        "improve": "The paragraph is about measurement, not about exemption cards.",
+        "avoid": "Do not pick a heading about ending the scheme; boroughs were still adopting it.",
+        "tip": "Enforcement totals versus a calmer gate is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-005-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i Why every borough ended closures after one term",
+        "ii A claim that cameras made stewards unnecessary from the first day",
+        "iii A messy first fortnight on Lauriston Road",
+        "iv How parents and a paper exemption list kept the trial going",
+        "v What committee reports could not record",
+        "vi Early faults that reviews chose to correct",
+        "vii What the 2021 traffic study did and did not show",
+        "viii Why modest hours and maps outlasted fragile trials",
+        "ix Why website pages replaced stewards at the gate"
+      ],
+      "explanation": {
+        "evidence": "the study does not show that every school street improves air quality across a whole ward",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E reports lower traffic on the closed stretch, a modest rise on some surrounding roads, and the authors' caution about ward-wide air quality.",
+        "improve": "The paragraph is about the study's findings and limits, not about volunteer collapse.",
+        "avoid": "Do not choose a heading that says every borough ended closures.",
+        "tip": "A study paragraph often includes both a result and a warning about what the result does not prove."
+      }
+    },
+    {
+      "id": "R3-005-5",
+      "number": 5,
+      "type": "matching-features",
+      "prompt": "Who wrote that a calmer gate was hard to enter as a number?",
+      "answer": "B",
+      "options": [
+        "A Lauriston Road stewards",
+        "B Nadia Okonkwo",
+        "C The 2021 study authors",
+        "D Edinburgh council officers"
+      ],
+      "explanation": {
+        "evidence": "Transport planner Nadia Okonkwo wrote that the reports rewarded enforcement totals, and that a calmer gate was hard to enter as a number.",
+        "trap": "wrong-option",
+        "whyWrong": "Nadia Okonkwo wrote about the calmer gate. The 2021 study authors later reported traffic changes.",
+        "improve": "Link the comment on numbers to the planner named in the same sentence.",
+        "avoid": "Do not choose the study authors because they also discussed traffic.",
+        "tip": "A named planner and a later study can appear in the same article with different claims."
+      }
+    },
+    {
+      "id": "R3-005-6",
+      "number": 6,
+      "type": "matching-features",
+      "prompt": "Who kept a paper list of exempt vehicles?",
+      "answer": "A",
+      "options": [
+        "A Lauriston Road stewards",
+        "B Nadia Okonkwo",
+        "C The 2021 study authors",
+        "D Edinburgh council officers"
+      ],
+      "explanation": {
+        "evidence": "The stewards kept a paper list of exempt vehicles, including a resident who needed to reach a driveway inside the closed stretch",
+        "trap": "wrong-option",
+        "whyWrong": "The stewards kept the paper list. Okonkwo later asked for a simpler exemption card.",
+        "improve": "Find who kept the list, not who later recommended a card.",
+        "avoid": "Do not choose Nadia Okonkwo because she discussed exemptions.",
+        "tip": "A practical list at the barrier is not the same as a later policy recommendation."
+      }
+    },
+    {
+      "id": "R3-005-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes the 2021 study proves that every school street improves air quality across a whole ward.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the study does not show that every school street improves air quality across a whole ward",
+        "trap": "paraphrase",
+        "whyWrong": "The authors say the study does not show a ward-wide air-quality improvement for every school street.",
+        "improve": "Watch for careful wording in paragraph E.",
+        "avoid": "Do not treat a fall in conflicts on one stretch as proof of ward-wide air quality.",
+        "tip": "The writer reports the authors' caution."
+      }
+    },
+    {
+      "id": "R3-005-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Nadia Okonkwo later became a head teacher.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Transport planner Nadia Okonkwo wrote that the reports rewarded enforcement totals, and that a calmer gate was hard to enter as a number.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Okonkwo as a transport planner and does not say whether she later became a head teacher.",
+        "improve": "Separate a named professional role from a later career that the article never mentions.",
+        "avoid": "Do not choose NO only because a school post is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-005-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks clearer signs can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Clearer signs, a published exemption list and a stewarded first month can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that clearer signs can help.",
+        "improve": "Find the sentence that lists practical improvements in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-005-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Hackney parents still want?",
+      "answer": "C",
+      "options": [
+        "A Cameras installed without a residents' meeting",
+        "B A new borough slogan and a launch photograph",
+        "C A person at the gate who could explain the rule without a formal complaint"
+      ],
+      "explanation": {
+        "evidence": "Parents interviewed in Hackney still wanted a person at the gate who could explain the rule without a formal complaint.",
+        "trap": "wrong-option",
+        "whyWrong": "Parents wanted someone at the gate to explain the rule. Cameras without a residents' meeting belonged to a scheme that was later suspended.",
+        "improve": "Eliminate options the passage links to failed or unnecessary launches.",
+        "avoid": "Do not choose the camera option; that borough suspended its scheme after complaints about fines.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-005-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Durable Hackney arrangements allowed deliveries before ______.",
+      "answer": "08:00",
+      "wordLimit": 1,
+      "alternatives": [
+        "8:00",
+        "8.00",
+        "08.00"
+      ],
+      "explanation": {
+        "evidence": "allowed deliveries before 08:00",
+        "trap": "distractor",
+        "whyWrong": "Deliveries were allowed before 08:00. The restricted hours themselves stayed the same for three years.",
+        "improve": "Copy the time named in the sentence about durable arrangements.",
+        "avoid": "Do not write three years, which is how long the hours stayed the same.",
+        "tip": "Stay inside the one-word limit."
+      }
+    },
+    {
+      "id": "R3-005-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two borough trials that relied entirely on volunteer stewards collapsed when parents could no longer spare the ______.",
+      "answer": "mornings",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Two borough trials that relied entirely on volunteer stewards collapsed when parents could no longer spare the mornings.",
+        "trap": "paraphrase",
+        "whyWrong": "The trials collapsed when parents could no longer spare the mornings.",
+        "improve": "Find the sentence about schemes that did not last.",
+        "avoid": "Do not write fines, which belong to the camera scheme that was suspended.",
+        "tip": "The gap needs the noun that completes the summary."
+      }
+    },
+    {
+      "id": "R3-005-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the Lauriston Road trial begin?",
+      "answer": "2018",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a trial outside a primary school on Lauriston Road began in September 2018",
+        "trap": "distractor",
+        "whyWrong": "The Lauriston Road trial began in 2018. The 2015 date belongs to Edinburgh, and 2021 belongs to the later study.",
+        "improve": "Match the year to the place named in the question.",
+        "avoid": "Do not copy the Edinburgh or study year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

@@ -1,1 +1,276 @@
-{"id": "R3-023", "skill": "reading", "section": 3, "title": "Stair Lighting in local life", "scenario": "A long passage about stair lighting.", "texts": [{"id": "R3-023-P", "title": "Stair Lighting in local life", "kind": "passage", "body": "Stair Lighting in Glasgow\n\nA\nIn 2015, local people began keeping notes on stair lighting in Glasgow. The Glasgow team keeps spare copies of the previous receipt at the room at the end of the corridor in case a stair lighting booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK2301. The October note for Hassan Brennan says the appointment in Glasgow moved to 10.05, beside the first-floor desk. The note for this visit also mentions Victoria Avenue and booking reference BK2311.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. If a list of questions is missing, Callum Campbell explained, the Glasgow desk can discuss stair lighting but cannot finish the booking for Aisha Shah. The note for this visit also mentions Church Path and booking reference BK2302. Callum Campbell confirmed that Leo Walsh should carry a short covering note when asking about the stair lighting arrangements in Glasgow. The note for this visit also mentions Church Path and booking reference BK2312.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Callum Campbell mentioned a Wednesday queue at the first-floor desk, usually worst just before 10.05, when Chloe Patel and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK2303. Callum Campbell added that Daniel Mensah should bring the induction sheet before 13.20 on Monday. The note for this visit also mentions Oak Crescent and booking reference BK2313.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that stair lighting caused that skill. For the stair lighting visit in Glasgow, Callum Campbell recommended that Mei Okafor arrive with a signed consent slip and wait at the quiet waiting area. The note for this visit also mentions Market Square and booking reference BK2304. Ryan Clarke can leave a passport photograph at the small office behind the counter when arriving early for the stair lighting visit in Glasgow. The note for this visit also mentions Market Square and booking reference BK2314.\n\nE\nPolicy writers must decide whether stair lighting is ordinary infrastructure for Glasgow. Callum Campbell said the 13.20 slot on Friday is kept for Fatima Hughes, who already sent the printed timetable to the Glasgow office. The note for this visit also mentions Quay Side and booking reference BK2305. On Wednesday in June, Callum Campbell said, Ibrahim Begum should arrive at 15.10 and wait at the covered bay outside. The note for this visit also mentions Quay Side and booking reference BK2315.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Callum Campbell reminded everyone that Lucy Khan's papers should include a contact number, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK2306. Callum Campbell asked Ben Fraser to bring a named folder and to read the Glasgow notice before asking about stair lighting. The note for this visit also mentions Forge Lane and booking reference BK2316.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Callum Campbell pointed out that the covered bay outside closes at 15.10 on Monday, so later questions from Oliver Nowak go to the main desk. The note for this visit also mentions King Street and booking reference BK2307. The Glasgow team keeps spare copies of the previous receipt at the room at the end of the corridor in case a stair lighting booking changes. The note for this visit also mentions King Street and booking reference BK2317. Before the August visit in Glasgow, Callum Campbell asked for a proof of address to be checked against the booking in Sofia Okafor's name. The note for this visit also mentions Station Approach and booking reference BK2340. Grace Hughes telephoned the Glasgow office in October and was told to wait at the room at the end of the corridor. The note for this visit also mentions Victoria Avenue and booking reference BK2341. Callum Campbell wrote that Aisha Khan can leave a spare set of keys at the side entrance any time before 9.15 on Saturday. The note for this visit also mentions Church Path and booking reference BK2342."}], "questions": [{"id": "R3-023-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-023-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-023-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-023-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-023-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-023-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-023-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-023-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-023-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-023-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-023-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-023-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-023-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2015", "explanation": {"evidence": "In 2015", "trap": "distractor", "whyWrong": "The notes began in 2015.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2015", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2015."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-023",
+  "skill": "reading",
+  "section": 3,
+  "title": "Stair Lighting in local life",
+  "scenario": "A long passage about stair lighting.",
+  "texts": [
+    {
+      "id": "R3-023-P",
+      "title": "Stair lighting and the landings people share after dark",
+      "kind": "passage",
+      "body": "Stair lighting and the landings people share after dark\n\nA\nIn many British blocks of flats, the stairwell is the last shared room that residents still have to use every day. For decades those stairs were lit by a single bulb on a timer that died after a minute, or by a switch that nobody could find with a shopping bag in each hand. Falls on communal stairs were often written up as private accidents. In Manchester, a residents' group on a 1960s estate began logging dark landings in November 2013 after an older tenant slipped on the third-floor turn and waited twenty minutes before a neighbour heard the call. The first log was a paper sheet in the lobby. The caretaker visited only on weekdays, and after one winter of slow repairs the housing office nearly treated the complaints as finished.\n\nB\nThe log stayed in use because a night cleaner started adding times when a bulb had failed, and because teenagers walking home from a nearby youth club began telling parents which landings were black. A glossy estate newsletter showed new planters and said almost nothing about stairs. Interviews carried out later found that many residents had learned which lights worked from a neighbour on the same landing. The repairs portal was rarely mentioned. That pattern does not prove that lobby talk caused the later rise in reports. It does show that a dark stair can reshape an evening route even when the flats themselves are warm and locked.\n\nC\nWhen the landlord agreed to a lighting survey, officers asked for the number of fittings replaced, the wattage saved and the dates of inspections. Those figures were simple to pull from a contractor sheet. They could not capture the extra minute an older resident needed on a half-lit turn, or the decision to wait downstairs until a neighbour arrived. A housing officer later wrote that the returns rewarded new lamps, while a usable stair after dusk was hard to score.\n\nD\nSome managers argue that brighter stairs waste electricity and that residents should carry torches. People who live in the Manchester blocks reject that picture. For them stair lighting is ordinary building equipment. It lets someone come home, take out rubbish or reach a meter cupboard without guessing the next step. Later inspections refused a flattering account of the first replacements. Some new lamps were aimed at the wall, several sensors switched off while a person was still on the flight, and two landings had no backup when the main circuit tripped. The inspectors did not ask for the upgrade to be reversed. They asked for sensors with a longer delay, lamps aimed at the treads and a published number for reporting a failed bulb.\n\nE\nA 2019 survey of residents on four northern estates found that many daily stair users could name which landings still went dark after nine in the evening. People who used the stairs only now and then could rarely give the same list. The authors stayed cautious: the result does not prove that better lighting caused that knowledge. People who already climbed those stairs every day may simply have noticed the faults. Even so, the survey challenged the idea that communal lighting is a minor estates detail. Residents were building a mental map of the block, organised around working switches, dry treads and landings where a visitor could pause without missing a step.\n\nF\nNot every redesign succeeded. Two schemes fitted coloured feature lights in entrance halls and promised control from a phone, then struggled to repair the units when the specialist parts were no longer stocked. The projects that lasted used a standard bulkhead lamp, kept the same switch positions for several years, and published a repair time that residents believed would be met. Dramatic fittings photographed well at handover. The quieter stairs were the ones still safely lit five winters later.\n\nG\nLandlords now have to decide whether stair lighting is a cost to be trimmed or ordinary shared infrastructure. A longer sensor delay, a lamp aimed at the tread and a switch that can be found in the dark can help. Users in the Manchester interviews still wanted a person they could tell about a failed bulb without completing a long online form. A caretaker who walked the stairs on Monday mornings was mentioned more often than a reporting app. The writers concluded that a block works best when the shared stair is treated as part of the home journey, rather than as leftover space between private doors.\n\nStair lighting does not need a design prize. It needs lamps that remain reliable long enough for residents to trust the flight, a repair crew that answers the published number, and a landlord willing to keep the lights on when the first winter looks expensive. Estates that treat lighting as a one-off upgrade often discover, too late, that sensors fail and the stair is dark again. Estates that treat it as ordinary equipment give people time to use the stairs after dark without carrying a torch."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-023-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why torches improve night vision",
+        "iii A fragile first lobby log",
+        "iv When new lamps hid a usable stair",
+        "v Why every later redesign failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Ordinary lamps that stayed reliable",
+        "viii Mapping landings that still went dark",
+        "ix How residents actually learned which lights worked"
+      ],
+      "explanation": {
+        "evidence": "after one winter of slow repairs the housing office nearly treated the complaints as finished",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the Manchester landing log.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word stair.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-023-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why torches improve night vision",
+        "iii A fragile first lobby log",
+        "iv When new lamps hid a usable stair",
+        "v Why every later redesign failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Ordinary lamps that stayed reliable",
+        "viii Mapping landings that still went dark",
+        "ix How residents actually learned which lights worked"
+      ],
+      "explanation": {
+        "evidence": "many residents had learned which lights worked from a neighbour on the same landing",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about how residents found out which lights worked.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-023-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why torches improve night vision",
+        "iii A fragile first lobby log",
+        "iv When new lamps hid a usable stair",
+        "v Why every later redesign failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Ordinary lamps that stayed reliable",
+        "viii Mapping landings that still went dark",
+        "ix How residents actually learned which lights worked"
+      ],
+      "explanation": {
+        "evidence": "the returns rewarded new lamps, while a usable stair after dusk was hard to score",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the returns missed a usable stair after dusk.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not pick a heading about closure; the landlord had agreed to a survey.",
+        "tip": "New lamps versus a usable stair is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-023-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why torches improve night vision",
+        "iii A fragile first lobby log",
+        "iv When new lamps hid a usable stair",
+        "v Why every later redesign failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Ordinary lamps that stayed reliable",
+        "viii Mapping landings that still went dark",
+        "ix How residents actually learned which lights worked"
+      ],
+      "explanation": {
+        "evidence": "Later inspections refused a flattering account of the first replacements.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a flattering story and lists early faults.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose a reversal heading; the inspectors did not ask for the upgrade to be reversed.",
+        "tip": "Refusing flattery is not the same as declaring the upgrade finished."
+      }
+    },
+    {
+      "id": "R3-023-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why torches improve night vision",
+        "iii A fragile first lobby log",
+        "iv When new lamps hid a usable stair",
+        "v Why every later redesign failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Ordinary lamps that stayed reliable",
+        "viii Mapping landings that still went dark",
+        "ix How residents actually learned which lights worked"
+      ],
+      "explanation": {
+        "evidence": "The projects that lasted used a standard bulkhead lamp",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed feature lights with ordinary lamps that lasted.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not choose 'why every later redesign failed'; some projects lasted.",
+        "tip": "A heading that says every redesign failed is too strong."
+      }
+    },
+    {
+      "id": "R3-023-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a usable stair after dusk was easy to score on the returns.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a usable stair after dusk was hard to score",
+        "trap": "paraphrase",
+        "whyWrong": "The housing officer said a usable stair after dusk was hard to score.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-023-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the first replacement lamps were aimed at the treads.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Some new lamps were aimed at the wall",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says some new lamps were aimed at the wall.",
+        "improve": "Look at paragraph D for the condition of the first replacements.",
+        "avoid": "Do not confuse later requests for lamps aimed at the treads with a claim that they were already aimed correctly.",
+        "tip": "A description of lamps aimed at the wall contradicts lamps aimed at the treads."
+      }
+    },
+    {
+      "id": "R3-023-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks residents should be banned from carrying shopping bags on the stairs.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "a switch that nobody could find with a shopping bag in each hand",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage mentions shopping bags, but it never says residents should be banned from carrying them.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a hard-to-find switch as a ban on shopping bags.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-023-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a longer sensor delay can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A longer sensor delay, a lamp aimed at the tread and a switch that can be found in the dark can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a longer sensor delay can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-023-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Manchester interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A flattering account of the first replacements",
+        "B A person they could tell about a failed bulb without completing a long online form",
+        "C Coloured feature lights in entrance halls"
+      ],
+      "explanation": {
+        "evidence": "Users in the Manchester interviews still wanted a person they could tell about a failed bulb without completing a long online form.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted an informal person to tell about a failed bulb.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the flattering-account option; later inspections refused a flattering account of the first replacements.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-023-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects published a repair time that residents ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published a repair time that residents believed would be met",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says residents believed the published repair time would be met.",
+        "improve": "Find the sentence that matches the summary.",
+        "avoid": "Do not write standard, which describes the lamp rather than the repair time.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-023-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two schemes later struggled to ______.",
+      "answer": "repair the units",
+      "wordLimit": 3,
+      "explanation": {
+        "evidence": "then struggled to repair the units when the specialist parts were no longer stocked",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to repair the units.",
+        "improve": "Find the sentence that matches the summary.",
+        "avoid": "Do not write specialist parts, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the three-word limit."
+      }
+    },
+    {
+      "id": "R3-023-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a residents' group in Manchester begin logging dark landings?",
+      "answer": "2013",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "began logging dark landings in November 2013",
+        "trap": "distractor",
+        "whyWrong": "The Manchester log began in 2013. The 2019 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

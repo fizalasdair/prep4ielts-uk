@@ -1,1 +1,276 @@
-{"id": "R3-031", "skill": "reading", "section": 3, "title": "Bus Shelters in local life", "scenario": "A long passage about bus shelters.", "texts": [{"id": "R3-031-P", "title": "Bus Shelters in local life", "kind": "passage", "body": "Bus Shelters in York\n\nA\nIn 1998, local people began keeping notes on bus shelters in York. Noah Nowak telephoned the York office in October and was told to wait at the room at the end of the corridor. The note for this visit also mentions Harbour Road and booking reference BK3101. Jamal Fraser mentioned a Monday queue at the first-floor desk, usually worst just before 10.05, when Hannah Duffy and other visitors arrive together. The note for this visit also mentions Harbour Road and booking reference BK3111.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Jamal Fraser wrote that Callum Campbell can leave a spare set of keys at the side entrance any time before 9.15 on Thursday. The note for this visit also mentions Station Approach and booking reference BK3102. For the bus shelters visit in York, Jamal Fraser recommended that Sofia Iqbal arrive with a signed consent slip and wait at the quiet waiting area. The note for this visit also mentions Station Approach and booking reference BK3112.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. The February note for Hassan Silva says the appointment in York moved to 10.05, beside the first-floor desk. The note for this visit also mentions Victoria Avenue and booking reference BK3103. Jamal Fraser said the 13.20 slot on Wednesday is kept for Grace Owens, who already sent the printed timetable to the York office. The note for this visit also mentions Victoria Avenue and booking reference BK3113.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that bus shelters caused that skill. Jamal Fraser confirmed that Leo Ahmed should carry a short covering note when asking about the bus shelters arrangements in York. The note for this visit also mentions Church Path and booking reference BK3104. Jamal Fraser reminded everyone that Aisha Shah's papers should include a contact number, dated and easy to read. The note for this visit also mentions Church Path and booking reference BK3114.\n\nE\nPolicy writers must decide whether bus shelters is ordinary infrastructure for York. Jamal Fraser added that Daniel Brennan should bring the induction sheet before 13.20 on Monday. The note for this visit also mentions Oak Crescent and booking reference BK3105. Jamal Fraser pointed out that the covered bay outside closes at 15.10 on Friday, so later questions from Chloe Patel go to the main desk. The note for this visit also mentions Oak Crescent and booking reference BK3115.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Ryan Walsh can leave a passport photograph at the small office behind the counter when arriving early for the bus shelters visit in York. The note for this visit also mentions Market Square and booking reference BK3106. Before the April visit in York, Jamal Fraser asked for a proof of address to be checked against the booking in Mei Okafor's name. The note for this visit also mentions Market Square and booking reference BK3116.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. On Wednesday in October, Jamal Fraser said, Ibrahim Mensah should arrive at 15.10 and wait at the covered bay outside. The note for this visit also mentions Quay Side and booking reference BK3107. Fatima Hughes telephoned the York office in June and was told to wait at the room at the end of the corridor. The note for this visit also mentions Quay Side and booking reference BK3117. Jamal Fraser asked Jamal Ahmed to bring a named folder and to read the York notice before asking about bus shelters. The note for this visit also mentions Mill Lane and booking reference BK3140. The York team keeps spare copies of the previous receipt at the room at the end of the corridor in case a bus shelters booking changes. The note for this visit also mentions Harbour Road and booking reference BK3141. If a list of questions is missing, Jamal Fraser explained, the York desk can discuss bus shelters but cannot finish the booking for Callum Walsh. The note for this visit also mentions Station Approach and booking reference BK3142."}], "questions": [{"id": "R3-031-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-031-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-031-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-031-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-031-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-031-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-031-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-031-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-031-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-031-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-031-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-031-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-031-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1998", "explanation": {"evidence": "In 1998", "trap": "distractor", "whyWrong": "The notes began in 1998.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1998", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1998."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-031",
+  "skill": "reading",
+  "section": 3,
+  "title": "Bus Shelters in local life",
+  "scenario": "A long passage about bus shelters.",
+  "texts": [
+    {
+      "id": "R3-031-P",
+      "title": "Glass, salt and the three-minute wait: bus shelters in Hull",
+      "kind": "passage",
+      "body": "Glass, salt and the three-minute wait: bus shelters in Hull\n\nA\nA bus shelter looks like a simple object: a roof, a back panel and a strip of timetable. In a port city it has to survive salt spray, footballs, advertising contracts and passengers who arrive with only a few minutes to spare. In Hull, the council replaced forty-two shelters on seafront roads and housing estates between 2011 and 2014 after a winter inspection found that more than half of the older frames leaked at the joints. The new units used thicker glass and a deeper roof. Within a year several estate shelters had lost a side panel, and officers nearly returned to cheaper open posts with no cover at all.\n\nB\nThe replacement programme continued because depot staff began treating a cracked panel as a service fault rather than as street damage. A contractor named Lila Okonkwo kept a paper log of broken shelters, filled in from notes that drivers handed over at the end of a shift. Passengers rarely used the online fault form. Depot interviews later found that repairs started sooner when a regular driver mentioned a leak than when a member of the public sent a photograph. That pattern does not prove that driver notes caused every faster repair. It does show that a shelter can stay wet and unusable for weeks if the people who pass it every day are never asked what they see.\n\nC\nWhen the highways team reported to councillors, the papers listed units installed, glass replaced and the income from advertising panels. Those figures were easy to pull from a contract. They could not record the passenger who missed a connection because the timetable case had filled with rain, the parent who would not let a child wait under a smashed roof, or the decision to walk to a farther stop with better light. Transport planner Ruth Adeyemi later wrote that the contract rewarded completed installations, while a dry place to read a timetable was awkward to score.\n\nD\nSome residents argue that shelters attract litter and late-night noise, and that a clear pavement is easier to keep. Regular passengers reject that view. For them a shelter is working street kit: it keeps a paper ticket dry and gives an older traveller somewhere to lean. Later maintenance notes refused a tidy story about the new frames. Salt had clouded several seafront panels, two advertising boxes blocked the view of approaching buses, and a perch seat was too narrow for anyone carrying shopping. Naming those faults did not lead the team to scrap the programme. It led them to specify clearer glass, a wider seat and a rule that advertising must not hide the road.\n\nE\nA 2016 survey of regular passengers on three Hull routes found that many could name which stops still had a working light after dusk. Occasional passengers were less able to do so. The researchers stayed cautious: the result does not show that using a shelter taught people the lighting map. People who already travelled those roads at night may simply have noticed which lamps worked. Even so, the survey challenged the idea that a shelter is only a roof. Passengers were learning which stops felt safe after dark, and which ones they avoided if the last bus was late.\n\nF\nNot every design trial lasted. Two experimental shelters used solar lamps and a living roof of sedum, then failed when the lamps dimmed in a long winter and the planting dried out. The units that remained in service were plainer. They used a standard steel frame, kept the same timetable case for several years, and carried a painted fault number that depot staff actually answered. The solar models looked striking in a brochure. The ordinary frames were the ones still dry five winters later.\n\nG\nHighways officers now have to decide whether a shelter is an advertising site or a piece of passenger equipment. A working lamp, a readable timetable and a seat that takes a shopping bag can help. Passengers interviewed in Hull still wanted a dry case for the paper timetable, not only a digital display that failed in salt air. A shelter with a lamp that came on at dusk was mentioned more often than a new travel app. The writers concluded that a bus network works best when waiting is treated as part of the journey, rather than as wasted minutes between one vehicle and the next.\n\nThe practical lesson from Hull is modest. A shelter does not need a planted roof or a launch photograph. It needs glass that stays clear long enough for passengers to see the bus, a depot log that turns a driver note into a repair, and a council willing to keep replacing panels when the first winter looks untidy. Cities that treat shelters as decoration often leave them broken just as people begin to rely on a dry wait. Cities that treat them as passenger equipment give the stop time to become part of how someone gets to work, to hospital or home after dark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-031-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iv",
+      "options": [
+        "i Why every Hull shelter was removed after one winter",
+        "ii How depot staff learned that a panel was cracked",
+        "iii Why advertising income improved passenger memory",
+        "iv A leaky first generation and a risky replacement",
+        "v What contract papers could not score about a dry wait",
+        "vi Faults in new frames that the team chose to correct",
+        "vii A survey of passengers who knew which lamps worked",
+        "viii Why plain steel frames outlasted solar trials",
+        "ix What Hull passengers still wanted in a timetable case"
+      ],
+      "explanation": {
+        "evidence": "Within a year several estate shelters had lost a side panel, and officers nearly returned to cheaper open posts with no cover at all.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes leaking older frames, the Hull replacement and the later loss of side panels.",
+        "improve": "Choose the heading that covers the origin of the programme, not a later survey.",
+        "avoid": "Do not pick a heading about removal of every shelter; the programme continued.",
+        "tip": "The opening paragraph is about beginnings, not about contract papers."
+      }
+    },
+    {
+      "id": "R3-031-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "options": [
+        "i Why every Hull shelter was removed after one winter",
+        "ii How depot staff learned that a panel was cracked",
+        "iii Why advertising income improved passenger memory",
+        "iv A leaky first generation and a risky replacement",
+        "v What contract papers could not score about a dry wait",
+        "vi Faults in new frames that the team chose to correct",
+        "vii A survey of passengers who knew which lamps worked",
+        "viii Why plain steel frames outlasted solar trials",
+        "ix What Hull passengers still wanted in a timetable case"
+      ],
+      "explanation": {
+        "evidence": "repairs started sooner when a regular driver mentioned a leak than when a member of the public sent a photograph",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about driver notes and Lila Okonkwo's paper log, not about the lighting survey.",
+        "improve": "Look at how faults were reported, not at the later dusk survey.",
+        "avoid": "Do not choose the contract heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail such as the unused online form."
+      }
+    },
+    {
+      "id": "R3-031-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i Why every Hull shelter was removed after one winter",
+        "ii How depot staff learned that a panel was cracked",
+        "iii Why advertising income improved passenger memory",
+        "iv A leaky first generation and a risky replacement",
+        "v What contract papers could not score about a dry wait",
+        "vi Faults in new frames that the team chose to correct",
+        "vii A survey of passengers who knew which lamps worked",
+        "viii Why plain steel frames outlasted solar trials",
+        "ix What Hull passengers still wanted in a timetable case"
+      ],
+      "explanation": {
+        "evidence": "a dry place to read a timetable was awkward to score",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why installation and advertising figures missed a dry wait and a missed connection.",
+        "improve": "The paragraph is about measurement, not about clouded glass.",
+        "avoid": "Do not pick a heading about failure; the team was reporting installations.",
+        "tip": "Completed installations versus a dry wait is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-031-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why every Hull shelter was removed after one winter",
+        "ii How depot staff learned that a panel was cracked",
+        "iii Why advertising income improved passenger memory",
+        "iv A leaky first generation and a risky replacement",
+        "v What contract papers could not score about a dry wait",
+        "vi Faults in new frames that the team chose to correct",
+        "vii A survey of passengers who knew which lamps worked",
+        "viii Why plain steel frames outlasted solar trials",
+        "ix What Hull passengers still wanted in a timetable case"
+      ],
+      "explanation": {
+        "evidence": "Naming those faults did not lead the team to scrap the programme.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D lists clouded glass, blocked views and a narrow perch, then describes the specified fixes.",
+        "improve": "Note that the writer still wanted the shelters improved, not scrapped.",
+        "avoid": "Do not choose a failure heading; the team did not scrap the programme.",
+        "tip": "Listing faults is not the same as declaring the shelters finished."
+      }
+    },
+    {
+      "id": "R3-031-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "viii",
+      "options": [
+        "i Why every Hull shelter was removed after one winter",
+        "ii How depot staff learned that a panel was cracked",
+        "iii Why advertising income improved passenger memory",
+        "iv A leaky first generation and a risky replacement",
+        "v What contract papers could not score about a dry wait",
+        "vi Faults in new frames that the team chose to correct",
+        "vii A survey of passengers who knew which lamps worked",
+        "viii Why plain steel frames outlasted solar trials",
+        "ix What Hull passengers still wanted in a timetable case"
+      ],
+      "explanation": {
+        "evidence": "The units that remained in service were plainer.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed solar and sedum trials with plainer steel frames that stayed in service.",
+        "improve": "The paragraph is about what survived, not about passenger lighting knowledge.",
+        "avoid": "Do not choose the heading that says every shelter was removed; ordinary frames were still dry.",
+        "tip": "A heading that says every shelter was removed is too strong."
+      }
+    },
+    {
+      "id": "R3-031-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a dry place to read a timetable was easy to score.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a dry place to read a timetable was awkward to score",
+        "trap": "paraphrase",
+        "whyWrong": "Ruth Adeyemi wrote that a dry place to read a timetable was awkward to score.",
+        "improve": "Match the statement to the view reported in paragraph C.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-031-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the new seafront panels stayed perfectly clear.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Salt had clouded several seafront panels",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says salt had clouded several seafront panels.",
+        "improve": "Look at paragraph D for the condition of the new frames.",
+        "avoid": "Do not confuse a later request for clearer glass with a claim that the panels were already clear.",
+        "tip": "A description of clouded panels contradicts perfectly clear."
+      }
+    },
+    {
+      "id": "R3-031-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Lila Okonkwo later became a transport planner.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "A contractor named Lila Okonkwo kept a paper log of broken shelters, filled in from notes that drivers handed over at the end of a shift.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Okonkwo as a contractor who kept a paper log and does not say whether she became a transport planner.",
+        "improve": "Separate a named contractor from a later role that the article never mentions.",
+        "avoid": "Do not choose NO only because a planning role is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-031-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a working lamp can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A working lamp, a readable timetable and a seat that takes a shopping bag can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a working lamp can help.",
+        "improve": "Find the sentence that lists practical improvements in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-031-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Hull interviewees still want?",
+      "answer": "A",
+      "options": [
+        "A A dry case for the paper timetable, not only a digital display",
+        "B Solar lamps and a living roof of sedum",
+        "C Open posts with no cover at all"
+      ],
+      "explanation": {
+        "evidence": "Passengers interviewed in Hull still wanted a dry case for the paper timetable, not only a digital display that failed in salt air.",
+        "trap": "wrong-option",
+        "whyWrong": "Passengers wanted a dry paper timetable case. Solar lamps belonged to trials that later failed.",
+        "improve": "Eliminate options the passage links to failed trials or to the rejected open posts.",
+        "avoid": "Do not choose the solar lamps; those models dimmed in a long winter.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-031-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting units carried a painted ______ that depot staff actually answered.",
+      "answer": "fault number",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "carried a painted fault number that depot staff actually answered",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says lasting units carried a painted fault number that depot staff actually answered.",
+        "improve": "Find the sentence about the plainer units that remained in service.",
+        "avoid": "Do not write travel app, which was mentioned less often than a dusk lamp.",
+        "tip": "The gap needs the two-word phrase that completes the summary."
+      }
+    },
+    {
+      "id": "R3-031-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two experimental shelters later failed when the lamps dimmed and the ______ dried out.",
+      "answer": "planting",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "then failed when the lamps dimmed in a long winter and the planting dried out",
+        "trap": "paraphrase",
+        "whyWrong": "The experimental shelters failed when the planting dried out.",
+        "improve": "Copy the noun that follows the.",
+        "avoid": "Do not write solar lamps, which dimmed rather than dried out.",
+        "tip": "Stay inside the one-word limit."
+      }
+    },
+    {
+      "id": "R3-031-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the Hull shelter replacement programme begin?",
+      "answer": "2011",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "between 2011 and 2014",
+        "trap": "distractor",
+        "whyWrong": "The replacement ran from 2011 to 2014. The 2016 date belongs to the later survey.",
+        "improve": "Match the year to the start of the replacement named in the question.",
+        "avoid": "Do not copy the survey year or the end year of the programme.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

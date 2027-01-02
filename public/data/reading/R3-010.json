@@ -1,1 +1,276 @@
-{"id": "R3-010", "skill": "reading", "section": 3, "title": "Ferry Timetables in local life", "scenario": "A long passage about ferry timetables.", "texts": [{"id": "R3-010-P", "title": "Ferry Timetables in local life", "kind": "passage", "body": "Ferry Timetables in Plymouth\n\nA\nIn 2002, local people began keeping notes on ferry timetables in Plymouth. Amelia Mensah asked Jamal Fraser to bring a list of questions and to read the Plymouth notice before asking about ferry timetables. The note for this visit also mentions Mill Lane and booking reference BK1001. Amelia Mensah wrote that Priya Campbell can leave a short covering note at the room at the end of the corridor any time before 14.45 on Thursday. The note for this visit also mentions Mill Lane and booking reference BK1011.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. The Plymouth team keeps spare copies of a recent utility bill at the desk nearest the window in case a ferry timetables booking changes. The note for this visit also mentions Harbour Road and booking reference BK1002. The November note for Hannah Silva says the appointment in Plymouth moved to 15.10, beside the side entrance. The note for this visit also mentions Harbour Road and booking reference BK1012.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. If a signed consent slip is missing, Amelia Mensah explained, the Plymouth desk can discuss ferry timetables but cannot finish the booking for Callum Iqbal. The note for this visit also mentions Station Approach and booking reference BK1003. Amelia Mensah confirmed that Sofia Ahmed should carry a passport photograph when asking about the ferry timetables arrangements in Plymouth. The note for this visit also mentions Station Approach and booking reference BK1013.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that ferry timetables caused that skill. Amelia Mensah mentioned a Wednesday queue at the side entrance, usually worst just before 15.10, when Hassan Owens and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK1004. Amelia Mensah added that Grace Brennan should bring the booking reference before 8.40 on Monday. The note for this visit also mentions Victoria Avenue and booking reference BK1014.\n\nE\nPolicy writers must decide whether ferry timetables is ordinary infrastructure for Plymouth. For the ferry timetables visit in Plymouth, Amelia Mensah recommended that Leo Shah arrive with a contact number and wait at the first-floor desk. The note for this visit also mentions Church Path and booking reference BK1005. Aisha Walsh can leave a named folder at the noticeboard by reception when arriving early for the ferry timetables visit in Plymouth. The note for this visit also mentions Church Path and booking reference BK1015.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Amelia Mensah said the 8.40 slot on Friday is kept for Daniel Patel, who already sent the staff pass to the Plymouth office. The note for this visit also mentions Oak Crescent and booking reference BK1006. On Wednesday in July, Amelia Mensah said, Chloe Mensah should arrive at 10.05 and wait at the small office behind the counter. The note for this visit also mentions Oak Crescent and booking reference BK1016.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Amelia Mensah reminded everyone that Ryan Okafor's papers should include a proof of address, dated and easy to read. The note for this visit also mentions Market Square and booking reference BK1007. Amelia Mensah asked Mei Clarke to bring a list of questions and to read the Plymouth notice before asking about ferry timetables. The note for this visit also mentions Market Square and booking reference BK1017. Amelia Mensah pointed out that the small office behind the counter closes at 10.05 on Wednesday, so later questions from Oliver Owens go to the main desk. The note for this visit also mentions King Street and booking reference BK1040. Before the September visit in Plymouth, Amelia Mensah asked for a spare set of keys to be checked against the booking in Jamal Shah's name. The note for this visit also mentions Mill Lane and booking reference BK1041. Noah Patel telephoned the Plymouth office in November and was told to wait at the desk nearest the window. The note for this visit also mentions Harbour Road and booking reference BK1042."}], "questions": [{"id": "R3-010-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-010-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-010-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-010-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-010-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-010-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-010-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-010-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-010-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-010-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-010-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-010-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-010-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2002", "explanation": {"evidence": "In 2002", "trap": "distractor", "whyWrong": "The notes began in 2002.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2002", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2002."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-010",
+  "skill": "reading",
+  "section": 3,
+  "title": "Ferry Timetables in local life",
+  "scenario": "A long passage about ferry timetables.",
+  "texts": [
+    {
+      "id": "R3-010-P",
+      "title": "Ferry timetables and the clock that organises an island day",
+      "kind": "passage",
+      "body": "Ferry timetables and the clock that organises an island day\n\nA\nFor island communities around Britain, the working day has long been set by a boat rather than by a city clock. A missed sailing can mean a missed hospital appointment, a late school run or a night spent on the mainland. Printed ferry timetables existed, yet they were often treated as tourist leaflets rather than as essential public information. In 2009 the small passenger ferry between Largs and the island of Great Cumbrae changed its winter pattern after crew shortages. The new sheet was pinned inside the ticket hut, the last evening boat moved earlier, and after one stormy January the operator nearly dropped the Sunday service altogether.\n\nB\nThe Sunday boat survived because the harbour cafe began chalking the next sailing on a board by the door, and because island nurses started ringing the hut before they left a clinic. A colour brochure in the tourist office drew little local attention. Later conversations with island households found that many regular passengers had learned the winter times from a colleague or a neighbour, not from the operator's website. That pattern does not prove that informal talk caused the recovery in use. It does show that a sailing can remain invisible to anyone who does not already stand on that pier.\n\nC\nWhen the operator later applied for public support, the forms asked for passenger totals, cancelled sailings and fuel cost per crossing. Those figures were simple to lift from the ticket machine. They could not capture the worry of a parent watching the clock at a mainland station, the confidence of a student catching the last reliable boat, or the decision to turn down evening work because the return sailing had gone. A transport clerk later wrote that the forms rewarded counted crossings, while a missed connection was awkward to enter.\n\nD\nCritics sometimes describe island ferries as a leisure service for summer visitors and argue that residents should simply keep a car on the mainland. Regular passengers reject that picture. For them the timetable is everyday public kit: it carries people to shifts, lectures and clinics without fuss. Later reviews refused a sentimental account of the older boats. Some winter sailings ran late, the waiting shelter leaked, and passengers with luggage reported struggling on a steep ramp in rain. Recording those faults did not lead the reviewers to call for the route to be closed. It led them to ask for a drier shelter, clearer delay notices and a timetable that stayed still for a full season.\n\nE\nA 2018 survey of regular ferry users on two Scottish routes found that many could recite the weekday morning sailings from memory. People who travelled only in summer could rarely recite the same list. The researchers refused to treat the result as proof that the ferry caused that memory. People who already organised their week around the boat may simply have been more willing to learn the times. Even so, the results challenged the claim that a timetable is only a list for tourists. Passengers were learning a second clock for the day, organised around piers, connecting buses and the last boat that still met the train.\n\nF\nNot every revision succeeded. Two ambitious retimings added extra evening sailings and promised tighter links with mainland buses, then struggled to crew the extra trips when sickness rose in winter. The changes that lasted were modest. They published times that islanders believed, kept the same pier for several years, and trained crew to hold a boat for two minutes if a connecting bus was in sight. Grand revisions photographed well in a press note. The quieter adjustments were the ones still printed five winters later.\n\nG\nHarbour boards now have to decide whether a ferry timetable is a commercial notice or ordinary public infrastructure. A sheltered board, a later winter hour and a shared waiting room can help. Users in the Largs interviews still wanted a person at the hut who could explain a delay without a formal complaint. A staffed window open until the last boat was mentioned more often than a new alert app. The writers concluded that an island day works best when the timetable is treated as a public promise, not as a leaflet that can change without warning.\n\nThe practical lesson from Largs is modest. A ferry timetable does not need a fresh logo or a summer campaign. It needs hours that remain unchanged long enough for islanders to learn them, a clerk who knows the connecting bus, and an operator willing to keep the Sunday boat when the first winter looks disappointing. Routes that treat the timetable as an experiment often rewrite it just as passengers start to depend on a particular sailing. Routes that treat it as everyday public kit give islanders time to organise work, study and care around a boat they can trust."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-010-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about alert apps",
+        "ii Why cars improve island memory",
+        "iii A fragile winter timetable on a small ferry",
+        "iv When forms missed a missed connection",
+        "v Why every later revision failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest changes that stayed in print",
+        "viii A second clock organised around the pier",
+        "ix How passengers actually learned the winter times"
+      ],
+      "explanation": {
+        "evidence": "after one stormy January the operator nearly dropped the Sunday service altogether",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain winter change on the Cumbrae ferry.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word ferry.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-010-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about alert apps",
+        "ii Why cars improve island memory",
+        "iii A fragile winter timetable on a small ferry",
+        "iv When forms missed a missed connection",
+        "v Why every later revision failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest changes that stayed in print",
+        "viii A second clock organised around the pier",
+        "ix How passengers actually learned the winter times"
+      ],
+      "explanation": {
+        "evidence": "many regular passengers had learned the winter times from a colleague or a neighbour",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about cafe boards and word of mouth.",
+        "improve": "Look at how people found the times, not at the later survey.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-010-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about alert apps",
+        "ii Why cars improve island memory",
+        "iii A fragile winter timetable on a small ferry",
+        "iv When forms missed a missed connection",
+        "v Why every later revision failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest changes that stayed in print",
+        "viii A second clock organised around the pier",
+        "ix How passengers actually learned the winter times"
+      ],
+      "explanation": {
+        "evidence": "the forms rewarded counted crossings, while a missed connection was awkward to enter",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why funding forms missed worry and missed connections.",
+        "improve": "The paragraph is about measurement, not about shelters.",
+        "avoid": "Do not pick a heading about failure; the operator was applying for support.",
+        "tip": "Counted crossings versus a missed connection is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-010-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about alert apps",
+        "ii Why cars improve island memory",
+        "iii A fragile winter timetable on a small ferry",
+        "iv When forms missed a missed connection",
+        "v Why every later revision failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest changes that stayed in print",
+        "viii A second clock organised around the pier",
+        "ix How passengers actually learned the winter times"
+      ],
+      "explanation": {
+        "evidence": "Later reviews refused a sentimental account of the older boats.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a sentimental story and lists winter faults.",
+        "improve": "Note that the reviewers still wanted the route improved, not closed.",
+        "avoid": "Do not choose a failure heading; the reviewers did not call for the route to be closed.",
+        "tip": "Refusing sentiment is not the same as declaring the route finished."
+      }
+    },
+    {
+      "id": "R3-010-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about alert apps",
+        "ii Why cars improve island memory",
+        "iii A fragile winter timetable on a small ferry",
+        "iv When forms missed a missed connection",
+        "v Why every later revision failed",
+        "vi Faults that later reviews refused to hide",
+        "vii Modest changes that stayed in print",
+        "viii A second clock organised around the pier",
+        "ix How passengers actually learned the winter times"
+      ],
+      "explanation": {
+        "evidence": "The changes that lasted were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed retimings with modest changes that lasted.",
+        "improve": "The paragraph is about what survived, not about passenger memory.",
+        "avoid": "Do not choose 'why every later revision failed'; some changes lasted.",
+        "tip": "A heading that says every revision failed is too strong."
+      }
+    },
+    {
+      "id": "R3-010-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a missed connection was easy to enter on the funding forms.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a missed connection was awkward to enter",
+        "trap": "paraphrase",
+        "whyWrong": "The clerk said a missed connection was awkward to enter.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-010-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the waiting shelter stayed dry in winter.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the waiting shelter leaked",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the waiting shelter leaked.",
+        "improve": "Look at paragraph D for the condition of the winter facilities.",
+        "avoid": "Do not confuse later requests for a drier shelter with a claim that the shelter was already dry.",
+        "tip": "A description of a leak contradicts staying dry."
+      }
+    },
+    {
+      "id": "R3-010-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks island residents should be banned from keeping cars on the mainland.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "residents should simply keep a car on the mainland",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage reports a critic's view about cars, but the writer never says residents should be banned from keeping them.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a critic's argument as the writer's recommendation.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-010-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a sheltered board can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A sheltered board, a later winter hour and a shared waiting room can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a sheltered board can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-010-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Largs interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A sentimental account of the older boats",
+        "B A person at the hut who could explain a delay without a formal complaint",
+        "C Extra evening sailings promised with mainland buses"
+      ],
+      "explanation": {
+        "evidence": "Users in the Largs interviews still wanted a person at the hut who could explain a delay without a formal complaint.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted a person at the hut who could explain a delay informally.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the sentimental option; later reviews refused a sentimental account of the older boats.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-010-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting changes published times that islanders ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "They published times that islanders believed",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says islanders believed the published times.",
+        "improve": "Find the sentence about changes that lasted.",
+        "avoid": "Do not write modest, which describes the changes rather than the times.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-010-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious retimings later struggled to ______.",
+      "answer": "crew the extra trips",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then struggled to crew the extra trips when sickness rose in winter",
+        "trap": "paraphrase",
+        "whyWrong": "The retimings struggled to crew the extra trips.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write sickness, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-010-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the Largs to Great Cumbrae ferry change its winter pattern?",
+      "answer": "2009",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "In 2009 the small passenger ferry between Largs and the island of Great Cumbrae changed its winter pattern",
+        "trap": "distractor",
+        "whyWrong": "The winter pattern changed in 2009. The 2018 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

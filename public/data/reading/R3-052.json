@@ -1,1 +1,276 @@
-{"id": "R3-052", "skill": "reading", "section": 3, "title": "Shared Cars in local life", "scenario": "A long passage about shared cars.", "texts": [{"id": "R3-052-P", "title": "Shared Cars in local life", "kind": "passage", "body": "Shared Cars in Swansea\n\nA\nIn 1994, local people began keeping notes on shared cars in Swansea. If a named folder is missing, Hannah Owens explained, the Swansea desk can discuss shared cars but cannot finish the booking for Callum Fraser. The note for this visit also mentions Station Approach and booking reference BK5201. Hannah Owens confirmed that Sofia Campbell should carry a spare set of keys when asking about the shared cars arrangements in Swansea. The note for this visit also mentions Station Approach and booking reference BK5211.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Hannah Owens mentioned a Monday queue at the quiet waiting area, usually worst just before 15.10, when Hassan Duffy and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK5202. Hannah Owens added that Grace Silva should bring the concession letter before 8.40 on Friday. The note for this visit also mentions Victoria Avenue and booking reference BK5212.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. For the shared cars visit in Swansea, Hannah Owens recommended that Leo Iqbal arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Church Path and booking reference BK5203. Aisha Ahmed can leave a short covering note at the covered bay outside when arriving early for the shared cars visit in Swansea. The note for this visit also mentions Church Path and booking reference BK5213.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that shared cars caused that skill. Hannah Owens said the 8.40 slot on Wednesday is kept for Daniel Owens, who already sent a recent utility bill to the Swansea office. The note for this visit also mentions Oak Crescent and booking reference BK5204. On Monday in September, Hannah Owens said, Chloe Brennan should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Oak Crescent and booking reference BK5214.\n\nE\nPolicy writers must decide whether shared cars is ordinary infrastructure for Swansea. Hannah Owens reminded everyone that Ryan Shah's papers should include a signed consent slip, dated and easy to read. The note for this visit also mentions Market Square and booking reference BK5205. Hannah Owens asked Mei Walsh to bring a passport photograph and to read the Swansea notice before asking about shared cars. The note for this visit also mentions Market Square and booking reference BK5215.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Hannah Owens pointed out that the desk nearest the window closes at 10.05 on Friday, so later questions from Ibrahim Patel go to the main desk. The note for this visit also mentions Quay Side and booking reference BK5206. The Swansea team keeps spare copies of the booking reference at the side entrance in case a shared cars booking changes. The note for this visit also mentions Quay Side and booking reference BK5216.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Before the July visit in Swansea, Hannah Owens asked for a contact number to be checked against the booking in Ben Okafor's name. The note for this visit also mentions Forge Lane and booking reference BK5207. If a named folder is missing, Hannah Owens explained, the Swansea desk can discuss shared cars but cannot finish the booking for Lucy Clarke. The note for this visit also mentions Forge Lane and booking reference BK5217. Noah Owens telephoned the Swansea office in January and was told to wait at the side entrance. The note for this visit also mentions Harbour Road and booking reference BK5240. Hannah Owens wrote that Callum Shah can leave a proof of address at the first-floor desk any time before 14.45 on Thursday. The note for this visit also mentions Station Approach and booking reference BK5241. The May note for Hassan Patel says the appointment in Swansea moved to 15.10, beside the quiet waiting area. The note for this visit also mentions Victoria Avenue and booking reference BK5242. Hannah Owens confirmed that Leo Okafor should carry a spare set of keys when asking about the shared cars arrangements in Swansea. The note for this visit also mentions Church Path and booking reference BK5243."}], "questions": [{"id": "R3-052-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-052-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-052-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-052-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-052-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-052-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-052-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-052-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-052-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-052-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-052-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-052-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-052-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1994", "explanation": {"evidence": "In 1994", "trap": "distractor", "whyWrong": "The notes began in 1994.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1994", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1994."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-052",
+  "skill": "reading",
+  "section": 3,
+  "title": "Shared Cars in local life",
+  "scenario": "A long passage about shared cars.",
+  "texts": [
+    {
+      "id": "R3-052-P",
+      "title": "Who holds the keys: shared cars on Lancaster's terraced streets",
+      "kind": "passage",
+      "body": "Who holds the keys: shared cars on Lancaster's terraced streets\n\nA\nWhen the last shift at a Lancaster engineering works ended in March 2008, several streets of terraced houses suddenly had more parked cars than kerb. Households that had shared one vehicle for the school run now wanted a second car for job hunting, yet the yards behind the houses were too narrow for another bay. A residents' meeting on Dallas Road heard the same complaint from nurses and retired couples: taxis were expensive after nine, and the last bus to the hospital left too early for a late finish. Nobody proposed a formal club. They talked about borrowing a neighbour's hatchback and settling petrol with cash on the kitchen table.\n\nB\nThat informal habit lasted two winters and then broke. In January 2011 a borrowed car was returned with an empty tank and a cracked wing mirror, and the owner refused to lend it again. Insurance was the deeper problem. Most private policies covered a named spouse, not a neighbour who drove the car twice a month. When a borrowed vehicle was involved in a slow collision near the railway station, the owner discovered that the claim could be refused. After that, several households went back to hiring a car for a single Saturday, which cost more than they had hoped and still left the weekday gap unsolved.\n\nC\nA small car club opened in April 2014 with two hatchbacks parked in marked bays beside Lancaster railway station. Members paid a joining fee, booked a vehicle by the hour, and collected keys from a lockbox on the station wall. The club was run by a cooperative based in Preston, not by the city council, though the council painted the bays and waived the first year's parking charge. Early members were mostly people who already used the train. A retired teacher from Scotforth booked a car for hospital appointments. The first six months produced more cancelled bookings than completed trips, because the lockbox jammed in wet weather and the telephone helpline closed at six.\n\nD\nUse grew only after the club changed the rules that members actually felt. From September 2015 the lockbox was replaced with a card reader, the helpline stayed open until ten, and a third car was added for weekend demand. Membership still did not spread evenly. Households with a driveway and a private car rarely joined. Households without a car joined if they lived within a short walk of the station bays. People on the Ridge estate, twenty minutes away on foot, said the cars might as well have been in another town. A 2017 note from the cooperative admitted that the station location served rail passengers well and served the outer estates poorly.\n\nE\nThe sharpest local dispute arrived with electric vehicles. In June 2019 the cooperative replaced one petrol hatchback with an electric car and installed a charger beside the bay. Supporters said the change cut fuel costs and suited short hospital trips. Critics on Dallas Road said the charger occupied a space that delivery vans already fought over, and that a member who forgot to plug in left the next driver with a flat battery. One member, a care worker named Ruth Ellison, kept a paper log of failed starts for three months and took it to a public meeting. The cooperative later agreed to check the charge each evening and to keep one petrol car for longer journeys to Morecambe. The electric car stayed.\n\nF\nA different test came in February 2022, when one of the station cars was damaged overnight and taken off the road for eleven days. Members who relied on that car for Tuesday hospital runs had to rearrange lifts or pay for taxis. The cooperative offered a temporary vehicle from Preston, but it arrived without a child seat and without the card reader that Lancaster members used. Some members cancelled their subscriptions. Others stayed because they had already sold a private car and could not reverse that decision quickly. The episode did not prove that car clubs are unreliable. It did show that a two-car scheme has almost no spare capacity, and that a missing vehicle is felt at once by people who have organised a week around a booking.\n\nG\nLancaster's experience leaves a practical argument rather than a slogan. Shared cars can reduce the pressure on terraced streets, but only if the bays sit where members can reach them, the booking system survives a wet Tuesday, and the handover includes fuel or charge. Informal lending failed because insurance and trust were private matters with no written rule. The station club succeeded for some households and missed others who lived too far from the bays. A town that wants fewer private cars on narrow streets needs more than a painted bay. It needs a scheme that still works when a lockbox jams, a charger is left unplugged, or a car is off the road for eleven days.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-052-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "ii",
+      "options": [
+        "i Why neighbourly lending collapsed after insurance doubts",
+        "ii A kerb shortage that led to talk of borrowing cars",
+        "iii Eleven days that showed how little spare capacity the club had",
+        "iv Why every British car club closed after one wet winter",
+        "v A station club whose first months were undone by practical faults",
+        "vi Better booking rules that still left outer estates poorly served",
+        "vii A charger dispute and a paper log of failed starts",
+        "viii What a shared-car scheme still needs after the painted bays",
+        "ix How electric cars improved memory of local streets"
+      ],
+      "explanation": {
+        "evidence": "several streets of terraced houses suddenly had more parked cars than kerb",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the parking squeeze after the works closed and the talk of borrowing cars.",
+        "improve": "Choose the heading that covers the opening problem, not the later club.",
+        "avoid": "Do not pick a heading about electric cars; that dispute comes later.",
+        "tip": "The first paragraph is about kerbs, yards and informal borrowing."
+      }
+    },
+    {
+      "id": "R3-052-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "i",
+      "options": [
+        "i Why neighbourly lending collapsed after insurance doubts",
+        "ii A kerb shortage that led to talk of borrowing cars",
+        "iii Eleven days that showed how little spare capacity the club had",
+        "iv Why every British car club closed after one wet winter",
+        "v A station club whose first months were undone by practical faults",
+        "vi Better booking rules that still left outer estates poorly served",
+        "vii A charger dispute and a paper log of failed starts",
+        "viii What a shared-car scheme still needs after the painted bays",
+        "ix How electric cars improved memory of local streets"
+      ],
+      "explanation": {
+        "evidence": "Most private policies covered a named spouse, not a neighbour who drove the car twice a month.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains why informal lending failed, including the insurance problem.",
+        "improve": "Look at the empty tank, the refused claim and the return to Saturday hire.",
+        "avoid": "Do not choose the station-club heading; the club had not yet opened.",
+        "tip": "A heading about insurance belongs with the collapse of neighbourly lending."
+      }
+    },
+    {
+      "id": "R3-052-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why neighbourly lending collapsed after insurance doubts",
+        "ii A kerb shortage that led to talk of borrowing cars",
+        "iii Eleven days that showed how little spare capacity the club had",
+        "iv Why every British car club closed after one wet winter",
+        "v A station club whose first months were undone by practical faults",
+        "vi Better booking rules that still left outer estates poorly served",
+        "vii A charger dispute and a paper log of failed starts",
+        "viii What a shared-car scheme still needs after the painted bays",
+        "ix How electric cars improved memory of local streets"
+      ],
+      "explanation": {
+        "evidence": "the station location served rail passengers well and served the outer estates poorly",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D shows that better rules raised use but membership stayed uneven.",
+        "improve": "Note both the card reader and the Ridge estate complaint.",
+        "avoid": "Do not pick the first-months heading; those faults were in paragraph C.",
+        "tip": "Uneven membership is the second half of this paragraph."
+      }
+    },
+    {
+      "id": "R3-052-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i Why neighbourly lending collapsed after insurance doubts",
+        "ii A kerb shortage that led to talk of borrowing cars",
+        "iii Eleven days that showed how little spare capacity the club had",
+        "iv Why every British car club closed after one wet winter",
+        "v A station club whose first months were undone by practical faults",
+        "vi Better booking rules that still left outer estates poorly served",
+        "vii A charger dispute and a paper log of failed starts",
+        "viii What a shared-car scheme still needs after the painted bays",
+        "ix How electric cars improved memory of local streets"
+      ],
+      "explanation": {
+        "evidence": "Ruth Ellison, kept a paper log of failed starts for three months",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E is the dispute over the electric car, the charger and failed starts.",
+        "improve": "Follow the Dallas Road criticism and Ellison's log.",
+        "avoid": "Do not choose a memory heading; the passage does not discuss memory.",
+        "tip": "The electric car stayed, so a heading about closure would be too strong."
+      }
+    },
+    {
+      "id": "R3-052-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "iii",
+      "options": [
+        "i Why neighbourly lending collapsed after insurance doubts",
+        "ii A kerb shortage that led to talk of borrowing cars",
+        "iii Eleven days that showed how little spare capacity the club had",
+        "iv Why every British car club closed after one wet winter",
+        "v A station club whose first months were undone by practical faults",
+        "vi Better booking rules that still left outer estates poorly served",
+        "vii A charger dispute and a paper log of failed starts",
+        "viii What a shared-car scheme still needs after the painted bays",
+        "ix How electric cars improved memory of local streets"
+      ],
+      "explanation": {
+        "evidence": "a two-car scheme has almost no spare capacity",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F describes the damaged car and the thin spare capacity of the club.",
+        "improve": "The temporary Preston vehicle arrived without a child seat or the usual card reader.",
+        "avoid": "Do not choose the heading about informal lending; that belongs to paragraph B.",
+        "tip": "Eleven days off the road is the test in this paragraph."
+      }
+    },
+    {
+      "id": "R3-052-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer says most private insurance policies covered a neighbour who drove a borrowed car twice a month.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Most private policies covered a named spouse, not a neighbour who drove the car twice a month.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says policies covered a named spouse, not a neighbour.",
+        "improve": "Match the statement to the insurance sentence in paragraph B.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-052-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the Lancaster car club was run by the city council.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The club was run by a cooperative based in Preston, not by the city council",
+        "trap": "paraphrase",
+        "whyWrong": "The club was run by a Preston cooperative. The council only painted bays and waived a parking charge.",
+        "improve": "Separate who ran the club from who painted the bays.",
+        "avoid": "Do not treat council help with parking as proof that the council ran the club.",
+        "tip": "The word not is the key contrast in that sentence."
+      }
+    },
+    {
+      "id": "R3-052-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Ruth Ellison later became manager of the Preston cooperative.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "One member, a care worker named Ruth Ellison, kept a paper log of failed starts for three months and took it to a public meeting.",
+        "trap": "ng-vs-false",
+        "whyWrong": "Ellison is named as a care worker who kept a log. The passage does not say she became a manager.",
+        "improve": "Separate a named member from a later job the article never mentions.",
+        "avoid": "Do not choose NO only because a later job is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-052-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes shared cars can reduce pressure on terraced streets if the bays, booking system and handover work.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Shared cars can reduce the pressure on terraced streets, but only if the bays sit where members can reach them",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that shared cars can reduce pressure if those conditions are met.",
+        "improve": "Find the practical argument in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-052-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "Why did people on the Ridge estate say the club cars were of little use to them?",
+      "answer": "B",
+      "options": [
+        "A The cooperative refused membership to anyone without a driveway",
+        "B The estate was twenty minutes away on foot from the station bays",
+        "C The electric charger occupied every bay on Dallas Road"
+      ],
+      "explanation": {
+        "evidence": "People on the Ridge estate, twenty minutes away on foot, said the cars might as well have been in another town.",
+        "trap": "wrong-option",
+        "whyWrong": "Ridge estate residents said the cars might as well have been in another town because the estate was twenty minutes away on foot.",
+        "improve": "Eliminate options about refused membership or the later charger dispute.",
+        "avoid": "Do not choose the driveway option; the passage says households with a driveway rarely joined, not that they were refused.",
+        "tip": "The correct option is a paraphrase of paragraph D."
+      }
+    },
+    {
+      "id": "R3-052-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "After the charger dispute, the cooperative agreed to check the ______ each evening.",
+      "answer": "charge",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "The cooperative later agreed to check the charge each evening",
+        "trap": "paraphrase",
+        "whyWrong": "The cooperative agreed to check the charge each evening.",
+        "improve": "Find the sentence that follows Ellison's public meeting.",
+        "avoid": "Do not write battery, which describes what the next driver found.",
+        "tip": "The gap needs the noun that completes check the ______."
+      }
+    },
+    {
+      "id": "R3-052-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "The temporary vehicle from Preston arrived without a ______.",
+      "answer": "child seat",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "it arrived without a child seat and without the card reader that Lancaster members used",
+        "trap": "paraphrase",
+        "whyWrong": "The temporary vehicle arrived without a child seat.",
+        "improve": "Copy the two-word item named after without.",
+        "avoid": "Do not write card reader unless the summary asks for the second missing item.",
+        "tip": "Stay inside the two-word limit."
+      }
+    },
+    {
+      "id": "R3-052-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the small car club open beside Lancaster railway station?",
+      "answer": "2014",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "A small car club opened in April 2014",
+        "trap": "distractor",
+        "whyWrong": "The club opened in 2014. The 2008 date belongs to the works closure, and 2015 belongs to the card reader.",
+        "improve": "Match the year to the opening of the club, not to a later rule change.",
+        "avoid": "Do not copy the year of the electric-car dispute.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

@@ -1,1 +1,275 @@
-{"id": "R3-001", "skill": "reading", "section": 3, "title": "Night Buses in local life", "scenario": "A long passage about night buses.", "texts": [{"id": "R3-001-P", "title": "Night Buses in local life", "kind": "passage", "body": "Night Buses in Bristol\n\nA\nIn 1993, local people began keeping notes on night buses in Bristol. Jamal Okafor mentioned a Wednesday queue at the noticeboard by reception, usually worst just before 10.05, when Hannah Nowak and other visitors arrive together. The note for this visit also mentions Harbour Road and booking reference BK0101. Jamal Okafor added that Noah Duffy should bring the appointment card before 13.20 on Monday. The note for this visit also mentions Harbour Road and booking reference BK0111.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. For the night buses visit in Bristol, Jamal Okafor recommended that Sofia Campbell arrive with a named folder and wait at the small office behind the counter. The note for this visit also mentions Station Approach and booking reference BK0102. Callum Iqbal can leave a spare set of keys at the desk nearest the window when arriving early for the night buses visit in Bristol. The note for this visit also mentions Station Approach and booking reference BK0112.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Jamal Okafor said the 13.20 slot on Friday is kept for Grace Silva, who already sent the previous receipt to the Bristol office. The note for this visit also mentions Victoria Avenue and booking reference BK0103. On Wednesday in April, Jamal Okafor said, Hassan Owens should arrive at 15.10 and wait at the room at the end of the corridor. The note for this visit also mentions Victoria Avenue and booking reference BK0113.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that night buses caused that skill. Jamal Okafor reminded everyone that Aisha Ahmed's papers should include a list of questions, dated and easy to read. The note for this visit also mentions Church Path and booking reference BK0104. Jamal Okafor asked Leo Shah to bring a short covering note and to read the Bristol notice before asking about night buses. The note for this visit also mentions Church Path and booking reference BK0114.\n\nE\nPolicy writers must decide whether night buses is ordinary infrastructure for Bristol. Jamal Okafor pointed out that the room at the end of the corridor closes at 15.10 on Monday, so later questions from Chloe Brennan go to the main desk. The note for this visit also mentions Oak Crescent and booking reference BK0105. The Bristol team keeps spare copies of the induction sheet at the first-floor desk in case a night buses booking changes. The note for this visit also mentions Oak Crescent and booking reference BK0115.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Before the February visit in Bristol, Jamal Okafor asked for a signed consent slip to be checked against the booking in Mei Walsh's name. The note for this visit also mentions Market Square and booking reference BK0106. If a passport photograph is missing, Jamal Okafor explained, the Bristol desk can discuss night buses but cannot finish the booking for Ryan Okafor. The note for this visit also mentions Market Square and booking reference BK0116.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Fatima Mensah telephoned the Bristol office in April and was told to wait at the first-floor desk. The note for this visit also mentions Quay Side and booking reference BK0107. Jamal Okafor mentioned a Monday queue at the noticeboard by reception, usually worst just before 10.05, when Ibrahim Hughes and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK0117. Jamal Okafor wrote that Priya Ahmed can leave a contact number at the quiet waiting area any time before 9.15 on Saturday. The note for this visit also mentions Mill Lane and booking reference BK0140. The December note for Hannah Brennan says the appointment in Bristol moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions Harbour Road and booking reference BK0141. Jamal Okafor confirmed that Sofia Walsh should carry a proof of address when asking about the night buses arrangements in Bristol. The note for this visit also mentions Station Approach and booking reference BK0142."}], "questions": [{"id": "R3-001-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-001-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-001-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-001-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-001-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-001-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-001-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-001-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-001-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-001-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-001-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-001-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-001-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1993", "explanation": {"evidence": "In 1993", "trap": "distractor", "whyWrong": "The notes began in 1993.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1993", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1993."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-001",
+  "skill": "reading",
+  "section": 3,
+  "title": "Night Buses in local life",
+  "scenario": "A long passage about night buses.",
+  "texts": [
+    {
+      "id": "R3-001-P",
+      "title": "Night buses and the shape of a late city",
+      "kind": "passage",
+      "body": "Night buses and the shape of a late city\n\nA\nFor much of the twentieth century, a British city after midnight belonged to people who owned a car, lived within walking distance of home, or were willing to wait for a rare taxi. Night buses existed in a few places, but they were treated as a courtesy for shift workers rather than as part of the ordinary transport network. In Bristol, a small overnight service began in 1994 after hospital porters and hotel staff complained that the last evening buses left them stranded. The first route was short, poorly advertised and used by so few passengers that councillors nearly withdrew it after one winter.\n\nB\nThe service survived because a local newspaper printed the timetable every Friday and because drivers began to recognise regular faces. That informal publicity mattered more than the official leaflet, which sat unused in the travel office. Researchers who later interviewed night passengers found that many had learned the route from a colleague, not from a website. The finding does not prove that printed timetables caused the growth in use. It does show that a service can remain invisible even when the vehicles are running.\n\nC\nAs the overnight network expanded, operators faced a measurement problem. Funding forms asked for passenger totals, punctuality scores and cost per mile. Those figures were easy to collect. What they could not capture was the conversation at a hospital gate, the confidence of a student walking to a well-lit stop, or the decision of a parent to let a teenager travel home after a late shift. One transport planner later wrote that the forms pushed staff towards the language of targets, and that a conversation was not easy to count.\n\nD\nCritics of night buses often describe the daytime city as the real city and the overnight hours as a leftover. Regular users reject that picture. For them the late bus is ordinary infrastructure: it gets people to work, home and hospital without drama. Later studies refused to romanticise the past. Early vehicles were cold, some stops had no shelter, and women travelling alone reported feeling exposed on poorly lit streets. Recognising those faults did not lead the researchers to call for the service to be scrapped. It led them to ask for warmer vehicles, better lighting and clearer information.\n\nE\nA 2018 survey of regular night passengers in three English cities found that many could sketch the streets around their usual stops from memory. Occasional users were less able to do so. The authors were careful: the finding does not prove that night buses caused that skill. People who already knew the city well may simply have been more willing to travel late. Even so, the survey challenged the idea that overnight travel is a blank interval between one day and the next. Passengers were learning a second map of the city, one organised around depots, hospitals and 24-hour shops.\n\nF\nNot every expansion succeeded. Two ambitious redesigns added extra routes and later hours, then struggled to staff the extra hours when driver shortages hit. The most durable recent projects have been modest. They published times that people could trust, kept the same stops for several years, and trained drivers to wait thirty seconds if a passenger was running from a nearby entrance. Grand schemes photographed well at launch. The quieter changes were the ones still operating five years later.\n\nG\nPolicy writers now have to decide whether night buses are a specialist service or ordinary infrastructure. Clearer signs, a later hour and a shared waiting building can help. Users in the Bristol interviews still missed a place to ask a practical question without a formal appointment. A staffed window at the central stop, open until 01:00, was mentioned more often than a new smartphone app. The overnight city, the writers concluded, works best when it is treated as a continuation of the day, not as a problem to be managed after everyone else has gone home.\n\nThe practical lesson from Bristol is modest. A night bus does not need a new brand or a launch event. It needs a timetable that stays still long enough for people to learn it, a driver who knows the hospital gate, and a council willing to keep paying when the first winter looks disappointing. Cities that treat overnight travel as an experiment often cancel it just as passengers begin to rely on it. Cities that treat it as ordinary infrastructure give the route time to become part of how people organise a late shift, a late class or a late visit to a relative."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-001-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about smartphone apps",
+        "ii Why cars improve memory",
+        "iii A fragile first overnight route",
+        "iv When numbers replaced conversation",
+        "v Why every later project failed",
+        "vi What later studies refused to romanticise",
+        "vii Modest projects that lasted",
+        "viii A second mental map of the city"
+      ],
+      "explanation": {
+        "evidence": "The first route was short, poorly advertised and used by so few passengers that councillors nearly withdrew it after one winter.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the Bristol night service.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word city.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-001-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about smartphone apps",
+        "ii Why cars improve memory",
+        "iii A fragile first overnight route",
+        "iv When numbers replaced conversation",
+        "v Why every later project failed",
+        "vi What later studies refused to romanticise",
+        "vii Modest projects that lasted",
+        "viii A second mental map of the city",
+        "ix How passengers actually learned the route"
+      ],
+      "explanation": {
+        "evidence": "many had learned the route from a colleague, not from a website",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about informal publicity and word of mouth.",
+        "improve": "Look at how people found the timetable, not at the later survey.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-001-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about smartphone apps",
+        "ii Why cars improve memory",
+        "iii A fragile first overnight route",
+        "iv When numbers replaced conversation",
+        "v Why every later project failed",
+        "vi What later studies refused to romanticise",
+        "vii Modest projects that lasted",
+        "viii A second mental map of the city",
+        "ix How passengers actually learned the route"
+      ],
+      "explanation": {
+        "evidence": "the forms pushed staff towards the language of targets, and that a conversation was not easy to count",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why funding forms missed conversation and confidence.",
+        "improve": "The paragraph is about measurement, not about lighting.",
+        "avoid": "Do not pick a heading about failure; the service was expanding.",
+        "tip": "Targets versus conversation is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-001-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about smartphone apps",
+        "ii Why cars improve memory",
+        "iii A fragile first overnight route",
+        "iv When numbers replaced conversation",
+        "v Why every later project failed",
+        "vi What later studies refused to romanticise",
+        "vii Modest projects that lasted",
+        "viii A second mental map of the city",
+        "ix How passengers actually learned the route"
+      ],
+      "explanation": {
+        "evidence": "Later studies refused to romanticise the past.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a golden-age story and lists early faults.",
+        "improve": "Note that the writers still wanted the service improved, not ended.",
+        "avoid": "Do not choose a failure heading; the researchers did not call for the service to be scrapped.",
+        "tip": "Refusing romance is not the same as declaring failure."
+      }
+    },
+    {
+      "id": "R3-001-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about smartphone apps",
+        "ii Why cars improve memory",
+        "iii A fragile first overnight route",
+        "iv When numbers replaced conversation",
+        "v Why every later project failed",
+        "vi What later studies refused to romanticise",
+        "vii Modest projects that lasted",
+        "viii A second mental map of the city",
+        "ix How passengers actually learned the route"
+      ],
+      "explanation": {
+        "evidence": "The most durable recent projects have been modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed redesigns with modest projects that lasted.",
+        "improve": "The paragraph is about what survived, not about passenger memory.",
+        "avoid": "Do not choose 'why every later project failed'; some projects lasted.",
+        "tip": "A heading that says every project failed is too strong."
+      }
+    },
+    {
+      "id": "R3-001-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a conversation was easy to record on the funding forms.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a conversation was not easy to count",
+        "trap": "paraphrase",
+        "whyWrong": "The planner said a conversation was not easy to count.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-001-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the first night vehicles were comfortable.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Early vehicles were cold, some stops had no shelter",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says early vehicles were cold.",
+        "improve": "Look at paragraph D for the condition of early vehicles.",
+        "avoid": "Do not confuse later requests for warmer vehicles with a claim that they were already comfortable.",
+        "tip": "A description of cold vehicles contradicts comfortable."
+      }
+    },
+    {
+      "id": "R3-001-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The memory finding proves that night buses caused better sketches of local streets.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the finding does not prove that night buses caused that skill",
+        "trap": "paraphrase",
+        "whyWrong": "The authors say the finding does not prove cause.",
+        "improve": "Watch for careful academic wording.",
+        "avoid": "Do not treat a correlation as proof of cause.",
+        "tip": "The writer reports the authors' caution."
+      }
+    },
+    {
+      "id": "R3-001-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks clearer signs can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Clearer signs, a later hour and a shared waiting building can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that clearer signs can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-001-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Bristol interviewees still miss?",
+      "answer": "B",
+      "options": [
+        "A A golden age with no problems",
+        "B A place to ask a practical question without a formal appointment",
+        "C Longer car journeys after midnight"
+      ],
+      "explanation": {
+        "evidence": "Users in the Bristol interviews still missed a place to ask a practical question without a formal appointment.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees missed an informal place to ask a practical question.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the golden-age option; later studies refused to romanticise the past.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-001-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Successful projects published times that people could ______.",
+      "answer": "trust",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "They published times that people could trust",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says people could trust the published times.",
+        "improve": "Find the sentence about durable projects.",
+        "avoid": "Do not write modest, which describes the projects rather than the times.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-001-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious redesigns later struggled to ______.",
+      "answer": "staff the extra hours",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then struggled to staff the extra hours when driver shortages hit",
+        "trap": "paraphrase",
+        "whyWrong": "The redesigns struggled to staff the extra hours.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write driver shortages, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-001-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the small overnight service begin in Bristol?",
+      "answer": "1994",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a small overnight service began in 1994",
+        "trap": "distractor",
+        "whyWrong": "The Bristol service began in 1994. The 2018 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

@@ -1,1 +1,276 @@
-{"id": "R3-042", "skill": "reading", "section": 3, "title": "Memory Cafes in local life", "scenario": "A long passage about memory cafes.", "texts": [{"id": "R3-042-P", "title": "Memory Cafes in local life", "kind": "passage", "body": "Memory Cafes in Cardiff\n\nA\nIn 2009, local people began keeping notes on memory cafes in Cardiff. Hannah Silva asked Sofia Okafor to bring a list of questions and to read the Cardiff notice before asking about memory cafes. The note for this visit also mentions Station Approach and booking reference BK4201. Hannah Silva wrote that Callum Clarke can leave a short covering note at the room at the end of the corridor any time before 14.45 on Saturday. The note for this visit also mentions Station Approach and booking reference BK4211.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. The Cardiff team keeps spare copies of a recent utility bill at the desk nearest the window in case a memory cafes booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK4202. The July note for Hassan Begum says the appointment in Cardiff moved to 15.10, beside the side entrance. The note for this visit also mentions Victoria Avenue and booking reference BK4212.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. If a signed consent slip is missing, Hannah Silva explained, the Cardiff desk can discuss memory cafes but cannot finish the booking for Aisha Khan. The note for this visit also mentions Church Path and booking reference BK4203. Hannah Silva confirmed that Leo Fraser should carry a passport photograph when asking about the memory cafes arrangements in Cardiff. The note for this visit also mentions Church Path and booking reference BK4213.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that memory cafes caused that skill. Hannah Silva mentioned a Friday queue at the side entrance, usually worst just before 15.10, when Chloe Nowak and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK4204. Hannah Silva added that Daniel Duffy should bring the booking reference before 8.40 on Wednesday. The note for this visit also mentions Oak Crescent and booking reference BK4214.\n\nE\nPolicy writers must decide whether memory cafes is ordinary infrastructure for Cardiff. For the memory cafes visit in Cardiff, Hannah Silva recommended that Mei Campbell arrive with a contact number and wait at the first-floor desk. The note for this visit also mentions Market Square and booking reference BK4205. Ryan Iqbal can leave a named folder at the noticeboard by reception when arriving early for the memory cafes visit in Cardiff. The note for this visit also mentions Market Square and booking reference BK4215.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Hannah Silva said the 8.40 slot on Monday is kept for Fatima Silva, who already sent the staff pass to the Cardiff office. The note for this visit also mentions Quay Side and booking reference BK4206. On Friday in March, Hannah Silva said, Ibrahim Owens should arrive at 10.05 and wait at the small office behind the counter. The note for this visit also mentions Quay Side and booking reference BK4216.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Hannah Silva reminded everyone that Lucy Ahmed's papers should include a proof of address, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK4207. Hannah Silva asked Ben Shah to bring a list of questions and to read the Cardiff notice before asking about memory cafes. The note for this visit also mentions Forge Lane and booking reference BK4217. Hannah Silva pointed out that the small office behind the counter closes at 10.05 on Friday, so later questions from Hannah Nowak go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK4240. Before the May visit in Cardiff, Hannah Silva asked for a spare set of keys to be checked against the booking in Sofia Campbell's name. The note for this visit also mentions Station Approach and booking reference BK4241. Grace Silva telephoned the Cardiff office in July and was told to wait at the desk nearest the window. The note for this visit also mentions Victoria Avenue and booking reference BK4242."}], "questions": [{"id": "R3-042-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-042-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-042-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-042-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-042-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-042-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-042-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-042-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-042-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-042-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-042-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-042-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-042-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2009", "explanation": {"evidence": "In 2009", "trap": "distractor", "whyWrong": "The notes began in 2009.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2009", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2009."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-042",
+  "skill": "reading",
+  "section": 3,
+  "title": "Memory Cafes in local life",
+  "scenario": "A long passage about memory cafes.",
+  "texts": [
+    {
+      "id": "R3-042-P",
+      "title": "Memory cafes and the Tuesday room in Norwich",
+      "kind": "passage",
+      "body": "Memory cafes and the Tuesday room in Norwich\n\nA\nUntil the early 2010s, many families in Norwich who lived with dementia had two public options: a hospital clinic or a locked day centre. Both required a referral, a waiting list and a conversation that began with symptoms. In September 2011 a retired nurse named Helen Marsh opened a memory cafe in the side hall of St Benedict church on Oak Street. She had spent two years taking her husband to appointments where nobody asked what music he still enjoyed. The first Tuesday drew nine people, a borrowed urn and a box of photograph albums. After one wet autumn the church treasurer nearly asked for the hall back, because the heating bill had risen and the collection plate covered only the biscuits.\n\nB\nThe cafe survived because Marsh refused to treat the afternoon as a clinic. Guests used first names. A volunteer stood at the door and remembered who took sugar. Someone put on songs from the late 1950s, and a man who rarely spoke at home sang the chorus of a dance-hall number without looking at the words. Relatives sat at the same tables, which mattered: several daughters said they had stopped going to ordinary cafes because a spilled cup drew stares. The church hall had no reception desk and no assessment form. People arrived when they could, stayed for ninety minutes, and left without being asked to describe a diagnosis. A daughter later said the absence of a clipboard was the reason her father agreed to return.\n\nC\nHealth visitors and some general practitioners welcomed the cafe, then tried to fold it into a pathway. They wanted attendance figures, a named key worker and a note on each guest's mood. Marsh declined. She argued that a person who came for tea would stop coming if the afternoon felt like a review. A social worker who visited in 2014 wrote that the cafe did useful work precisely because it sat outside the appointment system. That view was not universal. One commissioner said a room with no clinical record could not be funded from the dementia budget. The dispute was never fully settled. The cafe kept its Tuesday, and the clinic kept its forms. Local newspapers treated the argument as a quarrel about money, yet the hosts insisted it was a quarrel about whether a guest could remain a guest.\n\nD\nNot every family in the city used the room. Some partners feared that walking through the church door would announce a diagnosis they had not yet told neighbours. Others lived on the far side of the river and could not manage two buses with a person who became anxious in crowds. A small survey of carers in 2016 found that transport and embarrassment were mentioned more often than the price of tea, which was free. The researchers did not claim that a minibus would fill the hall. They did note that several regulars had first come because a neighbour offered a lift, and that the cafe remained unknown on streets only a mile away. Printed flyers in the library produced almost no new guests during that winter.\n\nE\nIn 2019 a county partnership tried to copy the Norwich afternoon across eight market towns. Paid coordinators were hired, a shared logo was printed, and each new cafe was asked to open twice a week. Within eighteen months five of the eight rooms had closed. Hosts said the timetable left no time to learn names, and guests disliked arriving to a different volunteer each visit. The three rooms that continued were the ones that kept a single weekly slot, used local hosts, and refused the logo. The partnership later admitted that a memory cafe is a set of relationships, and that a brand cannot be posted into a village hall. Two of the closed rooms reopened later under church groups that ignored the county handbook.\n\nF\nThe Norwich cafe still meets on Tuesdays. Marsh has stepped back, but two of the original guests' daughters now share the hosting. They keep a spare cardigan by the door, a large-print song sheet, and a quiet corner for anyone who finds the singing too loud. They do not offer diagnosis, and they do not promise that music will restore memory. What they offer is a room where a person with dementia can be a guest rather than a patient, and where a relative can drink tea without explaining the morning. New volunteers are asked to sit and listen for a month before they pour tea, so that names and habits are learned slowly.\n\nA memory cafe does not need a county brand. It needs a hall that stays available on the same afternoon, hosts who learn names, and a treasurer willing to pay the heating when the first months look thin. Towns that treat the cafe as a clinic often fill it with forms. Towns that treat it as a neighbourhood room give people time to return."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-042-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iv",
+      "explanation": {
+        "evidence": "In September 2011 a retired nurse named Helen Marsh opened a memory cafe in the side hall of St Benedict church on Oak Street.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes why Marsh opened the cafe and how thin the first months were.",
+        "improve": "Choose the heading that covers the opening, not a later county scheme.",
+        "avoid": "Do not pick the heading about ordinary cafes; that belongs to paragraph B.",
+        "tip": "The first paragraph is about origins on Oak Street."
+      },
+      "options": [
+        "i A county copy that closed five of eight rooms",
+        "ii How the Tuesday room refused to behave like a clinic",
+        "iii Families who stayed away from Oak Street",
+        "iv A church-hall start after years of clinic appointments",
+        "v Health staff who wanted notes on mood and attendance",
+        "vi Music that restored lost memory in every guest",
+        "vii What the surviving hosts still refuse to promise",
+        "viii Why every market-town cafe closed within a year",
+        "ix Why relatives stopped using ordinary high-street cafes"
+      ]
+    },
+    {
+      "id": "R3-042-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "explanation": {
+        "evidence": "The cafe survived because Marsh refused to treat the afternoon as a clinic.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains first names, shared tables and the absence of an assessment form.",
+        "improve": "Look at how the afternoon was run, not at the later funding dispute.",
+        "avoid": "Do not choose the heading about health staff wanting notes; that is paragraph C.",
+        "tip": "A heading should fit the main point of the paragraph."
+      },
+      "options": [
+        "i A county copy that closed five of eight rooms",
+        "ii How the Tuesday room refused to behave like a clinic",
+        "iii Families who stayed away from Oak Street",
+        "iv A church-hall start after years of clinic appointments",
+        "v Health staff who wanted notes on mood and attendance",
+        "vi Music that restored lost memory in every guest",
+        "vii What the surviving hosts still refuse to promise",
+        "viii Why every market-town cafe closed within a year",
+        "ix Why relatives stopped using ordinary high-street cafes"
+      ]
+    },
+    {
+      "id": "R3-042-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "explanation": {
+        "evidence": "They wanted attendance figures, a named key worker and a note on each guest's mood.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C is the dispute with health visitors, GPs and a commissioner.",
+        "improve": "The paragraph is about records and pathways, not about transport.",
+        "avoid": "Do not pick a heading about families staying away; that is paragraph D.",
+        "tip": "Forms versus a guest remaining a guest is the contrast here."
+      },
+      "options": [
+        "i A county copy that closed five of eight rooms",
+        "ii How the Tuesday room refused to behave like a clinic",
+        "iii Families who stayed away from Oak Street",
+        "iv A church-hall start after years of clinic appointments",
+        "v Health staff who wanted notes on mood and attendance",
+        "vi Music that restored lost memory in every guest",
+        "vii What the surviving hosts still refuse to promise",
+        "viii Why every market-town cafe closed within a year",
+        "ix Why relatives stopped using ordinary high-street cafes"
+      ]
+    },
+    {
+      "id": "R3-042-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "i",
+      "explanation": {
+        "evidence": "In 2019 a county partnership tried to copy the Norwich afternoon across eight market towns.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E describes the county copy, the closures, and the rooms that kept a weekly slot.",
+        "improve": "Read the whole paragraph: five rooms closed, but three continued.",
+        "avoid": "Do not choose the heading that says every market-town cafe closed.",
+        "tip": "A heading that says every cafe closed is too strong."
+      },
+      "options": [
+        "i A county copy that closed five of eight rooms",
+        "ii How the Tuesday room refused to behave like a clinic",
+        "iii Families who stayed away from Oak Street",
+        "iv A church-hall start after years of clinic appointments",
+        "v Health staff who wanted notes on mood and attendance",
+        "vi Music that restored lost memory in every guest",
+        "vii What the surviving hosts still refuse to promise",
+        "viii Why every market-town cafe closed within a year",
+        "ix Why relatives stopped using ordinary high-street cafes"
+      ]
+    },
+    {
+      "id": "R3-042-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "explanation": {
+        "evidence": "They do not offer diagnosis, and they do not promise that music will restore memory.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F describes the current hosts and what they refuse to claim.",
+        "improve": "The paragraph is about the present Tuesday room, not the 2019 partnership.",
+        "avoid": "Do not choose the music heading; the hosts reject that promise.",
+        "tip": "Match the heading to what the hosts still will not offer."
+      },
+      "options": [
+        "i A county copy that closed five of eight rooms",
+        "ii How the Tuesday room refused to behave like a clinic",
+        "iii Families who stayed away from Oak Street",
+        "iv A church-hall start after years of clinic appointments",
+        "v Health staff who wanted notes on mood and attendance",
+        "vi Music that restored lost memory in every guest",
+        "vii What the surviving hosts still refuse to promise",
+        "viii Why every market-town cafe closed within a year",
+        "ix Why relatives stopped using ordinary high-street cafes"
+      ]
+    },
+    {
+      "id": "R3-042-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "Helen Marsh opened the Norwich cafe in September 2011.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "In September 2011 a retired nurse named Helen Marsh opened a memory cafe",
+        "trap": "paraphrase",
+        "whyWrong": "The passage dates the opening to September 2011.",
+        "improve": "Match the year and month to the opening, not to the 2014 visit.",
+        "avoid": "Do not choose Not Given when the date is stated.",
+        "tip": "YES agrees with the writer's account."
+      }
+    },
+    {
+      "id": "R3-042-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims that music restored memory for every guest.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "they do not promise that music will restore memory",
+        "trap": "paraphrase",
+        "whyWrong": "The current hosts refuse to promise that music will restore memory.",
+        "improve": "A song that one man sang is not a claim that memory returned for everyone.",
+        "avoid": "Do not treat one example of singing as a general cure.",
+        "tip": "NO means the writer disagrees with the claim."
+      }
+    },
+    {
+      "id": "R3-042-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The researchers claimed that a minibus would fill the hall.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The researchers did not claim that a minibus would fill the hall.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage states that the researchers did not make that claim.",
+        "improve": "Transport was mentioned as a barrier, not as a proven solution.",
+        "avoid": "Do not choose Not Given when the writer directly denies the claim.",
+        "tip": "Watch for careful wording about what researchers did not say."
+      }
+    },
+    {
+      "id": "R3-042-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes St Benedict is the oldest church in Norwich.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "opened a memory cafe in the side hall of St Benedict church on Oak Street",
+        "trap": "missing information",
+        "whyWrong": "The church is named as the venue. Its age compared with other Norwich churches is not discussed.",
+        "improve": "If the passage never ranks the church, the statement is Not Given.",
+        "avoid": "Do not choose NO unless the writer contradicts the claim.",
+        "tip": "NOT GIVEN means the writer does not address the point."
+      }
+    },
+    {
+      "id": "R3-042-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "Why had several daughters stopped going to ordinary cafes?",
+      "answer": "B",
+      "explanation": {
+        "evidence": "several daughters said they had stopped going to ordinary cafes because a spilled cup drew stares",
+        "trap": "paraphrase",
+        "whyWrong": "They stopped because a spilled cup drew stares in ordinary cafes.",
+        "improve": "Eliminate options the passage does not give as the daughters' reason.",
+        "avoid": "Do not choose the heating-bill option; that belongs to the church treasurer.",
+        "tip": "The correct option paraphrases the reason given in paragraph B."
+      },
+      "options": [
+        "A The tea in ordinary cafes was too expensive",
+        "B A spilled cup drew stares",
+        "C Ordinary cafes refused to play songs from the 1950s"
+      ]
+    },
+    {
+      "id": "R3-042-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "The three rooms that continued kept a single weekly ______.",
+      "answer": "slot",
+      "explanation": {
+        "evidence": "The three rooms that continued were the ones that kept a single weekly slot",
+        "trap": "paraphrase",
+        "whyWrong": "The surviving rooms kept a single weekly slot.",
+        "improve": "Find the sentence about the three rooms that continued.",
+        "avoid": "Do not write logo, which those rooms refused.",
+        "tip": "The gap needs the noun that follows weekly."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-042-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Within eighteen months ______ of the eight rooms had closed.",
+      "answer": "five",
+      "explanation": {
+        "evidence": "Within eighteen months five of the eight rooms had closed.",
+        "trap": "distractor",
+        "whyWrong": "Five of the eight rooms closed. Three continued.",
+        "improve": "Match the number to the rooms that closed, not to the rooms that continued.",
+        "avoid": "Do not write eight, which is the number of market towns in the scheme.",
+        "tip": "Stay inside the one-word limit."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-042-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a social worker visit the Norwich cafe?",
+      "answer": "2014",
+      "explanation": {
+        "evidence": "A social worker who visited in 2014 wrote that the cafe did useful work",
+        "trap": "distractor",
+        "whyWrong": "The social worker visited in 2014. The carers' survey was in 2016.",
+        "improve": "Match the year to the social worker, not to the later survey.",
+        "avoid": "Do not copy 2016 or 2019.",
+        "tip": "Long passages often contain more than one date."
+      },
+      "wordLimit": 1
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

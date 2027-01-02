@@ -1,1 +1,276 @@
-{"id": "R3-021", "skill": "reading", "section": 3, "title": "Noticeboards in local life", "scenario": "A long passage about noticeboards.", "texts": [{"id": "R3-021-P", "title": "Noticeboards in local life", "kind": "passage", "body": "Noticeboards in Bristol\n\nA\nIn 2013, local people began keeping notes on noticeboards in Bristol. Jamal Khan pointed out that the noticeboard by reception closes at 15.10 on Friday, so later questions from Hannah Mensah go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK2101. The Bristol team keeps spare copies of the printed timetable at the covered bay outside in case a noticeboards booking changes. The note for this visit also mentions Harbour Road and booking reference BK2111.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Before the February visit in Bristol, Jamal Khan asked for a short covering note to be checked against the booking in Sofia Clarke's name. The note for this visit also mentions Station Approach and booking reference BK2102. If a contact number is missing, Jamal Khan explained, the Bristol desk can discuss noticeboards but cannot finish the booking for Callum Khan. The note for this visit also mentions Station Approach and booking reference BK2112.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Grace Begum telephoned the Bristol office in April and was told to wait at the covered bay outside. The note for this visit also mentions Victoria Avenue and booking reference BK2103. Jamal Khan mentioned a Friday queue at the room at the end of the corridor, usually worst just before 10.05, when Hassan Nowak and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK2113.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that noticeboards caused that skill. Jamal Khan wrote that Aisha Fraser can leave a passport photograph at the desk nearest the window any time before 9.15 on Tuesday. The note for this visit also mentions Church Path and booking reference BK2104. For the noticeboards visit in Bristol, Jamal Khan recommended that Leo Campbell arrive with a proof of address and wait at the side entrance. The note for this visit also mentions Church Path and booking reference BK2114.\n\nE\nPolicy writers must decide whether noticeboards is ordinary infrastructure for Bristol. The August note for Chloe Duffy says the appointment in Bristol moved to 10.05, beside the room at the end of the corridor. The note for this visit also mentions Oak Crescent and booking reference BK2105. Jamal Khan said the 13.20 slot on Monday is kept for Daniel Silva, who already sent the appointment card to the Bristol office. The note for this visit also mentions Oak Crescent and booking reference BK2115.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Jamal Khan confirmed that Mei Iqbal should carry a named folder when asking about the noticeboards arrangements in Bristol. The note for this visit also mentions Market Square and booking reference BK2106. Jamal Khan reminded everyone that Ryan Ahmed's papers should include a spare set of keys, dated and easy to read. The note for this visit also mentions Market Square and booking reference BK2116.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Jamal Khan added that Fatima Owens should bring the previous receipt before 13.20 on Friday. The note for this visit also mentions Quay Side and booking reference BK2107. Jamal Khan pointed out that the noticeboard by reception closes at 15.10 on Wednesday, so later questions from Ibrahim Brennan go to the main desk. The note for this visit also mentions Quay Side and booking reference BK2117. Priya Fraser can leave a list of questions at the quiet waiting area when arriving early for the noticeboards visit in Bristol. The note for this visit also mentions Mill Lane and booking reference BK2140. On Wednesday in August, Jamal Khan said, Hannah Duffy should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions Harbour Road and booking reference BK2141. Jamal Khan asked Sofia Iqbal to bring a signed consent slip and to read the Bristol notice before asking about noticeboards. The note for this visit also mentions Station Approach and booking reference BK2142. The Bristol team keeps spare copies of the printed timetable at the covered bay outside in case a noticeboards booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK2143."}], "questions": [{"id": "R3-021-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-021-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-021-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-021-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-021-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-021-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-021-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-021-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-021-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-021-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-021-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-021-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-021-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2013", "explanation": {"evidence": "In 2013", "trap": "distractor", "whyWrong": "The notes began in 2013.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2013", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2013."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-021",
+  "skill": "reading",
+  "section": 3,
+  "title": "Noticeboards in local life",
+  "scenario": "A long passage about noticeboards.",
+  "texts": [
+    {
+      "id": "R3-021-P",
+      "title": "Noticeboards and the paper that still organises a parish week",
+      "kind": "passage",
+      "body": "Noticeboards and the paper that still organises a parish week\n\nA\nFor much of the last century, a British parish learned about a bus change, a jumble sale or a lost dog from paper pinned outside a church, a shop or a village hall. Online calendars later took some of that work, yet many outdoor boards were still treated as decoration rather than as ordinary local information. In Norwich, a rotting board outside a church hall in Thorpe Hamlet was replaced in 2014 after residents told the parish clerk they had missed a cancelled lunch club and a Saturday bus change. The new board was small and set high on the wall. Notices faded within a fortnight, and after several complaints that the board looked untidy the churchwardens nearly took it down before the summer fete.\n\nB\nThe board stayed because a volunteer began reading the week's notices aloud at the Tuesday lunch club, and because the post office pinned a copy of the bus change beside the stamp drawer. A leaflet about the parish website drew almost no new readers. Later interviews found that many regular readers had started using the board because a neighbour had pointed to a particular notice, not because they had searched online. That pattern does not show that lunch-club reading caused the later rise in attention. It does show that a public notice can stay unread by anyone who never pauses at that particular wall.\n\nC\nWhen the parish later asked the council for a grant to add a second board, the form wanted the number of notices posted, the number of complaints and the cost of the timber. Those figures were simple to enter. They could not capture the newcomer who found a toddler group, the relief of an older resident who learned that the lunch club had moved indoors, or the decision to attend a meeting because the date had stayed visible for a fortnight. A clerk later wrote that the form rewarded counted sheets, while a first useful notice for a newcomer was awkward to tally.\n\nD\nCritics sometimes argue that paper notices look messy, blow away, or serve only people who already walk past the church. Regular readers reject that picture. For them a noticeboard is everyday public kit: it sits beside the gate and the bus stop. Later inspections refused a sentimental account of the first months. The board had no cover, the pins had rusted, and several sheets had blown into the hedge after a wet weekend. Noting those faults did not lead the inspectors to recommend removal. It led them to ask for a cover, rust-proof pins and a weekly check for out-of-date paper.\n\nE\nA 2020 survey of regular readers in three East Anglian parishes found that many could name the next three local events without looking at a phone. People who relied only on a council website could rarely name the same events. The authors were careful: the survey does not prove the board caused that knowledge. People who already walked past the church may simply have been more likely to notice a sheet. Even so, the results challenged the idea that a noticeboard is only a leftover from a slower age. Readers were learning a weekly map of the parish, organised around halls, buses and the dates that still mattered if a phone battery failed.\n\nF\nNot every modernisation succeeded. Two ambitious schemes replaced paper with digital screens and promised instant updates, then struggled to keep the screens current when the volunteer editor moved away. The boards that lasted were modest. They stayed in the same place for several years, changed notices on a published day that readers trusted, and asked a volunteer to remove expired sheets each Monday. Grand screen launches photographed well in a parish magazine. The quieter covered boards were the ones still read five winters later.\n\nG\nParish councils now have to decide whether a noticeboard is decoration or ordinary local information. A clearer heading, a later evening light and a shared indoor copy at the post office can help. Users in the Thorpe Hamlet interviews still wanted a person at the post office who could explain a notice without a formal enquiry. A volunteer who checked the board on Monday mornings was mentioned more often than a new parish app. The writers concluded that a parish week works best when paper notices are treated as public information, not as clutter to be cleared after a complaint.\n\nThe practical lesson from Thorpe Hamlet is modest. A noticeboard does not need a digital screen or a launch photo. It needs a board that stays in the same place long enough for residents to trust the paper, a volunteer who removes expired sheets, and a parish willing to keep the board when the first month looks untidy. Parishes that treat the board as a leftover often remove it just as newcomers start to depend on a visible date. Parishes that treat it as ordinary local information give people time to find a lunch club, a bus change or a toddler group without a phone in the rain.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-021-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about parish apps",
+        "ii Why phones improve local knowledge",
+        "iii A fragile first replacement noticeboard",
+        "iv When grant forms missed a first useful notice",
+        "v Why every later screen scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest covered boards that stayed in use",
+        "viii Learning a weekly map of the parish",
+        "ix How readers actually started using the board"
+      ],
+      "explanation": {
+        "evidence": "after several complaints that the board looked untidy the churchwardens nearly took it down before the summer fete",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain replacement of the Thorpe Hamlet board.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word board.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-021-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about parish apps",
+        "ii Why phones improve local knowledge",
+        "iii A fragile first replacement noticeboard",
+        "iv When grant forms missed a first useful notice",
+        "v Why every later screen scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest covered boards that stayed in use",
+        "viii Learning a weekly map of the parish",
+        "ix How readers actually started using the board"
+      ],
+      "explanation": {
+        "evidence": "many regular readers had started using the board because a neighbour had pointed to a particular notice, not because they had searched online",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about lunch-club reading and post-office copies.",
+        "improve": "Look at how people started using the board, not at the later survey.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-021-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about parish apps",
+        "ii Why phones improve local knowledge",
+        "iii A fragile first replacement noticeboard",
+        "iv When grant forms missed a first useful notice",
+        "v Why every later screen scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest covered boards that stayed in use",
+        "viii Learning a weekly map of the parish",
+        "ix How readers actually started using the board"
+      ],
+      "explanation": {
+        "evidence": "the form rewarded counted sheets, while a first useful notice for a newcomer was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the grant form missed useful notices for newcomers.",
+        "improve": "The paragraph is about measurement, not about rusted pins.",
+        "avoid": "Do not pick a heading about removal; the parish was asking for a second board.",
+        "tip": "Counted sheets versus a first useful notice is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-021-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about parish apps",
+        "ii Why phones improve local knowledge",
+        "iii A fragile first replacement noticeboard",
+        "iv When grant forms missed a first useful notice",
+        "v Why every later screen scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest covered boards that stayed in use",
+        "viii Learning a weekly map of the parish",
+        "ix How readers actually started using the board"
+      ],
+      "explanation": {
+        "evidence": "Later inspections refused a sentimental account of the first months.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a sentimental story and lists early faults.",
+        "improve": "Note that the inspectors still wanted the board improved, not removed.",
+        "avoid": "Do not choose a removal heading; the inspectors did not recommend removal.",
+        "tip": "Refusing sentiment is not the same as declaring the board finished."
+      }
+    },
+    {
+      "id": "R3-021-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about parish apps",
+        "ii Why phones improve local knowledge",
+        "iii A fragile first replacement noticeboard",
+        "iv When grant forms missed a first useful notice",
+        "v Why every later screen scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest covered boards that stayed in use",
+        "viii Learning a weekly map of the parish",
+        "ix How readers actually started using the board"
+      ],
+      "explanation": {
+        "evidence": "The boards that lasted were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed digital screens with modest covered boards that lasted.",
+        "improve": "The paragraph is about what survived, not about event knowledge.",
+        "avoid": "Do not choose 'why every later screen scheme failed'; some boards lasted.",
+        "tip": "A heading that says every screen scheme failed is too strong."
+      }
+    },
+    {
+      "id": "R3-021-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a first useful notice for a newcomer was easy to record on the grant form.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a first useful notice for a newcomer was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "The clerk said a first useful notice for a newcomer was awkward to tally.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-021-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the replacement board already had a cover.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The board had no cover",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the board had no cover.",
+        "improve": "Look at paragraph D for the condition of the early board.",
+        "avoid": "Do not confuse later requests for a cover with a claim that a cover was already fitted.",
+        "tip": "A missing cover contradicts the claim that the board already had one."
+      }
+    },
+    {
+      "id": "R3-021-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks online calendars should be banned in every parish.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Online calendars later took some of that work, yet many outdoor boards were still treated as decoration rather than as ordinary local information.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage says online calendars took some of the work, but it never says they should be banned.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a description of changing habits as a ban on calendars.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-021-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a clearer heading can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A clearer heading, a later evening light and a shared indoor copy at the post office can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a clearer heading can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-021-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Thorpe Hamlet interviewees still want?",
+      "answer": "A",
+      "options": [
+        "A A person at the post office who could explain a notice without a formal enquiry",
+        "B A sentimental account of the first months",
+        "C Digital screens with instant updates"
+      ],
+      "explanation": {
+        "evidence": "Users in the Thorpe Hamlet interviews still wanted a person at the post office who could explain a notice without a formal enquiry.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted an informal person to explain a notice.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the sentimental option; later inspections refused a sentimental account of the first months.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-021-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting boards changed notices on a published day that readers ______.",
+      "answer": "trusted",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "changed notices on a published day that readers trusted",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says readers trusted the published day.",
+        "improve": "Find the sentence about boards that lasted.",
+        "avoid": "Do not write modest, which describes the boards rather than the day.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-021-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later struggled to ______.",
+      "answer": "keep the screens current",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then struggled to keep the screens current when the volunteer editor moved away",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to keep the screens current.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write volunteer editor, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-021-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year was a rotting board outside a church hall in Thorpe Hamlet replaced?",
+      "answer": "2014",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a rotting board outside a church hall in Thorpe Hamlet was replaced in 2014",
+        "trap": "distractor",
+        "whyWrong": "The Thorpe Hamlet board was replaced in 2014. The 2020 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

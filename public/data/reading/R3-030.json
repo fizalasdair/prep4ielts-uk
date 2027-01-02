@@ -1,1 +1,276 @@
-{"id": "R3-030", "skill": "reading", "section": 3, "title": "Village Shops in local life", "scenario": "A long passage about village shops.", "texts": [{"id": "R3-030-P", "title": "Village Shops in local life", "kind": "passage", "body": "Village Shops in Plymouth\n\nA\nIn 1997, local people began keeping notes on village shops in Plymouth. For the village shops visit in Plymouth, Amelia Begum recommended that Jamal Okafor arrive with a passport photograph and wait at the covered bay outside. The note for this visit also mentions Mill Lane and booking reference BK3001. Priya Clarke can leave a proof of address at the room at the end of the corridor when arriving early for the village shops visit in Plymouth. The note for this visit also mentions Mill Lane and booking reference BK3011.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Amelia Begum said the 8.40 slot on Wednesday is kept for Noah Hughes, who already sent the booking reference to the Plymouth office. The note for this visit also mentions Harbour Road and booking reference BK3002. On Monday in July, Amelia Begum said, Hannah Begum should arrive at 10.05 and wait at the side entrance. The note for this visit also mentions Harbour Road and booking reference BK3012.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Amelia Begum reminded everyone that Callum Khan's papers should include a named folder, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK3003. Amelia Begum asked Sofia Fraser to bring a spare set of keys and to read the Plymouth notice before asking about village shops. The note for this visit also mentions Station Approach and booking reference BK3013.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that village shops caused that skill. Amelia Begum pointed out that the side entrance closes at 10.05 on Friday, so later questions from Hassan Nowak go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK3004. The Plymouth team keeps spare copies of the concession letter at the quiet waiting area in case a village shops booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK3014.\n\nE\nPolicy writers must decide whether village shops is ordinary infrastructure for Plymouth. Before the May visit in Plymouth, Amelia Begum asked for a list of questions to be checked against the booking in Leo Campbell's name. The note for this visit also mentions Church Path and booking reference BK3005. If a short covering note is missing, Amelia Begum explained, the Plymouth desk can discuss village shops but cannot finish the booking for Aisha Iqbal. The note for this visit also mentions Church Path and booking reference BK3015.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Daniel Silva telephoned the Plymouth office in July and was told to wait at the quiet waiting area. The note for this visit also mentions Oak Crescent and booking reference BK3006. Amelia Begum mentioned a Friday queue at the small office behind the counter, usually worst just before 15.10, when Chloe Owens and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK3016.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Amelia Begum wrote that Ryan Ahmed can leave a signed consent slip at the noticeboard by reception any time before 14.45 on Tuesday. The note for this visit also mentions Market Square and booking reference BK3007. For the village shops visit in Plymouth, Amelia Begum recommended that Mei Shah arrive with a passport photograph and wait at the covered bay outside. The note for this visit also mentions Market Square and booking reference BK3017. The March note for Oliver Nowak says the appointment in Plymouth moved to 15.10, beside the small office behind the counter. The note for this visit also mentions King Street and booking reference BK3040. Amelia Begum confirmed that Jamal Campbell should carry a contact number when asking about the village shops arrangements in Plymouth. The note for this visit also mentions Mill Lane and booking reference BK3041. Amelia Begum added that Noah Silva should bring the staff pass before 8.40 on Monday. The note for this visit also mentions Harbour Road and booking reference BK3042."}], "questions": [{"id": "R3-030-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-030-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-030-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-030-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-030-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-030-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-030-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-030-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-030-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-030-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-030-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-030-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-030-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1997", "explanation": {"evidence": "In 1997", "trap": "distractor", "whyWrong": "The notes began in 1997.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1997", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1997."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-030",
+  "skill": "reading",
+  "section": 3,
+  "title": "Village Shops in local life",
+  "scenario": "A long passage about village shops.",
+  "texts": [
+    {
+      "id": "R3-030-P",
+      "title": "The counter that stayed open: village shops in Caldbeck",
+      "kind": "passage",
+      "body": "The counter that stayed open: village shops in Caldbeck\n\nA\nFor much of the late twentieth century, a village shop in northern England was treated as a private business that could close without much public fuss. Older residents who could not drive often found that the nearest counter had become a holiday let or a locked front room. In Caldbeck, a Cumbrian village below the northern fells, the last independent shop shut in 2006 after the owners retired and no buyer appeared. The post office counter went with it. After one winter of longer car journeys, a group of residents nearly concluded that a village shop was no longer wanted.\n\nB\nThe shop returned because a retired nurse named Jean Hetherington started collecting pledges at the church door, and because the parish magazine printed a simple list of what people still needed to buy locally. A glossy rural development leaflet said almost nothing about daily bread and stamps. Later conversations found that many older residents had first heard of the rescue plan from a neighbour or a milk-round driver, rather than from the district council website. That pattern does not show that parish talk caused the later share offer. It does show that losing a counter can change how people organise a morning, even if the village street itself remains open.\n\nC\nWhen the community company applied for a start-up grant, the form asked for share totals, projected turnover and the cost of fitting a new fridge. Those figures were easy to type into the company accounts. They could not record the extra hour an older resident needed to reach the next town, the confidence to collect a prescription locally, or the decision to stay in the village on a wet afternoon. Company secretary Owen Birkett later wrote that the returns rewarded counted shares, while a usable daily counter was awkward to record.\n\nD\nCritics of community shops sometimes argue that they survive only on nostalgia and volunteer labour, and that a supermarket delivery van can replace them. Regular customers reject that picture. For them the shop is ordinary village equipment: it stands between the church gate and the telephone box. Later accounts of the first year refused a golden picture of the old family business. The stockroom was damp, the till jammed, and several volunteers had never used a barcode scanner. Recording those faults did not persuade the committee to close the shop. It led them to ask for a dehumidifier, a simpler till and a short training session before a first shift.\n\nE\nA 2018 survey of regular customers at community shops in Caldbeck, Hesket Newmarket and Ireby found that many could name the days when bread arrived and the hours when the post office counter was staffed. Occasional customers were less able to do so. The authors stayed cautious: the result does not show that using the shop caused that knowledge. People who already walked through the village may simply have noticed the opening times. Even so, the survey challenged the idea that a village shop is only a convenience for people without cars. Customers were learning a small local timetable, built around deliveries, pension days and the hour when newspapers arrived.\n\nF\nNot every rescue succeeded. Two neighbouring villages opened larger shops with cafe tables and evening hours, then discovered that unpaid helpers drifted away once the opening week was over. The shops that lasted kept a narrower range. They stayed in the same stone building for several years, printed opening times that residents believed, and asked suppliers to deliver before ten so that a volunteer could check the bread. A cafe corner looked attractive in a funding bid. The plainer counters were the ones still selling milk five winters later.\n\nG\nParish councils now have to decide whether a village shop is a sentimental extra or ordinary rural infrastructure. A clearer sign on the door, an extra Saturday hour and a labelled shelf for prescriptions can help. Customers interviewed in Caldbeck still wanted someone behind the counter who could explain a parcel without a written request. A named helper on weekday mornings was mentioned more often than any plan to list stock online. The writers concluded that village shopping works best when the counter is treated as part of everyday life, rather than as a last resort for people who cannot drive.\n\nThe practical lesson from Caldbeck is modest. A village shop does not need a campaign slogan or a launch photograph with a mayor. It needs a counter that remains in the same building long enough for residents to trust it, a volunteer who can work the till, and a community willing to keep the lights on when the first winter looks thin. Villages that treat the shop as a pilot often close it just as older residents begin to plan their week around it. Villages that treat it as ordinary local equipment give people time to buy bread, collect a parcel or post a letter without leaving the valley."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-030-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i Why every rescued shop closed after one winter",
+        "ii How residents actually heard about the Caldbeck rescue",
+        "iii A village left without a counter after 2006",
+        "iv Why delivery vans replaced the need for a shop",
+        "v What a start-up form could not record about a daily counter",
+        "vi Faults in the first year that the committee chose to fix",
+        "vii A survey of customers who knew bread days and post office hours",
+        "viii Why a modest stone building outlasted larger cafe shops",
+        "ix What Caldbeck customers still wanted behind the counter"
+      ],
+      "explanation": {
+        "evidence": "the last independent shop shut in 2006 after the owners retired and no buyer appeared",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the closure of the last independent shop in Caldbeck.",
+        "improve": "Choose the heading that covers the origin story, not a later survey.",
+        "avoid": "Do not pick a heading about a later rescue failure; the shop returned.",
+        "tip": "The opening paragraph is about the missing shop, not about grant forms."
+      }
+    },
+    {
+      "id": "R3-030-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "options": [
+        "i Why every rescued shop closed after one winter",
+        "ii How residents actually heard about the Caldbeck rescue",
+        "iii A village left without a counter after 2006",
+        "iv Why delivery vans replaced the need for a shop",
+        "v What a start-up form could not record about a daily counter",
+        "vi Faults in the first year that the committee chose to fix",
+        "vii A survey of customers who knew bread days and post office hours",
+        "viii Why a modest stone building outlasted larger cafe shops",
+        "ix What Caldbeck customers still wanted behind the counter"
+      ],
+      "explanation": {
+        "evidence": "many older residents had first heard of the rescue plan from a neighbour or a milk-round driver, rather than from the district council website",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about word of mouth, including Jean Hetherington collecting pledges.",
+        "improve": "Look at how people found the rescue plan, not at the later customer survey.",
+        "avoid": "Do not choose the grant-form heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail such as the glossy leaflet."
+      }
+    },
+    {
+      "id": "R3-030-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why every rescued shop closed after one winter",
+        "ii How residents actually heard about the Caldbeck rescue",
+        "iii A village left without a counter after 2006",
+        "iv Why delivery vans replaced the need for a shop",
+        "v What a start-up form could not record about a daily counter",
+        "vi Faults in the first year that the committee chose to fix",
+        "vii A survey of customers who knew bread days and post office hours",
+        "viii Why a modest stone building outlasted larger cafe shops",
+        "ix What Caldbeck customers still wanted behind the counter"
+      ],
+      "explanation": {
+        "evidence": "Recording those faults did not persuade the committee to close the shop.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D lists a damp stockroom, a jammed till and untrained volunteers, then describes the requested fixes.",
+        "improve": "Note that the writer still wanted the shop improved, not ended.",
+        "avoid": "Do not choose a failure heading; the committee did not close the shop.",
+        "tip": "Listing faults is not the same as declaring the shop finished."
+      }
+    },
+    {
+      "id": "R3-030-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i Why every rescued shop closed after one winter",
+        "ii How residents actually heard about the Caldbeck rescue",
+        "iii A village left without a counter after 2006",
+        "iv Why delivery vans replaced the need for a shop",
+        "v What a start-up form could not record about a daily counter",
+        "vi Faults in the first year that the committee chose to fix",
+        "vii A survey of customers who knew bread days and post office hours",
+        "viii Why a modest stone building outlasted larger cafe shops",
+        "ix What Caldbeck customers still wanted behind the counter"
+      ],
+      "explanation": {
+        "evidence": "many could name the days when bread arrived and the hours when the post office counter was staffed",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E reports the 2018 survey of regular customers.",
+        "improve": "The paragraph is about later knowledge, not about the 2006 closure.",
+        "avoid": "Do not treat the authors' caution as proof that using the shop caused that knowledge.",
+        "tip": "A survey paragraph usually names places, a year and a careful limit."
+      }
+    },
+    {
+      "id": "R3-030-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "viii",
+      "options": [
+        "i Why every rescued shop closed after one winter",
+        "ii How residents actually heard about the Caldbeck rescue",
+        "iii A village left without a counter after 2006",
+        "iv Why delivery vans replaced the need for a shop",
+        "v What a start-up form could not record about a daily counter",
+        "vi Faults in the first year that the committee chose to fix",
+        "vii A survey of customers who knew bread days and post office hours",
+        "viii Why a modest stone building outlasted larger cafe shops",
+        "ix What Caldbeck customers still wanted behind the counter"
+      ],
+      "explanation": {
+        "evidence": "They stayed in the same stone building for several years, printed opening times that residents believed",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed larger shops with smaller counters that kept the same building.",
+        "improve": "The paragraph is about what survived, not about customer surveys.",
+        "avoid": "Do not choose the heading that says every rescued shop closed; quieter counters were still selling milk.",
+        "tip": "A heading that says every shop closed is too strong."
+      }
+    },
+    {
+      "id": "R3-030-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a usable daily counter was easy to record on the grant returns.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a usable daily counter was awkward to record",
+        "trap": "paraphrase",
+        "whyWrong": "Owen Birkett wrote that a usable daily counter was awkward to record.",
+        "improve": "Match the statement to the view reported in paragraph C.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-030-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the first-year stockroom was dry.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The stockroom was damp",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the stockroom was damp.",
+        "improve": "Look at paragraph D for the condition of the first year.",
+        "avoid": "Do not confuse a later request for a dehumidifier with a claim that the stockroom was already dry.",
+        "tip": "A description of a damp stockroom contradicts dry."
+      }
+    },
+    {
+      "id": "R3-030-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Jean Hetherington later became company secretary.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "The shop returned because a retired nurse named Jean Hetherington started collecting pledges at the church door",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Hetherington as a retired nurse who collected pledges and does not say whether she became company secretary.",
+        "improve": "Separate a named volunteer from a later role that the article never mentions.",
+        "avoid": "Do not choose NO only because a secretary role is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-030-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a clearer sign on the door can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A clearer sign on the door, an extra Saturday hour and a labelled shelf for prescriptions can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a clearer sign on the door can help.",
+        "improve": "Find the sentence that lists practical improvements in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-030-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Caldbeck interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A mayor at the shop launch",
+        "B Someone behind the counter who could explain a parcel without a written request",
+        "C Cafe tables and evening hours"
+      ],
+      "explanation": {
+        "evidence": "Customers interviewed in Caldbeck still wanted someone behind the counter who could explain a parcel without a written request.",
+        "trap": "wrong-option",
+        "whyWrong": "Customers wanted informal advice about a parcel. Cafe tables belonged to larger shops whose unpaid helpers drifted away.",
+        "improve": "Eliminate options the passage links to failed launches or to a mayor.",
+        "avoid": "Do not choose the cafe tables; those shops lost helpers after the opening week.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-030-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects asked suppliers to deliver before ten so that a volunteer could ______.",
+      "answer": "check the bread",
+      "wordLimit": 3,
+      "explanation": {
+        "evidence": "asked suppliers to deliver before ten so that a volunteer could check the bread",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says lasting projects asked suppliers to deliver before ten so that a volunteer could check the bread.",
+        "improve": "Find the sentence about the smaller projects that lasted.",
+        "avoid": "Do not write sell milk, which describes the quieter counters five winters later.",
+        "tip": "The gap needs the three-word action that completes the summary."
+      }
+    },
+    {
+      "id": "R3-030-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two neighbouring villages later discovered that unpaid helpers ______ once the opening week was over.",
+      "answer": "drifted away",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "then discovered that unpaid helpers drifted away once the opening week was over",
+        "trap": "paraphrase",
+        "whyWrong": "The larger shops found that unpaid helpers drifted away after the opening week.",
+        "improve": "Copy the verb phrase that follows helpers.",
+        "avoid": "Do not write opening week, which is the timing, not what the helpers did.",
+        "tip": "Stay inside the two-word limit."
+      }
+    },
+    {
+      "id": "R3-030-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the last independent shop in Caldbeck shut?",
+      "answer": "2006",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "the last independent shop shut in 2006",
+        "trap": "distractor",
+        "whyWrong": "The Caldbeck shop shut in 2006. The 2018 date belongs to the later survey.",
+        "improve": "Match the year to the event named in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

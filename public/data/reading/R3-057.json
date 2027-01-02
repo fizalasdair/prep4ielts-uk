@@ -1,1 +1,276 @@
-{"id": "R3-057", "skill": "reading", "section": 3, "title": "Repair Vouchers in local life", "scenario": "A long passage about repair vouchers.", "texts": [{"id": "R3-057-P", "title": "Repair Vouchers in local life", "kind": "passage", "body": "Repair Vouchers in Hull\n\nA\nIn 1999, local people began keeping notes on repair vouchers in Hull. The December note for Ibrahim Mensah says the appointment in Hull moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions Quay Side and booking reference BK5701. Ryan Khan said the 13.20 slot on Wednesday is kept for Fatima Hughes, who already sent the previous receipt to the Hull office. The note for this visit also mentions Quay Side and booking reference BK5711.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Ryan Khan confirmed that Ben Clarke should carry a proof of address when asking about the repair vouchers arrangements in Hull. The note for this visit also mentions Forge Lane and booking reference BK5702. Ryan Khan reminded everyone that Lucy Khan's papers should include a list of questions, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK5712.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Ryan Khan added that Amelia Begum should bring the appointment card before 13.20 on Monday. The note for this visit also mentions King Street and booking reference BK5703. Ryan Khan pointed out that the room at the end of the corridor closes at 15.10 on Friday, so later questions from Oliver Nowak go to the main desk. The note for this visit also mentions King Street and booking reference BK5713.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that repair vouchers caused that skill. Priya Fraser can leave a spare set of keys at the desk nearest the window when arriving early for the repair vouchers visit in Hull. The note for this visit also mentions Mill Lane and booking reference BK5704. Before the February visit in Hull, Ryan Khan asked for a signed consent slip to be checked against the booking in Jamal Campbell's name. The note for this visit also mentions Mill Lane and booking reference BK5714.\n\nE\nPolicy writers must decide whether repair vouchers is ordinary infrastructure for Hull. On Wednesday in August, Ryan Khan said, Hannah Duffy should arrive at 15.10 and wait at the room at the end of the corridor. The note for this visit also mentions Harbour Road and booking reference BK5705. Noah Silva telephoned the Hull office in April and was told to wait at the first-floor desk. The note for this visit also mentions Harbour Road and booking reference BK5715.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Ryan Khan asked Sofia Iqbal to bring a short covering note and to read the Hull notice before asking about repair vouchers. The note for this visit also mentions Station Approach and booking reference BK5706. Ryan Khan wrote that Callum Ahmed can leave a contact number at the quiet waiting area any time before 9.15 on Tuesday. The note for this visit also mentions Station Approach and booking reference BK5716.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. The Hull team keeps spare copies of the induction sheet at the first-floor desk in case a repair vouchers booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK5707. The August note for Hassan Brennan says the appointment in Hull moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions Victoria Avenue and booking reference BK5717. If a passport photograph is missing, Ryan Khan explained, the Hull desk can discuss repair vouchers but cannot finish the booking for Ryan Fraser. The note for this visit also mentions Market Square and booking reference BK5740. Ryan Khan mentioned a Wednesday queue at the noticeboard by reception, usually worst just before 10.05, when Ibrahim Duffy and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK5741. For the repair vouchers visit in Hull, Ryan Khan recommended that Ben Iqbal arrive with a named folder and wait at the small office behind the counter. The note for this visit also mentions Forge Lane and booking reference BK5742."}], "questions": [{"id": "R3-057-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-057-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-057-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-057-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-057-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-057-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-057-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-057-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-057-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-057-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-057-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-057-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-057-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1999", "explanation": {"evidence": "In 1999", "trap": "distractor", "whyWrong": "The notes began in 1999.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1999", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1999."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-057",
+  "skill": "reading",
+  "section": 3,
+  "title": "Repair Vouchers in local life",
+  "scenario": "A long passage about repair vouchers.",
+  "texts": [
+    {
+      "id": "R3-057-P",
+      "title": "Repair vouchers and the jobs that never reach a workbench",
+      "kind": "passage",
+      "body": "Repair vouchers and the jobs that never reach a workbench\n\nA\nWhen a washing machine failed in a rented flat on Melbourne Road in Leicester in March 2019, the tenant faced a choice that many households already knew. The landlord offered to replace the machine with a cheaper model and raise the rent by a few pounds. A local repairer quoted eighty pounds for a new pump and an hour of labour. The tenant could not pay that sum in the same week as the energy bill, so the machine went into a skip. Two streets away, a volunteer at a Saturday repair stall on Belgrave Road heard the story and began asking how many kettles, coats and cookers were being discarded because the first repair quote sat just beyond a weekly wage.\n\nB\nThe Belgrave stall had been mending toasters and hemming trousers for three years, yet it could not take on sealed appliances that needed a qualified engineer. In September 2019 the city council agreed a small trial of repair vouchers. Each voucher was worth forty pounds towards labour at a listed workshop. Parts were not covered. The voucher expired after ninety days. Officers hoped the short life would stop people holding paper they never used. In practice, many households spent the first month finding a repairer who would accept the voucher, then discovered that the part they needed would not arrive before the expiry date. By the following June, almost a third of the issued vouchers had lapsed unused.\n\nC\nIndependent repairers were willing to join the list, but they set conditions. Hamid Qureshi, who ran an electrical workshop on Green Lane Road, accepted kettles, lamps and vacuum cleaners. He declined washing machines older than twelve years, because pumps and door seals were often no longer made. A cobbler on Catherine Street welcomed shoe repairs and said the voucher finally made resoling cheaper than buying a new pair. Tailors were slower to join. Several said a forty-pound labour payment did not cover the time needed to alter a coat, and that customers who used vouchers still expected the work to be finished within a week. The trial therefore filled some workshops and left others untouched.\n\nD\nA household survey carried out in 2023 asked why vouchers went unused. The most common answer was not the value of the voucher. People said they did not know which workshops were on the list, they could not book online, or they were embarrassed to take a cheap appliance to a professional. Some renters feared that a landlord would treat a repair request as a complaint. The survey also found that households who already used the Saturday stall were far more likely to redeem a voucher. That pattern does not show that the stall caused people to repair more goods. It does show that a voucher is of little use to someone who has never heard of a repairer willing to take a small job.\n\nE\nIn 2024 the council compared Leicester's labour-only vouchers with a Nottingham scheme that paid up to twenty-five pounds towards parts as well as labour. Nottingham households redeemed a higher share of their vouchers, especially for appliances. Leicester officers argued that parts payments were harder to check and could be spent on upgrades. Repairers in both cities disagreed. They said a labour voucher that left the customer to buy a pump often ended with the appliance in a skip, because the combined cost still exceeded a supermarket replacement. The comparison did not settle the argument about fraud. It did show that a voucher designed around paperwork can miss the actual price of putting a machine back into use.\n\nF\nThe writer of the 2024 review concluded that repair vouchers should be judged by the goods that return to daily use, not by the number of vouchers printed. A parts allowance, a paper booking option and a published list of workshops that accept small jobs would help. The Melbourne Road washing machine was never repaired. The stall on Belgrave Road still opens on Saturdays, and the council still issues vouchers, but the review asked for a simpler path from a broken appliance to a workbench. Households that can already find a repairer and pay for parts will use almost any scheme. Households that cannot need a voucher that covers the whole job, or they will keep replacing what they might have mended. A printed list in the library and at the Saturday stall would reach people who never open a council website.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-057-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i Why Nottingham banned labour-only vouchers",
+        "ii How repairers set limits on the work they would take",
+        "iii A broken machine that never reached a workbench",
+        "iv Why the Saturday stall caused every later repair",
+        "v The ninety-day voucher and the parts that arrived too late",
+        "vi Unused vouchers and the households the list never reached",
+        "vii What the Leicester and Nottingham comparison showed",
+        "viii Why tailors joined the list before cobblers",
+        "ix The writer's case for judging vouchers by goods reused"
+      ],
+      "explanation": {
+        "evidence": "so the machine went into a skip",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A follows a washing machine from a Leicester flat to a skip, which is why a voucher trial later seemed necessary.",
+        "improve": "Read the whole opening story, not only the street names.",
+        "avoid": "Do not choose a heading about Nottingham; that comparison comes later.",
+        "tip": "The first paragraph is about one discarded appliance and the gap it revealed."
+      }
+    },
+    {
+      "id": "R3-057-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "v",
+      "options": [
+        "i Why Nottingham banned labour-only vouchers",
+        "ii How repairers set limits on the work they would take",
+        "iii A broken machine that never reached a workbench",
+        "iv Why the Saturday stall caused every later repair",
+        "v The ninety-day voucher and the parts that arrived too late",
+        "vi Unused vouchers and the households the list never reached",
+        "vii What the Leicester and Nottingham comparison showed",
+        "viii Why tailors joined the list before cobblers",
+        "ix The writer's case for judging vouchers by goods reused"
+      ],
+      "explanation": {
+        "evidence": "the part they needed would not arrive before the expiry date",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains the forty-pound labour voucher, the ninety-day limit and the unused vouchers that followed.",
+        "improve": "Look at how the trial was designed, not at the later household survey.",
+        "avoid": "Do not pick a heading about repairers' conditions; that is paragraph C.",
+        "tip": "Expiry and missing parts are the design problem in this paragraph."
+      }
+    },
+    {
+      "id": "R3-057-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "ii",
+      "options": [
+        "i Why Nottingham banned labour-only vouchers",
+        "ii How repairers set limits on the work they would take",
+        "iii A broken machine that never reached a workbench",
+        "iv Why the Saturday stall caused every later repair",
+        "v The ninety-day voucher and the parts that arrived too late",
+        "vi Unused vouchers and the households the list never reached",
+        "vii What the Leicester and Nottingham comparison showed",
+        "viii Why tailors joined the list before cobblers",
+        "ix The writer's case for judging vouchers by goods reused"
+      ],
+      "explanation": {
+        "evidence": "Independent repairers were willing to join the list, but they set conditions.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C shows workshops joining the list while refusing some jobs.",
+        "improve": "Match the heading to the repairers' limits, not to the council trial dates.",
+        "avoid": "Do not choose the heading that says tailors joined first; the passage says they were slower.",
+        "tip": "Conditions set by workshops are the main point here."
+      }
+    },
+    {
+      "id": "R3-057-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why Nottingham banned labour-only vouchers",
+        "ii How repairers set limits on the work they would take",
+        "iii A broken machine that never reached a workbench",
+        "iv Why the Saturday stall caused every later repair",
+        "v The ninety-day voucher and the parts that arrived too late",
+        "vi Unused vouchers and the households the list never reached",
+        "vii What the Leicester and Nottingham comparison showed",
+        "viii Why tailors joined the list before cobblers",
+        "ix The writer's case for judging vouchers by goods reused"
+      ],
+      "explanation": {
+        "evidence": "a voucher is of little use to someone who has never heard of a repairer willing to take a small job",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D reports why households left vouchers unused, including not knowing the listed workshops.",
+        "improve": "The survey is about unused vouchers, not about the Nottingham comparison.",
+        "avoid": "Do not treat the stall finding as proof that the stall caused more repairs.",
+        "tip": "Unknown workshops and booking barriers sit at the centre of this paragraph."
+      }
+    },
+    {
+      "id": "R3-057-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i Why Nottingham banned labour-only vouchers",
+        "ii How repairers set limits on the work they would take",
+        "iii A broken machine that never reached a workbench",
+        "iv Why the Saturday stall caused every later repair",
+        "v The ninety-day voucher and the parts that arrived too late",
+        "vi Unused vouchers and the households the list never reached",
+        "vii What the Leicester and Nottingham comparison showed",
+        "viii Why tailors joined the list before cobblers",
+        "ix The writer's case for judging vouchers by goods reused"
+      ],
+      "explanation": {
+        "evidence": "Nottingham households redeemed a higher share of their vouchers, especially for appliances.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E compares Leicester's labour-only vouchers with a Nottingham scheme that also paid towards parts.",
+        "improve": "The comparison is the point, not the Saturday stall.",
+        "avoid": "Do not choose a heading that says Nottingham banned labour-only vouchers; the passage does not say that.",
+        "tip": "A higher redemption rate in Nottingham is the contrast to notice."
+      }
+    },
+    {
+      "id": "R3-057-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes the ninety-day limit helped households complete repairs before the voucher expired.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "many households spent the first month finding a repairer who would accept the voucher",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says households lost time finding a repairer and then missed the expiry date.",
+        "improve": "Match the statement to what happened in practice, not to what officers hoped.",
+        "avoid": "Do not choose Not Given when the passage describes the opposite result.",
+        "tip": "NO means the writer's account disagrees with the claim."
+      }
+    },
+    {
+      "id": "R3-057-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Hamid Qureshi accepted washing machines older than twelve years.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "He declined washing machines older than twelve years",
+        "trap": "paraphrase",
+        "whyWrong": "Qureshi declined those machines because parts were often no longer made.",
+        "improve": "Find the sentence about older washing machines.",
+        "avoid": "Do not confuse accepting kettles with accepting every appliance.",
+        "tip": "A declined job contradicts the claim that he accepted it."
+      }
+    },
+    {
+      "id": "R3-057-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Hamid Qureshi later closed his workshop on Green Lane Road.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Hamid Qureshi, who ran an electrical workshop on Green Lane Road, accepted kettles, lamps and vacuum cleaners.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage describes Qureshi's workshop and the jobs he accepted. It never says he later closed the workshop.",
+        "improve": "Check whether the writer comments on the later fate of the workshop.",
+        "avoid": "Do not choose No unless the writer disagrees with the claim.",
+        "tip": "NOT GIVEN means the passage does not answer the question."
+      }
+    },
+    {
+      "id": "R3-057-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a paper booking option would help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A parts allowance, a paper booking option and a published list of workshops that accept small jobs would help.",
+        "trap": "paraphrase",
+        "whyWrong": "The review writer, whose conclusion the passage reports, says a paper booking option would help.",
+        "improve": "Find the sentence that lists practical changes.",
+        "avoid": "Do not choose Not Given when the passage makes the point directly.",
+        "tip": "YES agrees with the view stated in the closing paragraph."
+      }
+    },
+    {
+      "id": "R3-057-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did several tailors say about the forty-pound labour payment?",
+      "answer": "B",
+      "options": [
+        "A It covered the time needed to alter a coat",
+        "B It did not cover the time needed to alter a coat",
+        "C It made resoling cheaper than buying new shoes"
+      ],
+      "explanation": {
+        "evidence": "Several said a forty-pound labour payment did not cover the time needed to alter a coat",
+        "trap": "wrong-option",
+        "whyWrong": "Tailors said the payment did not cover the time needed to alter a coat.",
+        "improve": "Eliminate options that belong to the cobbler or that reverse the tailors' view.",
+        "avoid": "Do not choose the resoling option; that was the cobbler's comment.",
+        "tip": "The correct option paraphrases the tailors' complaint."
+      }
+    },
+    {
+      "id": "R3-057-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Each voucher was worth forty pounds towards ______ at a listed workshop.",
+      "answer": "labour",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Each voucher was worth forty pounds towards labour at a listed workshop.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the voucher paid towards labour.",
+        "improve": "Copy the word that follows towards.",
+        "avoid": "Do not write parts; the next sentence says parts were not covered.",
+        "tip": "The gap needs one word from the trial rules."
+      }
+    },
+    {
+      "id": "R3-057-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Nottingham households redeemed a higher share of their vouchers, especially for ______.",
+      "answer": "appliances",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Nottingham households redeemed a higher share of their vouchers, especially for appliances.",
+        "trap": "paraphrase",
+        "whyWrong": "The comparison says the higher share was especially for appliances.",
+        "improve": "Find the Nottingham sentence in the 2024 comparison.",
+        "avoid": "Do not write upgrades, which Leicester officers mentioned as a risk.",
+        "tip": "Stay inside the one-word limit."
+      }
+    },
+    {
+      "id": "R3-057-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the city council agree a small trial of repair vouchers?",
+      "answer": "2019",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "In September 2019 the city council agreed a small trial of repair vouchers.",
+        "trap": "distractor",
+        "whyWrong": "The council agreed the trial in 2019. The 2023 date belongs to the household survey.",
+        "improve": "Match the year to the council decision in the question.",
+        "avoid": "Do not copy the survey year or the Nottingham comparison year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

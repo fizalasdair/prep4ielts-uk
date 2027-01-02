@@ -1,1 +1,266 @@
-{"id": "R3-045", "skill": "reading", "section": 3, "title": "Cemetery Paths in local life", "scenario": "A long passage about cemetery paths.", "texts": [{"id": "R3-045-P", "title": "Cemetery Paths in local life", "kind": "passage", "body": "Cemetery Paths in Nottingham\n\nA\nIn 2012, local people began keeping notes on cemetery paths in Nottingham. On Friday in December, Leo Walsh said, Chloe Mensah should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions Oak Crescent and booking reference BK4501. Daniel Hughes telephoned the Nottingham office in August and was told to wait at the covered bay outside. The note for this visit also mentions Oak Crescent and booking reference BK4511.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Leo Walsh asked Mei Clarke to bring a signed consent slip and to read the Nottingham notice before asking about cemetery paths. The note for this visit also mentions Market Square and booking reference BK4502. Leo Walsh wrote that Ryan Khan can leave a passport photograph at the desk nearest the window any time before 9.15 on Thursday. The note for this visit also mentions Market Square and booking reference BK4512.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. The Nottingham team keeps spare copies of the printed timetable at the covered bay outside in case a cemetery paths booking changes. The note for this visit also mentions Quay Side and booking reference BK4503. The December note for Ibrahim Nowak says the appointment in Nottingham moved to 10.05, beside the room at the end of the corridor. The note for this visit also mentions Quay Side and booking reference BK4513.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that cemetery paths caused that skill. If a contact number is missing, Leo Walsh explained, the Nottingham desk can discuss cemetery paths but cannot finish the booking for Lucy Fraser. The note for this visit also mentions Forge Lane and booking reference BK4504. Leo Walsh confirmed that Ben Campbell should carry a named folder when asking about the cemetery paths arrangements in Nottingham. The note for this visit also mentions Forge Lane and booking reference BK4514.\n\nE\nPolicy writers must decide whether cemetery paths is ordinary infrastructure for Nottingham. Leo Walsh mentioned a Wednesday queue at the room at the end of the corridor, usually worst just before 10.05, when Oliver Duffy and other visitors arrive together. The note for this visit also mentions King Street and booking reference BK4505. Leo Walsh added that Amelia Silva should bring the previous receipt before 13.20 on Monday. The note for this visit also mentions King Street and booking reference BK4515.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. For the cemetery paths visit in Nottingham, Leo Walsh recommended that Jamal Iqbal arrive with a proof of address and wait at the side entrance. The note for this visit also mentions Mill Lane and booking reference BK4506. Priya Ahmed can leave a list of questions at the quiet waiting area when arriving early for the cemetery paths visit in Nottingham. The note for this visit also mentions Mill Lane and booking reference BK4516.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Leo Walsh said the 13.20 slot on Friday is kept for Noah Owens, who already sent the appointment card to the Nottingham office. The note for this visit also mentions Harbour Road and booking reference BK4507. On Wednesday in August, Leo Walsh said, Hannah Brennan should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions Harbour Road and booking reference BK4517. Leo Walsh reminded everyone that Aisha Fraser's papers should include a spare set of keys, dated and easy to read. The note for this visit also mentions Church Path and booking reference BK4540. Leo Walsh pointed out that the noticeboard by reception closes at 15.10 on Wednesday, so later questions from Chloe Duffy go to the main desk. The note for this visit also mentions Oak Crescent and booking reference BK4541. Before the October visit in Nottingham, Leo Walsh asked for a short covering note to be checked against the booking in Mei Iqbal's name. The note for this visit also mentions Market Square and booking reference BK4542."}], "questions": [{"id": "R3-045-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-045-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-045-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-045-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-045-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-045-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-045-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-045-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-045-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-045-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-045-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-045-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-045-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2012", "explanation": {"evidence": "In 2012", "trap": "distractor", "whyWrong": "The notes began in 2012.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2012", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2012."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-045",
+  "skill": "reading",
+  "section": 3,
+  "title": "Cemetery Paths in local life",
+  "scenario": "A long passage about cemetery paths.",
+  "texts": [
+    {
+      "id": "R3-045-P",
+      "title": "Gravel, roots and mourners: cemetery paths in Exeter",
+      "kind": "passage",
+      "body": "Gravel, roots and mourners: cemetery paths in Exeter\n\nA\nHigher Cemetery in Exeter was laid out in the 1860s on a slope above the river, with a main avenue of lime trees and a lattice of narrower paths between family plots. Victorian visitors arrived on foot or by carriage, and the paths were dressed with gravel that drained quickly after rain. For more than a century the cemetery served first as a working burial ground and later as a quiet landscape that local people crossed on the way to Stoke Hill. By the 1990s many of the side paths had sunk. Roots lifted the edges, winter water stood in the hollows, and older mourners began to avoid funerals on the lower terraces because a stick could catch in the loose stone.\n\nB\nPaths in a cemetery do more than carry feet. A funeral party needs a firm route from the chapel to the grave, wide enough for a coffin and for relatives who walk slowly. Gardeners need access for barrows. Historians want the original line of a path preserved, even when the surface has worn. Dog walkers and runners treat the same routes as a park circuit, which can jar with a burial taking place twenty metres away. Exeter City Council therefore found itself managing a landscape with several publics at once. A complaint about mud from a jogging club sat in the same tray as a letter from a widow who could no longer reach her husband's stone after rain.\n\nC\nIn 2017 the council commissioned a condition survey. Surveyors recorded gradients, standing water and the width of each path. They also noted that several historic kerbs had been chipped by maintenance vehicles. The survey recommended resurfacing the main avenue and the chapel approach, and leaving some woodland tracks as they were. Costings favoured tarmac for speed and durability. Heritage officers objected. They argued that black tarmac would flatten the Victorian character of the cemetery and would encourage faster cycling through burial areas. Friends of the cemetery collected photographs of the gravel avenues as they had looked in family albums from the 1950s.\n\nD\nThe dispute widened in the spring of 2018, when a trial strip of tarmac was laid near the north gate. Runners welcomed the smooth surface. Relatives of people buried beside the strip said the colour looked municipal and that the new edge made it harder to place flowers. Ecologists added a further concern: the uncut margins beside the older paths held cowslips and slow-worms, and a wider sealed surface would dry those margins. A public meeting in the chapel drew more than eighty people. No single group spoke for the cemetery. The chair closed the meeting by asking officers to separate the needs of a funeral route from the needs of a leisure circuit.\n\nE\nAccessibility sat awkwardly between heritage and wildlife. Wheelchair users and people with walking frames could not manage loose gravel on a slope, yet a fully sealed network would have changed the look of every terrace. Occupational therapists who visited with two residents from a nearby care home recorded the points where wheels stuck. Their notes were practical: a bound surface on the chapel approach, resting places with backs, and handrails on the steepest turn. They did not ask for tarmac on every side path. They asked for one reliable route that a visitor could use in February without fear of falling.\n\nF\nThe council's eventual scheme, completed in stages through 2020, followed that narrower request. The chapel approach and the main avenue received a bound gravel that compacted firmly but kept a pale colour. Side paths on the upper terraces were repaired with matching gravel and better drainage, without widening. Woodland tracks were left unbound, with signs asking cyclists to dismount during funerals. Lighting was added only at the north gate, after neighbours objected to lamps among the trees. The friends' group agreed to photograph the new surfaces after the first winter, so that any wash-out could be reported before the next burial season.\n\nG\nThe compromise did not end every argument. Some runners still prefer the old trial strip, which remains near the gate. Some historians say even bound gravel is a modern intrusion. What the Exeter case shows is that a cemetery path is never only a maintenance item. It is part of how a city buries its dead, remembers names, and shares a green slope with people who come for other reasons. Repairing it well means deciding, path by path, whose journey the surface is meant to carry."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-045-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "explanation": {
+        "evidence": "Higher Cemetery in Exeter was laid out in the 1860s on a slope above the river",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the Victorian layout and the later decay of side paths.",
+        "improve": "Choose the heading that covers origins and worn gravel.",
+        "avoid": "Do not pick the trial-strip heading; that is paragraph D.",
+        "tip": "The opening paragraph is about the 1860s cemetery, not the 2020 scheme."
+      },
+      "options": [
+        "i A trial strip of tarmac and a crowded chapel meeting",
+        "ii Why every side path was later sealed with tarmac",
+        "iii Victorian gravel on a slope above the river",
+        "iv Several publics using the same routes",
+        "v What surveyors recorded in 2017",
+        "vi One reliable route for wheels and frames",
+        "vii The bound-gravel scheme finished in stages",
+        "viii Why lighting was added among all the trees",
+        "ix Remaining arguments after the compromise"
+      ]
+    },
+    {
+      "id": "R3-045-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iv",
+      "explanation": {
+        "evidence": "Exeter City Council therefore found itself managing a landscape with several publics at once.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B lists funeral parties, gardeners, historians, dog walkers and runners.",
+        "improve": "The paragraph is about competing uses, not about the condition survey.",
+        "avoid": "Do not choose the accessibility heading; that is paragraph E.",
+        "tip": "Several publics at once is the main point."
+      },
+      "options": [
+        "i A trial strip of tarmac and a crowded chapel meeting",
+        "ii Why every side path was later sealed with tarmac",
+        "iii Victorian gravel on a slope above the river",
+        "iv Several publics using the same routes",
+        "v What surveyors recorded in 2017",
+        "vi One reliable route for wheels and frames",
+        "vii The bound-gravel scheme finished in stages",
+        "viii Why lighting was added among all the trees",
+        "ix Remaining arguments after the compromise"
+      ]
+    },
+    {
+      "id": "R3-045-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "i",
+      "explanation": {
+        "evidence": "The dispute widened in the spring of 2018, when a trial strip of tarmac was laid near the north gate.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D covers the trial strip, objections, wildlife and the chapel meeting.",
+        "improve": "More than eighty people attended the meeting.",
+        "avoid": "Do not choose the heading that says every side path was sealed.",
+        "tip": "A trial strip is not a finished network."
+      },
+      "options": [
+        "i A trial strip of tarmac and a crowded chapel meeting",
+        "ii Why every side path was later sealed with tarmac",
+        "iii Victorian gravel on a slope above the river",
+        "iv Several publics using the same routes",
+        "v What surveyors recorded in 2017",
+        "vi One reliable route for wheels and frames",
+        "vii The bound-gravel scheme finished in stages",
+        "viii Why lighting was added among all the trees",
+        "ix Remaining arguments after the compromise"
+      ]
+    },
+    {
+      "id": "R3-045-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "explanation": {
+        "evidence": "The council's eventual scheme, completed in stages through 2020, followed that narrower request.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F describes bound gravel on the main routes and unbound woodland tracks.",
+        "improve": "Lighting was added only at the north gate.",
+        "avoid": "Do not choose the heading about lamps among all the trees.",
+        "tip": "Match the heading to the scheme that was actually built."
+      },
+      "options": [
+        "i A trial strip of tarmac and a crowded chapel meeting",
+        "ii Why every side path was later sealed with tarmac",
+        "iii Victorian gravel on a slope above the river",
+        "iv Several publics using the same routes",
+        "v What surveyors recorded in 2017",
+        "vi One reliable route for wheels and frames",
+        "vii The bound-gravel scheme finished in stages",
+        "viii Why lighting was added among all the trees",
+        "ix Remaining arguments after the compromise"
+      ]
+    },
+    {
+      "id": "R3-045-5",
+      "number": 5,
+      "type": "yes-no-not-given",
+      "prompt": "Higher Cemetery in Exeter was laid out in the 1860s.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Higher Cemetery in Exeter was laid out in the 1860s on a slope above the river",
+        "trap": "paraphrase",
+        "whyWrong": "The passage dates the layout to the 1860s.",
+        "improve": "Match the decade to the laying out of the cemetery.",
+        "avoid": "Do not choose Not Given when the date is stated.",
+        "tip": "YES agrees with the writer."
+      }
+    },
+    {
+      "id": "R3-045-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The occupational therapists asked for tarmac on every side path.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "They did not ask for tarmac on every side path.",
+        "trap": "paraphrase",
+        "whyWrong": "The therapists asked for one reliable route, not tarmac everywhere.",
+        "improve": "Read the last two sentences of paragraph E.",
+        "avoid": "Do not confuse a bound chapel approach with every side path.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-045-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer says lighting was added among all the trees.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Lighting was added only at the north gate, after neighbours objected to lamps among the trees.",
+        "trap": "paraphrase",
+        "whyWrong": "Lighting was added only at the north gate.",
+        "improve": "Find the sentence about lamps in paragraph F.",
+        "avoid": "Do not treat a request for resting places as a lighting scheme.",
+        "tip": "Only at the north gate contradicts among all the trees."
+      }
+    },
+    {
+      "id": "R3-045-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes Exeter has more cemeteries than York.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Higher Cemetery in Exeter was laid out in the 1860s on a slope above the river",
+        "trap": "missing information",
+        "whyWrong": "Exeter is the setting. No comparison with York is made.",
+        "improve": "If the passage never compares cities, the statement is Not Given.",
+        "avoid": "Do not choose NO unless the writer contradicts the claim.",
+        "tip": "NOT GIVEN means the writer does not address the point."
+      }
+    },
+    {
+      "id": "R3-045-9",
+      "number": 9,
+      "type": "mcq-single",
+      "prompt": "What did heritage officers argue about black tarmac?",
+      "answer": "A",
+      "explanation": {
+        "evidence": "They argued that black tarmac would flatten the Victorian character of the cemetery and would encourage faster cycling through burial areas.",
+        "trap": "paraphrase",
+        "whyWrong": "They said tarmac would flatten Victorian character and encourage faster cycling.",
+        "improve": "Eliminate options about cowslips and wheelchairs, which belong to other groups.",
+        "avoid": "Do not choose an option from the therapists' notes.",
+        "tip": "The correct option paraphrases paragraph C."
+      },
+      "options": [
+        "A It would flatten the Victorian character of the cemetery",
+        "B It would protect cowslips on the uncut margins",
+        "C It was the only surface wheelchair users could manage"
+      ]
+    },
+    {
+      "id": "R3-045-10",
+      "number": 10,
+      "type": "summary-completion",
+      "prompt": "A public meeting in the chapel drew more than ______ people.",
+      "answer": "eighty",
+      "explanation": {
+        "evidence": "A public meeting in the chapel drew more than eighty people.",
+        "trap": "paraphrase",
+        "whyWrong": "The meeting drew more than eighty people.",
+        "improve": "Find the sentence about the chapel meeting.",
+        "avoid": "Do not write twenty, which is a distance in metres.",
+        "tip": "Stay inside the one-word limit."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-045-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Woodland tracks were left unbound, with signs asking cyclists to ______ during funerals.",
+      "answer": "dismount",
+      "explanation": {
+        "evidence": "Woodland tracks were left unbound, with signs asking cyclists to dismount during funerals.",
+        "trap": "paraphrase",
+        "whyWrong": "The signs asked cyclists to dismount during funerals.",
+        "improve": "Copy the verb that follows cyclists to.",
+        "avoid": "Do not write photograph, which the friends' group agreed to do.",
+        "tip": "The gap needs the verb from the signs."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-045-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "The uncut margins beside the older paths held cowslips and ______.",
+      "answer": "slow-worms",
+      "explanation": {
+        "evidence": "the uncut margins beside the older paths held cowslips and slow-worms",
+        "trap": "paraphrase",
+        "whyWrong": "The margins held cowslips and slow-worms.",
+        "improve": "Find the ecologists' concern in paragraph D.",
+        "avoid": "Do not write lime trees, which belong to the main avenue.",
+        "tip": "Stay inside the one-word limit; the hyphenated name counts as one word."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-045-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the council commission a condition survey of the paths?",
+      "answer": "2017",
+      "explanation": {
+        "evidence": "In 2017 the council commissioned a condition survey.",
+        "trap": "distractor",
+        "whyWrong": "The survey was commissioned in 2017. The trial strip came in 2018.",
+        "improve": "Match the year to the survey, not to the tarmac trial.",
+        "avoid": "Do not copy 2018 or 2020.",
+        "tip": "Long passages often contain more than one date."
+      },
+      "wordLimit": 1
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

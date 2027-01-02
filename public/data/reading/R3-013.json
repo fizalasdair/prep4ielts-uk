@@ -1,1 +1,275 @@
-{"id": "R3-013", "skill": "reading", "section": 3, "title": "Rain Gardens in local life", "scenario": "A long passage about rain gardens.", "texts": [{"id": "R3-013-P", "title": "Rain Gardens in local life", "kind": "passage", "body": "Rain Gardens in Aberdeen\n\nA\nIn 2005, local people began keeping notes on rain gardens in Aberdeen. On Wednesday in April, Callum Fraser said, Hassan Nowak should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions Victoria Avenue and booking reference BK1301. Grace Duffy telephoned the Aberdeen office in December and was told to wait at the covered bay outside. The note for this visit also mentions Victoria Avenue and booking reference BK1311.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Callum Fraser asked Leo Campbell to bring a signed consent slip and to read the Aberdeen notice before asking about rain gardens. The note for this visit also mentions Church Path and booking reference BK1302. Callum Fraser wrote that Aisha Iqbal can leave a passport photograph at the desk nearest the window any time before 9.15 on Tuesday. The note for this visit also mentions Church Path and booking reference BK1312.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. The Aberdeen team keeps spare copies of the printed timetable at the covered bay outside in case a rain gardens booking changes. The note for this visit also mentions Oak Crescent and booking reference BK1303. The April note for Chloe Owens says the appointment in Aberdeen moved to 10.05, beside the room at the end of the corridor. The note for this visit also mentions Oak Crescent and booking reference BK1313.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that rain gardens caused that skill. If a contact number is missing, Callum Fraser explained, the Aberdeen desk can discuss rain gardens but cannot finish the booking for Ryan Ahmed. The note for this visit also mentions Market Square and booking reference BK1304. Callum Fraser confirmed that Mei Shah should carry a named folder when asking about the rain gardens arrangements in Aberdeen. The note for this visit also mentions Market Square and booking reference BK1314.\n\nE\nPolicy writers must decide whether rain gardens is ordinary infrastructure for Aberdeen. Callum Fraser mentioned a Monday queue at the room at the end of the corridor, usually worst just before 10.05, when Ibrahim Brennan and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK1305. Callum Fraser added that Fatima Patel should bring the previous receipt before 13.20 on Friday. The note for this visit also mentions Quay Side and booking reference BK1315.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. For the rain gardens visit in Aberdeen, Callum Fraser recommended that Ben Walsh arrive with a proof of address and wait at the side entrance. The note for this visit also mentions Forge Lane and booking reference BK1306. Lucy Okafor can leave a list of questions at the quiet waiting area when arriving early for the rain gardens visit in Aberdeen. The note for this visit also mentions Forge Lane and booking reference BK1316.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Callum Fraser said the 13.20 slot on Wednesday is kept for Amelia Mensah, who already sent the appointment card to the Aberdeen office. The note for this visit also mentions King Street and booking reference BK1307. On Monday in December, Callum Fraser said, Oliver Hughes should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions King Street and booking reference BK1317. Callum Fraser reminded everyone that Callum Ahmed's papers should include a spare set of keys, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK1340. Callum Fraser pointed out that the noticeboard by reception closes at 15.10 on Monday, so later questions from Hassan Brennan go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK1341. Before the February visit in Aberdeen, Callum Fraser asked for a short covering note to be checked against the booking in Leo Walsh's name. The note for this visit also mentions Church Path and booking reference BK1342."}], "questions": [{"id": "R3-013-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-013-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-013-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-013-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-013-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-013-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-013-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-013-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-013-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-013-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-013-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-013-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-013-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2005", "explanation": {"evidence": "In 2005", "trap": "distractor", "whyWrong": "The notes began in 2005.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2005", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2005."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-013",
+  "skill": "reading",
+  "section": 3,
+  "title": "Rain Gardens in local life",
+  "scenario": "A long passage about rain gardens.",
+  "texts": [
+    {
+      "id": "R3-013-P",
+      "title": "Rain gardens and the street that learned to hold a storm",
+      "kind": "passage",
+      "body": "Rain gardens and the street that learned to hold a storm\n\nA\nBritish streets were built to send rain away quickly. Gullies and underground pipes carried water towards rivers that, in a heavy shower, could not take the extra load. Planted hollows that soak rain into the ground existed in a few demonstration plots, yet they were treated as landscape decoration rather than as drainage. In Sheffield the first street rain garden on a residential terrace was dug in April 2014 beside a row of 1930s houses in Burngreave. Neighbours had complained that the corner flooded after twenty minutes of rain, soaking front steps and filling a cellar. The hollow was small, the first planting looked sparse, and after a blocked inlet in November the highways team nearly filled it in with tarmac.\n\nB\nThe garden stayed because a resident began clearing leaves from the inlet after each storm, and because a corner shop kept a laminated card explaining why the dip in the pavement was not a hole waiting to be repaired. A council leaflet posted through letterboxes drew almost no questions. Interviews in 2017 found that terrace households had usually learned the garden's purpose from a neighbour, not from a highways webpage. That pattern does not prove that doorstep talk caused later support for more gardens. It does show that a drainage feature can look like unfinished roadworks to anyone who has not been told what the hollow is for.\n\nC\nA later bid for flood money asked for square metres planted, litres stored and the cost of each kerb cut. Those figures were easy to take from a contractor's sheet. They left out the relief of a household that no longer stacked sandbags in the porch, the worry of a parent watching water rise towards a pram store, and the decision to keep a bicycle in the yard because the lane stayed passable. An engineer later wrote that the returns rewarded measured storage, while a dry doorstep was hard to put into a figure.\n\nD\nCritics sometimes argue that rain gardens collect litter, breed mosquitoes, or take parking spaces that residents cannot spare. People who live on the Burngreave terrace reject that picture. For them the planted hollow is ordinary street kit: it sits beside the lamp post and the grit bin. Inspections of the first summer did not offer a rosy story. Some plants died in a dry June, silt gathered at the inlet, and a few gardens were used as unofficial bins. Recording those faults did not lead inspectors to recommend paving the hollows over. It led them to ask for a tougher plant list, a monthly silt check and a low rail so that children would not treat the dip as a play pit.\n\nE\nA 2020 survey covered households on four Sheffield streets with rain gardens. Many could say, in ordinary words, why the hollow filled in a storm and emptied by the next morning. Residents on nearby streets without gardens could rarely give that account. The authors stayed cautious: households already following local flood news may simply have watched the planting more closely. The findings still unsettled the claim that a rain garden is only a green extra for people who like flowers. Households were learning which inlets overflowed first, and which cellars used to flood after a short shower.\n\nF\nTwo ambitious programmes built long planted channels through shopping streets and promised to manage runoff from whole catchments, then found the inlets clogged when cleansing budgets fell. The gardens that endured were modest. They stayed on the same corners for several years, used plants that survived a British winter, and published a simple care note that residents believed. Grand channels photographed well at opening. The quieter terrace gardens were still holding water five winters later.\n\nG\nHighway teams now have to decide whether rain gardens are landscape extras or ordinary drainage infrastructure. A labelled inlet, a tougher kerb edge and a shared care rota can help. Burngreave residents still hoped for a named officer they could ring about a blocked hollow without lodging a formal complaint. A neighbourhood warden who walked the terrace after heavy rain came up more often than a new reporting app. The writers concluded that a street handles storms better when planted hollows belong to the drainage network, rather than sitting as decoration that can be skipped when a budget tightens.\n\nBurngreave offers a modest lesson. A rain garden does not need a launch photograph or a new street name. It needs a hollow that remains in place until residents trust it, a person who clears the inlet, and a council willing to keep the planting when the first winter looks untidy. Streets that treat rain gardens as a short trial often fill them in just as households begin to rely on a dry step.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-013-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why flowers improve flood memory",
+        "iii A fragile first terrace rain garden",
+        "iv When flood forms missed a dry doorstep",
+        "v Why every later channel failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace gardens that kept holding water",
+        "viii Learning how a street hollow fills and empties"
+      ],
+      "explanation": {
+        "evidence": "after a blocked inlet in November the highways team nearly filled it in with tarmac",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the Burngreave rain garden.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word rain.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-013-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why flowers improve flood memory",
+        "iii A fragile first terrace rain garden",
+        "iv When flood forms missed a dry doorstep",
+        "v Why every later channel failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace gardens that kept holding water",
+        "viii Learning how a street hollow fills and empties",
+        "ix How residents actually learned the garden's purpose"
+      ],
+      "explanation": {
+        "evidence": "terrace households had usually learned the garden's purpose from a neighbour",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about local talk and a shop card.",
+        "improve": "Look at how people learned the garden's purpose, not at the later survey.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-013-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why flowers improve flood memory",
+        "iii A fragile first terrace rain garden",
+        "iv When flood forms missed a dry doorstep",
+        "v Why every later channel failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace gardens that kept holding water",
+        "viii Learning how a street hollow fills and empties",
+        "ix How residents actually learned the garden's purpose"
+      ],
+      "explanation": {
+        "evidence": "the returns rewarded measured storage, while a dry doorstep was hard to put into a figure",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why flood forms missed a dry doorstep.",
+        "improve": "The paragraph is about measurement, not about planting.",
+        "avoid": "Do not pick a heading about paving over; the city was applying for flood money.",
+        "tip": "Measured storage versus a dry doorstep is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-013-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why flowers improve flood memory",
+        "iii A fragile first terrace rain garden",
+        "iv When flood forms missed a dry doorstep",
+        "v Why every later channel failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace gardens that kept holding water",
+        "viii Learning how a street hollow fills and empties",
+        "ix How residents actually learned the garden's purpose"
+      ],
+      "explanation": {
+        "evidence": "Inspections of the first summer did not offer a rosy story.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a rosy story and lists early faults.",
+        "improve": "Note that the inspectors still wanted the gardens improved, not paved over.",
+        "avoid": "Do not choose a failure heading; the inspectors did not recommend paving the hollows over.",
+        "tip": "Refusing a rosy story is not the same as declaring the gardens finished."
+      }
+    },
+    {
+      "id": "R3-013-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about reporting apps",
+        "ii Why flowers improve flood memory",
+        "iii A fragile first terrace rain garden",
+        "iv When flood forms missed a dry doorstep",
+        "v Why every later channel failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace gardens that kept holding water",
+        "viii Learning how a street hollow fills and empties",
+        "ix How residents actually learned the garden's purpose"
+      ],
+      "explanation": {
+        "evidence": "The gardens that endured were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed channels with modest gardens that lasted.",
+        "improve": "The paragraph is about what survived, not about household knowledge.",
+        "avoid": "Do not choose 'why every later channel failed'; some gardens endured.",
+        "tip": "A heading that says every channel failed is too strong."
+      }
+    },
+    {
+      "id": "R3-013-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a dry doorstep was easy to record on the flood forms.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a dry doorstep was hard to put into a figure",
+        "trap": "paraphrase",
+        "whyWrong": "The engineer said a dry doorstep was hard to put into a figure.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-013-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims every plant survived the first dry June.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Some plants died in a dry June",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says some plants died in a dry June.",
+        "improve": "Look at paragraph D for the condition of the early gardens.",
+        "avoid": "Do not confuse later requests for a tougher plant list with a claim that the first plants all survived.",
+        "tip": "A description of plants dying contradicts a claim that every plant survived."
+      }
+    },
+    {
+      "id": "R3-013-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks Sheffield should ban parking on every residential terrace.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "take parking spaces that residents cannot spare",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage reports a critic's worry about parking spaces, but it never says parking should be banned on every terrace.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a critic's argument as the writer's own proposal.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-013-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a labelled inlet can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A labelled inlet, a tougher kerb edge and a shared care rota can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a labelled inlet can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-013-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Burngreave residents still hope for?",
+      "answer": "B",
+      "options": [
+        "A A rosy account of the first summer",
+        "B A named officer they could ring about a blocked hollow without lodging a formal complaint",
+        "C Long planted channels through shopping streets"
+      ],
+      "explanation": {
+        "evidence": "Burngreave residents still hoped for a named officer they could ring about a blocked hollow without lodging a formal complaint.",
+        "trap": "paraphrase",
+        "whyWrong": "Residents hoped for an informal named contact about a blocked hollow.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the rosy-account option; inspections of the first summer did not offer a rosy story.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-013-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting gardens published a simple care note that residents ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published a simple care note that residents believed",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says residents believed the published care note.",
+        "improve": "Find the sentence about gardens that endured.",
+        "avoid": "Do not write modest, which describes the gardens rather than the note.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-013-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious programmes later found the inlets ______ when cleansing budgets fell.",
+      "answer": "clogged",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "then found the inlets clogged when cleansing budgets fell",
+        "trap": "paraphrase",
+        "whyWrong": "The programmes found the inlets clogged.",
+        "improve": "Find the sentence about the ambitious programmes.",
+        "avoid": "Do not write cleansing budgets, which is the cause, not the condition of the inlets.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-013-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year was the first street rain garden dug in Burngreave?",
+      "answer": "2014",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "was dug in April 2014",
+        "trap": "distractor",
+        "whyWrong": "The Burngreave garden was dug in 2014. The 2020 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

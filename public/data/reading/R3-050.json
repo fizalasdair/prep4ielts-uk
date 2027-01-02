@@ -1,1 +1,284 @@
-{"id": "R3-050", "skill": "reading", "section": 3, "title": "Story Walks in local life", "scenario": "A long passage about story walks.", "texts": [{"id": "R3-050-P", "title": "Story Walks in local life", "kind": "passage", "body": "Story Walks in Plymouth\n\nA\nIn 1992, local people began keeping notes on story walks in Plymouth. Before the May visit in Plymouth, Amelia Duffy asked for a spare set of keys to be checked against the booking in Jamal Ahmed's name. The note for this visit also mentions Mill Lane and booking reference BK5001. If a signed consent slip is missing, Amelia Duffy explained, the Plymouth desk can discuss story walks but cannot finish the booking for Priya Shah. The note for this visit also mentions Mill Lane and booking reference BK5011.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Noah Brennan telephoned the Plymouth office in July and was told to wait at the desk nearest the window. The note for this visit also mentions Harbour Road and booking reference BK5002. Amelia Duffy mentioned a Wednesday queue at the side entrance, usually worst just before 15.10, when Hannah Patel and other visitors arrive together. The note for this visit also mentions Harbour Road and booking reference BK5012.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Amelia Duffy wrote that Callum Walsh can leave a short covering note at the room at the end of the corridor any time before 14.45 on Saturday. The note for this visit also mentions Station Approach and booking reference BK5003. For the story walks visit in Plymouth, Amelia Duffy recommended that Sofia Okafor arrive with a contact number and wait at the first-floor desk. The note for this visit also mentions Station Approach and booking reference BK5013.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that story walks caused that skill. The November note for Hassan Mensah says the appointment in Plymouth moved to 15.10, beside the side entrance. The note for this visit also mentions Victoria Avenue and booking reference BK5004. Amelia Duffy said the 8.40 slot on Friday is kept for Grace Hughes, who already sent the staff pass to the Plymouth office. The note for this visit also mentions Victoria Avenue and booking reference BK5014.\n\nE\nPolicy writers must decide whether story walks is ordinary infrastructure for Plymouth. Amelia Duffy confirmed that Leo Clarke should carry a passport photograph when asking about the story walks arrangements in Plymouth. The note for this visit also mentions Church Path and booking reference BK5005. Amelia Duffy reminded everyone that Aisha Khan's papers should include a proof of address, dated and easy to read. The note for this visit also mentions Church Path and booking reference BK5015.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Amelia Duffy added that Daniel Begum should bring the booking reference before 8.40 on Wednesday. The note for this visit also mentions Oak Crescent and booking reference BK5006. Amelia Duffy pointed out that the small office behind the counter closes at 10.05 on Monday, so later questions from Chloe Nowak go to the main desk. The note for this visit also mentions Oak Crescent and booking reference BK5016.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Ryan Fraser can leave a named folder at the noticeboard by reception when arriving early for the story walks visit in Plymouth. The note for this visit also mentions Market Square and booking reference BK5007. Before the January visit in Plymouth, Amelia Duffy asked for a spare set of keys to be checked against the booking in Mei Campbell's name. The note for this visit also mentions Market Square and booking reference BK5017. On Monday in November, Amelia Duffy said, Oliver Mensah should arrive at 10.05 and wait at the small office behind the counter. The note for this visit also mentions King Street and booking reference BK5040. Amelia Duffy asked Jamal Clarke to bring a list of questions and to read the Plymouth notice before asking about story walks. The note for this visit also mentions Mill Lane and booking reference BK5041. The Plymouth team keeps spare copies of a recent utility bill at the desk nearest the window in case a story walks booking changes. The note for this visit also mentions Harbour Road and booking reference BK5042."}], "questions": [{"id": "R3-050-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-050-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-050-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-050-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-050-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-050-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-050-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-050-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-050-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-050-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-050-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-050-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-050-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1992", "explanation": {"evidence": "In 1992", "trap": "distractor", "whyWrong": "The notes began in 1992.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1992", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1992."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-050",
+  "skill": "reading",
+  "section": 3,
+  "title": "Story Walks in local life",
+  "scenario": "A long passage about story walks.",
+  "texts": [
+    {
+      "id": "R3-050-P",
+      "title": "Pages on posts: story walks in Hexham",
+      "kind": "passage",
+      "body": "Pages on posts: story walks in Hexham\n\nA\nWhen Hexham library closed for roof repairs in February 2018, a children's librarian named the gap in ordinary terms. Families who used Saturday story time had nowhere to sit with a picture book and a member of staff. Her response was modest. She laminated twenty-four pages of a well-known picture book, fixed them to posts along the Tyne Green path, and invited families to walk the story in order. The first weekend was dry. Children ran ahead to the next page. Some parents read aloud. Others let the pictures do the work. By Sunday evening two pages had come loose, and a dog had chewed the corner of page nine. The librarian collected what remained and reprinted the damaged sheets before the following Saturday.\n\nB\nThe walk did not behave like a library session. In a room, children sit and the pages turn in sequence. On the path, children doubled back to a favourite picture, skipped a page that faced the river, and argued about which character was hiding in the hedge. The librarian stopped trying to enforce order after the second weekend. She added a small map at the first post, showing the route, and left families to wander. Teachers who later brought classes noticed that reluctant readers would linger at a page if they could stand, point and move on. The same children, asked to sit through a whole book indoors, often drifted. The path gave them a reason to keep going that a chair did not.\n\nC\nWeather is the standing problem. Laminate survives a shower if the seal holds. It fails if a corner lifts and rain creeps behind the sheet. Wind off the Tyne has torn pages from cable ties. In November 2019 the whole walk was taken down for three weeks after a flood left silt on the lower posts. Volunteers now check the route every Monday morning, replace ties, and wipe mud from the lower edges. The check takes about forty minutes if the weather has been kind, and longer after a gale. Without that Monday round the walk becomes a trail of blank posts, and families stop coming because they cannot trust the sequence.\n\nD\nA 2020 comparison organised with two local primary schools asked children to retell the story after either a classroom reading or a walk. Children who had walked the path recalled more of the pictures and fewer of the exact sentences. The teachers did not claim that the walk taught reading better than a classroom. They said it offered a different kind of attention, one tied to place and movement. The librarian used that careful wording when she wrote to the county council. She asked for money to laminate a second title, not for a claim that story walks raise test scores. The council funded the second title for one summer.\n\nE\nDuring the winter lockdown of 2021 the library remained open only for browsing by appointment, and evening use of the park increased. An adult story walk was tried along the same posts, using a short local tale about the old bridge. Walkers came with torches. Some read in pairs. The adult pages lasted four weeks and then made way for a children's title again, because the posts cannot carry two stories at once. Feedback from adult walkers mentioned the pleasure of a reason to walk after dark. It also mentioned that the print was too small for several older readers. Later adult sheets used a larger type and a cream background.\n\nF\nIn 2022 a councillor proposed replacing the homemade posts with weatherproof metal frames, arguing that the walk would then look like a permanent town attraction. The librarian resisted the timetable more than the metal. A permanent frame, she said, invites a permanent story, and a permanent story becomes invisible to people who pass it every day. The value of the Hexham walk has been the monthly change of title. Families return because the pages are different. Metal frames were eventually installed on six posts, with the rest left as timber, and the monthly change continued.\n\nG\nThe library reopened after the roof work, and Saturday story time returned. The walk did not disappear. It now runs from April to October, with a winter pause when floods are more likely. A volunteer coordinator chooses titles with the children's librarian, avoiding books whose pictures depend on tiny detail. The first post still carries a map. The Monday check still happens. Families still skip pages and double back. Hexham has not turned the path into a classroom. It has kept a public story in the open air, tended often enough that the pages remain readable after rain. What the Tyne Green walk suggests is limited and useful. A story in a park will not replace a library. It can keep reading in family life when a building is shut, and it can give a reluctant reader a reason to reach the next post."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-050-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "i",
+      "options": [
+        "i A library closure and pages on posts",
+        "ii Why children refused to leave the library building",
+        "iii A path that ignored classroom order",
+        "iv Weather, floods and a Monday check",
+        "v A cautious school comparison in 2020",
+        "vi An adult walk tried after dark",
+        "vii Metal frames and the monthly change of title",
+        "viii Why dogs funded the laminate",
+        "ix A permanent story that never changes",
+        "x The walk after the library reopened"
+      ],
+      "explanation": {
+        "evidence": "When Hexham library closed for roof repairs in February 2018",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A explains why the first story walk was created.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-050-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iii",
+      "options": [
+        "i A library closure and pages on posts",
+        "ii Why children refused to leave the library building",
+        "iii A path that ignored classroom order",
+        "iv Weather, floods and a Monday check",
+        "v A cautious school comparison in 2020",
+        "vi An adult walk tried after dark",
+        "vii Metal frames and the monthly change of title",
+        "viii Why dogs funded the laminate",
+        "ix A permanent story that never changes",
+        "x The walk after the library reopened"
+      ],
+      "explanation": {
+        "evidence": "The walk did not behave like a library session.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B describes children doubling back and skipping pages.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-050-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A library closure and pages on posts",
+        "ii Why children refused to leave the library building",
+        "iii A path that ignored classroom order",
+        "iv Weather, floods and a Monday check",
+        "v A cautious school comparison in 2020",
+        "vi An adult walk tried after dark",
+        "vii Metal frames and the monthly change of title",
+        "viii Why dogs funded the laminate",
+        "ix A permanent story that never changes",
+        "x The walk after the library reopened"
+      ],
+      "explanation": {
+        "evidence": "Volunteers now check the route every Monday morning",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C deals with weather damage and the Monday check.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-050-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "v",
+      "options": [
+        "i A library closure and pages on posts",
+        "ii Why children refused to leave the library building",
+        "iii A path that ignored classroom order",
+        "iv Weather, floods and a Monday check",
+        "v A cautious school comparison in 2020",
+        "vi An adult walk tried after dark",
+        "vii Metal frames and the monthly change of title",
+        "viii Why dogs funded the laminate",
+        "ix A permanent story that never changes",
+        "x The walk after the library reopened"
+      ],
+      "explanation": {
+        "evidence": "A 2020 comparison organised with two local primary schools",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D reports a careful comparison with classroom reading.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-050-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A library closure and pages on posts",
+        "ii Why children refused to leave the library building",
+        "iii A path that ignored classroom order",
+        "iv Weather, floods and a Monday check",
+        "v A cautious school comparison in 2020",
+        "vi An adult walk tried after dark",
+        "vii Metal frames and the monthly change of title",
+        "viii Why dogs funded the laminate",
+        "ix A permanent story that never changes",
+        "x The walk after the library reopened"
+      ],
+      "explanation": {
+        "evidence": "The value of the Hexham walk has been the monthly change of title.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F describes the metal-frame proposal and the monthly change.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats a single noun.",
+        "tip": "A heading should fit the main point of the paragraph."
+      }
+    },
+    {
+      "id": "R3-050-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer says the librarian enforced page order throughout the project.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The librarian stopped trying to enforce order after the second weekend.",
+        "trap": "paraphrase",
+        "whyWrong": "The librarian stopped enforcing order after the second weekend.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-050-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the teachers said the walk taught reading better than a classroom.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The teachers did not claim that the walk taught reading better than a classroom.",
+        "trap": "paraphrase",
+        "whyWrong": "The teachers refused that claim.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-050-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that later adult sheets used a larger type.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Later adult sheets used a larger type and a cream background.",
+        "trap": "paraphrase",
+        "whyWrong": "Later adult sheets used a larger type.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-050-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a story in a park will replace a library.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "A story in a park will not replace a library.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a park story will not replace a library.",
+        "improve": "Match the statement to the writer's view.",
+        "avoid": "Do not choose Not Given when the passage directly agrees or disagrees.",
+        "tip": "YES agrees with the writer. NO disagrees. NOT GIVEN means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-050-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did the librarian do after children ignored page order?",
+      "answer": "C",
+      "options": [
+        "A She closed the walk after the first weekend",
+        "B She asked teachers to enforce silence on the path",
+        "C She added a map and left families to wander"
+      ],
+      "explanation": {
+        "evidence": "She added a small map at the first post, showing the route, and left families to wander.",
+        "trap": "paraphrase",
+        "whyWrong": "She added a map and left families to wander.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose an option because one word matches.",
+        "tip": "The correct option is usually a paraphrase of the passage."
+      }
+    },
+    {
+      "id": "R3-050-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "The Monday check takes about ______ minutes if the weather has been kind.",
+      "answer": "forty",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "The check takes about forty minutes if the weather has been kind",
+        "trap": "paraphrase",
+        "whyWrong": "The check takes about forty minutes in kind weather.",
+        "improve": "Find the words that complete the summary grammar.",
+        "avoid": "Do not lift a nearby word that does not fit the gap.",
+        "tip": "Stay inside the word limit and copy the passage wording."
+      }
+    },
+    {
+      "id": "R3-050-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "The walk now runs from April to ______, with a winter pause.",
+      "answer": "October",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "It now runs from April to October",
+        "trap": "paraphrase",
+        "whyWrong": "The walk runs from April to October.",
+        "improve": "Find the words that complete the summary grammar.",
+        "avoid": "Do not lift a nearby word that does not fit the gap.",
+        "tip": "Stay inside the word limit and copy the passage wording."
+      }
+    },
+    {
+      "id": "R3-050-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "How many pages did the librarian laminate for the first walk?",
+      "answer": "twenty-four",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "She laminated twenty-four pages of a well-known picture book",
+        "trap": "distractor",
+        "whyWrong": "She laminated twenty-four pages.",
+        "improve": "Answer the question word: who, where, when or how many.",
+        "avoid": "Do not copy a different date or number from later in the passage.",
+        "tip": "Stay inside the word limit."
+      },
+      "alternatives": [
+        "24"
+      ]
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

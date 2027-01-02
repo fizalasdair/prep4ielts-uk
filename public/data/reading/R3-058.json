@@ -1,1 +1,276 @@
-{"id": "R3-058", "skill": "reading", "section": 3, "title": "Library Of Things in local life", "scenario": "A long passage about library of things.", "texts": [{"id": "R3-058-P", "title": "Library Of Things in local life", "kind": "passage", "body": "Library Of Things in Preston\n\nA\nIn 2000, local people began keeping notes on library of things in Preston. Fatima Nowak asked Ben Fraser to bring a list of questions and to read the Preston notice before asking about library of things. The note for this visit also mentions Forge Lane and booking reference BK5801. Fatima Nowak wrote that Lucy Campbell can leave a short covering note at the room at the end of the corridor any time before 14.45 on Thursday. The note for this visit also mentions Forge Lane and booking reference BK5811.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. The Preston team keeps spare copies of a recent utility bill at the desk nearest the window in case a library of things booking changes. The note for this visit also mentions King Street and booking reference BK5802. The November note for Oliver Silva says the appointment in Preston moved to 15.10, beside the side entrance. The note for this visit also mentions King Street and booking reference BK5812.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. If a signed consent slip is missing, Fatima Nowak explained, the Preston desk can discuss library of things but cannot finish the booking for Priya Iqbal. The note for this visit also mentions Mill Lane and booking reference BK5803. Fatima Nowak confirmed that Jamal Ahmed should carry a passport photograph when asking about the library of things arrangements in Preston. The note for this visit also mentions Mill Lane and booking reference BK5813.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that library of things caused that skill. Fatima Nowak mentioned a Wednesday queue at the side entrance, usually worst just before 15.10, when Hannah Owens and other visitors arrive together. The note for this visit also mentions Harbour Road and booking reference BK5804. Fatima Nowak added that Noah Brennan should bring the booking reference before 8.40 on Monday. The note for this visit also mentions Harbour Road and booking reference BK5814.\n\nE\nPolicy writers must decide whether library of things is ordinary infrastructure for Preston. For the library of things visit in Preston, Fatima Nowak recommended that Sofia Shah arrive with a contact number and wait at the first-floor desk. The note for this visit also mentions Station Approach and booking reference BK5805. Callum Walsh can leave a named folder at the noticeboard by reception when arriving early for the library of things visit in Preston. The note for this visit also mentions Station Approach and booking reference BK5815.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Fatima Nowak said the 8.40 slot on Friday is kept for Grace Patel, who already sent the staff pass to the Preston office. The note for this visit also mentions Victoria Avenue and booking reference BK5806. On Wednesday in July, Fatima Nowak said, Hassan Mensah should arrive at 10.05 and wait at the small office behind the counter. The note for this visit also mentions Victoria Avenue and booking reference BK5816.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Fatima Nowak reminded everyone that Aisha Okafor's papers should include a proof of address, dated and easy to read. The note for this visit also mentions Church Path and booking reference BK5807. Fatima Nowak asked Leo Clarke to bring a list of questions and to read the Preston notice before asking about library of things. The note for this visit also mentions Church Path and booking reference BK5817. Fatima Nowak pointed out that the small office behind the counter closes at 10.05 on Wednesday, so later questions from Ibrahim Owens go to the main desk. The note for this visit also mentions Quay Side and booking reference BK5840. Before the September visit in Preston, Fatima Nowak asked for a spare set of keys to be checked against the booking in Ben Shah's name. The note for this visit also mentions Forge Lane and booking reference BK5841. Amelia Patel telephoned the Preston office in November and was told to wait at the desk nearest the window. The note for this visit also mentions King Street and booking reference BK5842."}], "questions": [{"id": "R3-058-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-058-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-058-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-058-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-058-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-058-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-058-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-058-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-058-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-058-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-058-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-058-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-058-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2000", "explanation": {"evidence": "In 2000", "trap": "distractor", "whyWrong": "The notes began in 2000.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2000", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2000."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-058",
+  "skill": "reading",
+  "section": 3,
+  "title": "Library Of Things in local life",
+  "scenario": "A long passage about library of things.",
+  "texts": [
+    {
+      "id": "R3-058-P",
+      "title": "Borrowing a drill in Frome: how a library of things learned its rules",
+      "kind": "passage",
+      "body": "Borrowing a drill in Frome: how a library of things learned its rules\n\nA\nOn a wet Saturday in April 2016, a couple living above a bakery on Cheap Street in Frome needed a carpet cleaner after a pipe leaked into the sitting room. Buying a machine for one afternoon made little sense, and the nearest hire shop was in Bath. A neighbour mentioned a new lending room that had opened that month in a former ironmonger's on the same street. The room held a carpet cleaner, two tents and a box of cake tins. The couple borrowed the cleaner for a day, returned it with a full tank of clean water, and told three other households. Within a fortnight the volunteers had a waiting list for the only carpet cleaner they owned.\n\nB\nThe Frome library of things did not begin with a catalogue copied from a larger city. Volunteers asked residents which items they needed once or twice a year and then rarely used. Early loans included a pressure washer, a pasta machine, a sewing machine, folding chairs and a set of camping stoves. Power tools arrived later, after a joiner on Vallis Road offered to check each drill before it went out. The collection grew by request rather than by fashion. A fondue set donated by a well-meaning visitor sat unused for a year and was eventually sold to buy a second carpet cleaner. The volunteers treated storage space as a limit, not as a reason to accept every gift.\n\nC\nIn March 2018 a drill came back with a cracked chuck. The borrower said the damage had happened on the previous loan. The volunteers could not prove otherwise, and the argument lasted longer than the repair. After that, Frome introduced a short demonstration for anyone borrowing a drill, a sander or a pressure washer for the first time. The demonstration lasted fifteen minutes and covered guards, cables and the duty to report a fault before leaving the shop. Some members disliked the extra step. The volunteers kept it, because a damaged tool could not be lent again until a joiner had inspected it, and inspection took longer than the demonstration.\n\nD\nBroken items were not automatically thrown away. On Tuesday evenings a small group met in the back room to replace cables, sharpen blades and test batteries. A sewing machine that had jammed in 2019 was stripped, cleaned and returned to the shelf within a week. The Tuesday session also trained new volunteers, several of whom had never opened a tool case before. Insurance required a written check after each repair. That paperwork slowed the evening, yet it meant a borrower could be told what had been fixed. The library of things therefore became a repair bench as well as a lending shelf, which was not the original plan.\n\nE\nFlood water entered the Cheap Street shop in January 2021 and soaked the lower shelves. Tents, chairs and the pasta machine were ruined. Power tools stored higher up survived. The shop closed for eleven weeks. During that time loans continued from a church hall on Cork Street, using a handwritten list and a borrowed trestle table. Some members assumed the library had shut for good, because the usual window display was gone. Volunteers telephoned people who had items on loan and asked them to return tools to the hall. When the shop reopened in April, the collection was smaller, and the volunteers decided to keep a paper list of borrowers in case the website failed again.\n\nF\nMembership caused a sharper argument than the flood. From the start, anyone could join for a yearly fee, and people receiving certain benefits could borrow without paying. In 2022 a proposal to raise the fee and end free borrowing was put to members. Supporters said the shop needed the income to replace worn tools. Opponents said free borrowing was the reason some households used the library at all, especially for a one-off job such as laying a carpet. The vote kept free borrowing and raised the fee only for households that wanted unlimited loans of power tools. The writer of the members' newsletter argued that a library of things loses its purpose if the people who most need a borrowed drill cannot afford the door.\n\nG\nFrome still faces practical gaps. The shop closes on Thursdays, which is the day many residents do their shopping in the town. Damage rules are printed on a card, but first-time borrowers often miss the line about reporting a fault before leaving. The writer believes the library works when borrowing is an ordinary neighbourhood habit: a known opening hour, a tool that has been checked, and a volunteer who can explain a cable without turning the visit into a lecture. A larger catalogue would look impressive. A reliable carpet cleaner, a clear rule about damage, and a Thursday opening would do more for Cheap Street than another donated fondue set.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-058-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "ii",
+      "options": [
+        "i Why Frome copied a catalogue from Bath",
+        "ii A leak that created a waiting list for one carpet cleaner",
+        "iii How the collection grew from resident requests",
+        "iv The demonstration rule after a damaged drill",
+        "v Why power tools were ruined in the flood",
+        "vi Loans that continued from a church hall",
+        "vii The vote that kept free borrowing",
+        "viii Why Thursday closing helped shoppers",
+        "ix How insurance banned Tuesday repairs"
+      ],
+      "explanation": {
+        "evidence": "Within a fortnight the volunteers had a waiting list for the only carpet cleaner they owned.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A begins with a leak on Cheap Street and the sudden demand for the only carpet cleaner.",
+        "improve": "Read the opening weekend, not the later membership vote.",
+        "avoid": "Do not choose a heading about Bath opening a library; Bath is only the nearest hire shop.",
+        "tip": "The first paragraph is about unexpected demand, not about flood damage."
+      }
+    },
+    {
+      "id": "R3-058-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iii",
+      "options": [
+        "i Why Frome copied a catalogue from Bath",
+        "ii A leak that created a waiting list for one carpet cleaner",
+        "iii How the collection grew from resident requests",
+        "iv The demonstration rule after a damaged drill",
+        "v Why power tools were ruined in the flood",
+        "vi Loans that continued from a church hall",
+        "vii The vote that kept free borrowing",
+        "viii Why Thursday closing helped shoppers",
+        "ix How insurance banned Tuesday repairs"
+      ],
+      "explanation": {
+        "evidence": "The collection grew by request rather than by fashion.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains that volunteers asked residents what they needed and refused to keep an unused fondue set.",
+        "improve": "The paragraph is about how items were chosen.",
+        "avoid": "Do not pick a heading that says Frome copied a catalogue; the passage denies that.",
+        "tip": "Requests, not fashion, shaped the shelves."
+      }
+    },
+    {
+      "id": "R3-058-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i Why Frome copied a catalogue from Bath",
+        "ii A leak that created a waiting list for one carpet cleaner",
+        "iii How the collection grew from resident requests",
+        "iv The demonstration rule after a damaged drill",
+        "v Why power tools were ruined in the flood",
+        "vi Loans that continued from a church hall",
+        "vii The vote that kept free borrowing",
+        "viii Why Thursday closing helped shoppers",
+        "ix How insurance banned Tuesday repairs"
+      ],
+      "explanation": {
+        "evidence": "Frome introduced a short demonstration for anyone borrowing a drill, a sander or a pressure washer for the first time.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C describes the cracked chuck and the demonstration rule that followed.",
+        "improve": "Look at the rule change after the damaged drill.",
+        "avoid": "Do not choose a flood heading; the flood comes later.",
+        "tip": "The demonstration is the response to an argument about damage."
+      }
+    },
+    {
+      "id": "R3-058-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vi",
+      "options": [
+        "i Why Frome copied a catalogue from Bath",
+        "ii A leak that created a waiting list for one carpet cleaner",
+        "iii How the collection grew from resident requests",
+        "iv The demonstration rule after a damaged drill",
+        "v Why power tools were ruined in the flood",
+        "vi Loans that continued from a church hall",
+        "vii The vote that kept free borrowing",
+        "viii Why Thursday closing helped shoppers",
+        "ix How insurance banned Tuesday repairs"
+      ],
+      "explanation": {
+        "evidence": "loans continued from a church hall on Cork Street",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E follows the flood and the temporary loans from Cork Street.",
+        "improve": "The paragraph is about keeping the service going while the shop was shut.",
+        "avoid": "Do not choose the heading that says power tools were ruined; they survived.",
+        "tip": "The church hall kept loans moving during the eleven-week closure."
+      }
+    },
+    {
+      "id": "R3-058-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i Why Frome copied a catalogue from Bath",
+        "ii A leak that created a waiting list for one carpet cleaner",
+        "iii How the collection grew from resident requests",
+        "iv The demonstration rule after a damaged drill",
+        "v Why power tools were ruined in the flood",
+        "vi Loans that continued from a church hall",
+        "vii The vote that kept free borrowing",
+        "viii Why Thursday closing helped shoppers",
+        "ix How insurance banned Tuesday repairs"
+      ],
+      "explanation": {
+        "evidence": "The vote kept free borrowing and raised the fee only for households that wanted unlimited loans of power tools.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F reports the membership argument and the vote that kept free borrowing.",
+        "improve": "Match the heading to the fee debate, not to Thursday opening.",
+        "avoid": "Do not choose a heading about Thursday closing helping shoppers; the writer later treats Thursday closing as a gap.",
+        "tip": "The vote is the decision at the centre of this paragraph."
+      }
+    },
+    {
+      "id": "R3-058-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes the donated fondue set was a useful addition to the collection.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "A fondue set donated by a well-meaning visitor sat unused for a year",
+        "trap": "paraphrase",
+        "whyWrong": "The fondue set sat unused and was sold to buy a second carpet cleaner.",
+        "improve": "Find what happened to the donated fondue set.",
+        "avoid": "Do not treat a donation as proof that the item was useful.",
+        "tip": "Unused for a year contradicts a claim that it was useful."
+      }
+    },
+    {
+      "id": "R3-058-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that volunteers dropped the demonstration because some members disliked it.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The volunteers kept it, because a damaged tool could not be lent again until a joiner had inspected it",
+        "trap": "paraphrase",
+        "whyWrong": "Some members disliked the demonstration, but the volunteers kept it.",
+        "improve": "Read past the sentence about dislike.",
+        "avoid": "Do not stop at the members' complaint.",
+        "tip": "Kept is the opposite of dropped."
+      }
+    },
+    {
+      "id": "R3-058-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes Bath should open its own library of things.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "the nearest hire shop was in Bath",
+        "trap": "ng-vs-false",
+        "whyWrong": "Bath is mentioned only as the nearest hire shop. The writer never says Bath should open a library of things.",
+        "improve": "Check whether the writer comments on Bath at all.",
+        "avoid": "Do not choose No unless the writer disagrees with the claim.",
+        "tip": "NOT GIVEN means the passage does not answer the question."
+      }
+    },
+    {
+      "id": "R3-058-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a Thursday opening would help Cheap Street.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A reliable carpet cleaner, a clear rule about damage, and a Thursday opening would do more for Cheap Street than another donated fondue set.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer lists a Thursday opening among the changes that would help.",
+        "improve": "Find the closing sentence about Cheap Street.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-058-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "Why did volunteers decide to keep a paper list of borrowers after the flood?",
+      "answer": "A",
+      "options": [
+        "A In case the website failed again",
+        "B Because the church hall refused handwritten lists",
+        "C Because power tools had been ruined"
+      ],
+      "explanation": {
+        "evidence": "the volunteers decided to keep a paper list of borrowers in case the website failed again",
+        "trap": "wrong-option",
+        "whyWrong": "They kept the paper list in case the website failed again.",
+        "improve": "Eliminate options the flood paragraph rejects.",
+        "avoid": "Do not choose the power-tool option; those tools survived.",
+        "tip": "The correct option repeats the reason given after the shop reopened."
+      }
+    },
+    {
+      "id": "R3-058-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "The first-time demonstration for certain tools lasted ______ minutes.",
+      "answer": "fifteen",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "The demonstration lasted fifteen minutes",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the demonstration lasted fifteen minutes.",
+        "improve": "Find the sentence about the demonstration.",
+        "avoid": "Do not write eleven, which is the number of weeks the shop was closed.",
+        "tip": "A number word is acceptable if it stays inside the word limit."
+      }
+    },
+    {
+      "id": "R3-058-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "After flood water entered the shop, it closed for ______ weeks.",
+      "answer": "eleven",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "The shop closed for eleven weeks.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the shop closed for eleven weeks.",
+        "improve": "Find the sentence about the closure.",
+        "avoid": "Do not write fifteen, which is the length of the demonstration.",
+        "tip": "Stay inside the one-word limit."
+      }
+    },
+    {
+      "id": "R3-058-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did the lending room open on Cheap Street?",
+      "answer": "2016",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "On a wet Saturday in April 2016",
+        "trap": "distractor",
+        "whyWrong": "The lending room opened in April 2016. The 2018 date belongs to the damaged drill.",
+        "improve": "Match the year to the opening of the lending room.",
+        "avoid": "Do not copy the flood year or the membership-vote year.",
+        "tip": "The opening month is named in the first sentence of paragraph A."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

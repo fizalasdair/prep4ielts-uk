@@ -1,1 +1,286 @@
-{"id": "R3-006", "skill": "reading", "section": 3, "title": "Warm Banks in local life", "scenario": "A long passage about warm banks.", "texts": [{"id": "R3-006-P", "title": "Warm Banks in local life", "kind": "passage", "body": "Warm Banks in Leicester\n\nA\nIn 1998, local people began keeping notes on warm banks in Leicester. Chloe Silva confirmed that Mei Okafor should carry a contact number when asking about the warm banks arrangements in Leicester. The note for this visit also mentions Market Square and booking reference BK0601. Chloe Silva reminded everyone that Ryan Clarke's papers should include a named folder, dated and easy to read. The note for this visit also mentions Market Square and booking reference BK0611.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Chloe Silva added that Fatima Hughes should bring the staff pass before 8.40 on Wednesday. The note for this visit also mentions Quay Side and booking reference BK0602. Chloe Silva pointed out that the side entrance closes at 10.05 on Monday, so later questions from Ibrahim Begum go to the main desk. The note for this visit also mentions Quay Side and booking reference BK0612.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Lucy Khan can leave a proof of address at the room at the end of the corridor when arriving early for the warm banks visit in Leicester. The note for this visit also mentions Forge Lane and booking reference BK0603. Before the September visit in Leicester, Chloe Silva asked for a list of questions to be checked against the booking in Ben Fraser's name. The note for this visit also mentions Forge Lane and booking reference BK0613.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that warm banks caused that skill. On Friday in March, Chloe Silva said, Oliver Nowak should arrive at 10.05 and wait at the side entrance. The note for this visit also mentions King Street and booking reference BK0604. Amelia Duffy telephoned the Leicester office in November and was told to wait at the quiet waiting area. The note for this visit also mentions King Street and booking reference BK0614.\n\nE\nPolicy writers must decide whether warm banks is ordinary infrastructure for Leicester. Chloe Silva asked Jamal Campbell to bring a spare set of keys and to read the Leicester notice before asking about warm banks. The note for this visit also mentions Mill Lane and booking reference BK0605. Chloe Silva wrote that Priya Iqbal can leave a signed consent slip at the noticeboard by reception any time before 14.45 on Thursday. The note for this visit also mentions Mill Lane and booking reference BK0615.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. The Leicester team keeps spare copies of the concession letter at the quiet waiting area in case a warm banks booking changes. The note for this visit also mentions Harbour Road and booking reference BK0606. The March note for Hannah Owens says the appointment in Leicester moved to 15.10, beside the small office behind the counter. The note for this visit also mentions Harbour Road and booking reference BK0616.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. If a short covering note is missing, Chloe Silva explained, the Leicester desk can discuss warm banks but cannot finish the booking for Callum Ahmed. The note for this visit also mentions Station Approach and booking reference BK0607. Chloe Silva confirmed that Sofia Shah should carry a contact number when asking about the warm banks arrangements in Leicester. The note for this visit also mentions Station Approach and booking reference BK0617. Chloe Silva mentioned a Friday queue at the small office behind the counter, usually worst just before 15.10, when Chloe Nowak and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK0640. For the warm banks visit in Leicester, Chloe Silva recommended that Mei Campbell arrive with a passport photograph and wait at the covered bay outside. The note for this visit also mentions Market Square and booking reference BK0641. Chloe Silva said the 8.40 slot on Monday is kept for Fatima Silva, who already sent the booking reference to the Leicester office. The note for this visit also mentions Quay Side and booking reference BK0642. Chloe Silva reminded everyone that Lucy Ahmed's papers should include a named folder, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK0643."}], "questions": [{"id": "R3-006-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-006-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-006-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-006-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-006-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-006-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-006-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-006-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-006-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-006-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-006-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-006-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-006-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1998", "explanation": {"evidence": "In 1998", "trap": "distractor", "whyWrong": "The notes began in 1998.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1998", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1998."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-006",
+  "skill": "reading",
+  "section": 3,
+  "title": "Warm Banks in local life",
+  "scenario": "A long passage about warm banks.",
+  "texts": [
+    {
+      "id": "R3-006-P",
+      "title": "Warm banks and the winter rooms that opened in a hurry",
+      "kind": "passage",
+      "body": "Warm banks and the winter rooms that opened in a hurry\n\nA\nWarm banks appeared widely in Britain in the winter of 2022, when household energy bills rose faster than wages and many people faced a choice between heating and food. Churches, libraries, leisure centres and community halls offered a heated room, a chair and often a hot drink, without asking visitors to prove hardship. The phrase itself was new to most local papers, though parish rooms had long opened in cold snaps. In Bradford, a warm space at the Laisterdyke community hub began on 3 November 2022, staffed by two council workers and a rota of volunteers. The first week drew eleven visitors, most of them older residents who lived alone in nearby terraces.\n\nB\nThe hub stayed open because people told one another, not because a poster campaign filled the room. A retired bus driver named Iqbal Hussain started coming after a neighbour mentioned the kettle in the side hall. Several visitors later said they had heard of the warm space from a pharmacist, not from the council website. That pattern does not show that official notices failed. It does show that a heated room can be available and still be unknown to people who pass the same door each day. Hussain began bringing a spare pair of gloves, and regulars learned to ask him which afternoon the soup was served.\n\nC\nAs more warm banks opened, funders and councils asked for visitor totals, opening hours and the cost of extra heating. Those figures were easy to enter on a weekly sheet. They could not record the conversation that persuaded someone to apply for a heating grant, or the relief of a parent who could let children do homework in a warm room. Hub coordinator Samira Quinn wrote that the sheets rewarded headcounts, and that a quiet hour of company rarely appeared in the weekly totals. Some venues began to worry that a low Tuesday total would be read as failure, even when the people who came had stayed for three hours.\n\nD\nCritics of warm banks argued that a heated hall was a poor substitute for a home that people could afford to heat. Supporters did not deny that point. They argued that, in that winter, a warm room was a practical stopgap: it kept people safe for a few hours and connected them with advice on bills. Later accounts of the first Bradford weeks did not pretend the hub was ideal. The side hall was noisy, the only accessible toilet was across a cold yard, and some visitors felt embarrassed to sit in a public room because they could not heat their own kitchen. Naming those faults did not lead Quinn to close the space. It led her to move the seating, add a second heater and put advice leaflets beside the tea urn rather than on a distant noticeboard.\n\nE\nNot every warm bank lasted into the spring. Two well-publicised venues in larger towns opened seven days a week, then closed in February when volunteer energy and emergency grants ran out. The Laisterdyke hub survived because it opened on four afternoons, published the same hours for the whole winter, and kept a small advice table staffed by a welfare volunteer on Thursdays. Seven-day openings drew cameras and a civic visit. The four-afternoon pattern was still running when a second cold spell arrived in January 2023.\n\nF\nA 2023 survey of regular visitors at warm spaces in Bradford, Leeds and Huddersfield found that many had used the room to complete a benefits form or to ask how a prepayment meter worked. People who dropped in once were less likely to have sought that help. The Bradford team noted that the survey cannot prove sitting in a warm bank caused people to claim support they were owed. People who already looked for advice may have been more willing to stay after drinking tea. The findings still challenged the view that a warm bank is only a heated waiting room. Visitors were using the space as a doorway to practical help, not merely as a chair beside a radiator.\n\nG\nWelfare officers now face a choice: keep warm banks as an emergency extra, or fold them into ordinary winter provision. Clearer signs on the hub door, a later closing hour and a private corner for advice can help. People who used the Laisterdyke room still asked for someone who could check a bill without booking a formal advice slot. A volunteer on the door from 13:00 until 16:30 was mentioned more often than a new online booking system. The 2023 writers argued that a warm bank earns trust as a neighbourhood room with useful information, rather than as a gesture that appears only when headlines mention fuel poverty.\n\nA warm room needs hours that stay published, a volunteer who can point to reliable advice, and organisers willing to keep going when the first week looks quiet. A short winter campaign often closes just as visitors begin to bring more difficult questions."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-006-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "ii",
+      "options": [
+        "i Why every warm bank closed before Christmas",
+        "ii A new winter room in Bradford after bills rose",
+        "iii How online booking filled the hub in the first week",
+        "iv How visitors actually heard about the Laisterdyke space",
+        "v What weekly sheets could not record",
+        "vi Faults in the first weeks that the coordinator chose to fix",
+        "vii Why a four-afternoon hub outlasted seven-day launches",
+        "viii A survey of visitors who used the room for practical advice",
+        "ix What Laisterdyke visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "In Bradford, a warm space at the Laisterdyke community hub began on 3 November 2022, staffed by two council workers and a rota of volunteers.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A explains the 2022 rise of warm banks and the quiet first week at the Laisterdyke hub.",
+        "improve": "Choose the heading that covers the origin of the Bradford room, not the later survey.",
+        "avoid": "Do not pick a heading about closure; the hub continued after a thin first week.",
+        "tip": "The opening paragraph is about beginnings, not about funding sheets."
+      }
+    },
+    {
+      "id": "R3-006-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iv",
+      "options": [
+        "i Why every warm bank closed before Christmas",
+        "ii A new winter room in Bradford after bills rose",
+        "iii How online booking filled the hub in the first week",
+        "iv How visitors actually heard about the Laisterdyke space",
+        "v What weekly sheets could not record",
+        "vi Faults in the first weeks that the coordinator chose to fix",
+        "vii Why a four-afternoon hub outlasted seven-day launches",
+        "viii A survey of visitors who used the room for practical advice",
+        "ix What Laisterdyke visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "Several visitors later said they had heard of the warm space from a pharmacist, not from the council website.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about word of mouth, including Hussain hearing of the kettle from a neighbour.",
+        "improve": "Look at how people found the hub, not at the later advice survey.",
+        "avoid": "Do not choose the weekly-sheets heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one detail such as the spare gloves."
+      }
+    },
+    {
+      "id": "R3-006-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i Why every warm bank closed before Christmas",
+        "ii A new winter room in Bradford after bills rose",
+        "iii How online booking filled the hub in the first week",
+        "iv How visitors actually heard about the Laisterdyke space",
+        "v What weekly sheets could not record",
+        "vi Faults in the first weeks that the coordinator chose to fix",
+        "vii Why a four-afternoon hub outlasted seven-day launches",
+        "viii A survey of visitors who used the room for practical advice",
+        "ix What Laisterdyke visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "a quiet hour of company rarely appeared in the weekly totals",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why visitor totals missed grant conversations and homework in a warm room.",
+        "improve": "The paragraph is about measurement, not about the cold yard.",
+        "avoid": "Do not pick a heading about closure; more warm banks were opening.",
+        "tip": "Headcounts versus company is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-006-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why every warm bank closed before Christmas",
+        "ii A new winter room in Bradford after bills rose",
+        "iii How online booking filled the hub in the first week",
+        "iv How visitors actually heard about the Laisterdyke space",
+        "v What weekly sheets could not record",
+        "vi Faults in the first weeks that the coordinator chose to fix",
+        "vii Why a four-afternoon hub outlasted seven-day launches",
+        "viii A survey of visitors who used the room for practical advice",
+        "ix What Laisterdyke visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "Naming those faults did not lead Quinn to close the space.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D lists noise, a cold yard and embarrassment, then describes the changes Quinn made.",
+        "improve": "Note that the writer still wanted the space improved, not ended.",
+        "avoid": "Do not choose a closure heading; Quinn did not close the space.",
+        "tip": "Listing faults is not the same as declaring the hub finished."
+      }
+    },
+    {
+      "id": "R3-006-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i Why every warm bank closed before Christmas",
+        "ii A new winter room in Bradford after bills rose",
+        "iii How online booking filled the hub in the first week",
+        "iv How visitors actually heard about the Laisterdyke space",
+        "v What weekly sheets could not record",
+        "vi Faults in the first weeks that the coordinator chose to fix",
+        "vii Why a four-afternoon hub outlasted seven-day launches",
+        "viii A survey of visitors who used the room for practical advice",
+        "ix What Laisterdyke visitors still wanted at the welcome table"
+      ],
+      "explanation": {
+        "evidence": "The Laisterdyke hub survived because it opened on four afternoons, published the same hours for the whole winter",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E contrasts seven-day venues that closed in February with the modest Laisterdyke hub that lasted.",
+        "improve": "The paragraph is about what survived, not about the later survey of advice.",
+        "avoid": "Do not choose the heading that says every warm bank closed before Christmas.",
+        "tip": "A heading that says every warm bank closed is too strong."
+      }
+    },
+    {
+      "id": "R3-006-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a quiet hour of company was easy to capture in the weekly totals.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a quiet hour of company rarely appeared in the weekly totals",
+        "trap": "paraphrase",
+        "whyWrong": "Quinn wrote that a quiet hour of company rarely appeared in the weekly totals.",
+        "improve": "Match the statement to the view reported in paragraph C.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-006-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the first Bradford hub was a fully ideal venue.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Later accounts of the first Bradford weeks did not pretend the hub was ideal.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says later accounts did not pretend the hub was ideal, and it lists noise and a cold yard.",
+        "improve": "Look at paragraph D for the condition of the first weeks.",
+        "avoid": "Do not confuse later improvements with a claim that the hub was already ideal.",
+        "tip": "A refusal to call the hub ideal contradicts a claim that it was fully ideal."
+      }
+    },
+    {
+      "id": "R3-006-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Iqbal Hussain later became a council worker at the hub.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "A retired bus driver named Iqbal Hussain started coming after a neighbour mentioned the kettle in the side hall.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Hussain as a retired bus driver and visitor, and does not say whether he later became a council worker.",
+        "improve": "Separate a named visitor from a later job that the article never mentions.",
+        "avoid": "Do not choose NO only because a staff post is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-006-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a later closing hour can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Clearer signs on the hub door, a later closing hour and a private corner for advice can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a later closing hour can help.",
+        "improve": "Find the sentence that lists practical improvements in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-006-10",
+      "number": 10,
+      "type": "mcq-single",
+        "prompt": "What did people who used the Laisterdyke room still want?",
+      "answer": "B",
+      "options": [
+        "A A mayor at every winter session",
+        "B Someone who could check a bill without booking a formal advice slot",
+        "C Seven-day opening with emergency grants"
+      ],
+      "explanation": {
+        "evidence": "People who used the Laisterdyke room still asked for someone who could check a bill without booking a formal advice slot.",
+        "trap": "wrong-option",
+        "whyWrong": "Users of the Laisterdyke room wanted someone who could check a bill without a formal advice booking. Seven-day venues later closed when volunteer energy and emergency grants ran out.",
+        "improve": "Eliminate options the passage links to failed launches or to a mayor.",
+        "avoid": "Do not choose seven-day opening; those venues closed in February.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-006-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "The Laisterdyke hub kept a small advice table staffed by a welfare volunteer on ______.",
+      "answer": "Thursdays",
+      "wordLimit": 1,
+      "alternatives": [
+        "Thursday"
+      ],
+      "explanation": {
+        "evidence": "kept a small advice table staffed by a welfare volunteer on Thursdays",
+        "trap": "paraphrase",
+        "whyWrong": "The advice table was staffed on Thursdays. Tuesday is mentioned as a day when a low total might be misread.",
+        "improve": "Find the sentence about the modest Laisterdyke arrangement.",
+        "avoid": "Do not write Tuesday, which belongs to the discussion of headcounts.",
+        "tip": "The gap needs the day that completes the summary."
+      }
+    },
+    {
+      "id": "R3-006-12",
+      "number": 12,
+      "type": "short-answer",
+      "prompt": "How many visitors came in the first week at the Laisterdyke hub?",
+      "answer": "eleven",
+      "wordLimit": 1,
+      "alternatives": [
+        "11"
+      ],
+      "explanation": {
+        "evidence": "The first week drew eleven visitors",
+        "trap": "distractor",
+        "whyWrong": "The first week drew eleven visitors. The hub was staffed by two council workers, which is a different figure.",
+        "improve": "Match the number to the first week, not to the staffing rota.",
+        "avoid": "Do not copy the number of council workers.",
+        "tip": "Long passages often contain more than one figure."
+      }
+    },
+    {
+      "id": "R3-006-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "On which date did the Laisterdyke warm space begin?",
+      "answer": "3 November 2022",
+      "wordLimit": 3,
+      "alternatives": [
+        "3 November",
+        "November 3 2022"
+      ],
+      "explanation": {
+        "evidence": "a warm space at the Laisterdyke community hub began on 3 November 2022",
+        "trap": "distractor",
+        "whyWrong": "The hub began on 3 November 2022. January 2023 belongs to the second cold spell.",
+        "improve": "Match the date to the opening of the warm space.",
+        "avoid": "Do not copy the date of the later cold spell.",
+        "tip": "Stay inside the three-word limit."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

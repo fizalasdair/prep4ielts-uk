@@ -1,1 +1,276 @@
-{"id": "R3-009", "skill": "reading", "section": 3, "title": "Park Benches in local life", "scenario": "A long passage about park benches.", "texts": [{"id": "R3-009-P", "title": "Park Benches in local life", "kind": "passage", "body": "Park Benches in Newcastle\n\nA\nIn 2001, local people began keeping notes on park benches in Newcastle. The December note for Oliver Mensah says the appointment in Newcastle moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions King Street and booking reference BK0901. Ben Walsh said the 13.20 slot on Wednesday is kept for Amelia Hughes, who already sent the previous receipt to the Newcastle office. The note for this visit also mentions King Street and booking reference BK0911.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Ben Walsh confirmed that Jamal Clarke should carry a proof of address when asking about the park benches arrangements in Newcastle. The note for this visit also mentions Mill Lane and booking reference BK0902. Ben Walsh reminded everyone that Priya Khan's papers should include a list of questions, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK0912.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Ben Walsh added that Noah Begum should bring the appointment card before 13.20 on Monday. The note for this visit also mentions Harbour Road and booking reference BK0903. Ben Walsh pointed out that the room at the end of the corridor closes at 15.10 on Friday, so later questions from Hannah Nowak go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK0913.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that park benches caused that skill. Callum Fraser can leave a spare set of keys at the desk nearest the window when arriving early for the park benches visit in Newcastle. The note for this visit also mentions Station Approach and booking reference BK0904. Before the February visit in Newcastle, Ben Walsh asked for a signed consent slip to be checked against the booking in Sofia Campbell's name. The note for this visit also mentions Station Approach and booking reference BK0914.\n\nE\nPolicy writers must decide whether park benches is ordinary infrastructure for Newcastle. On Wednesday in August, Ben Walsh said, Hassan Duffy should arrive at 15.10 and wait at the room at the end of the corridor. The note for this visit also mentions Victoria Avenue and booking reference BK0905. Grace Silva telephoned the Newcastle office in April and was told to wait at the first-floor desk. The note for this visit also mentions Victoria Avenue and booking reference BK0915.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Ben Walsh asked Leo Iqbal to bring a short covering note and to read the Newcastle notice before asking about park benches. The note for this visit also mentions Church Path and booking reference BK0906. Ben Walsh wrote that Aisha Ahmed can leave a contact number at the quiet waiting area any time before 9.15 on Tuesday. The note for this visit also mentions Church Path and booking reference BK0916.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. The Newcastle team keeps spare copies of the induction sheet at the first-floor desk in case a park benches booking changes. The note for this visit also mentions Oak Crescent and booking reference BK0907. The August note for Chloe Brennan says the appointment in Newcastle moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions Oak Crescent and booking reference BK0917. If a passport photograph is missing, Ben Walsh explained, the Newcastle desk can discuss park benches but cannot finish the booking for Lucy Fraser. The note for this visit also mentions Forge Lane and booking reference BK0940. Ben Walsh mentioned a Wednesday queue at the noticeboard by reception, usually worst just before 10.05, when Oliver Duffy and other visitors arrive together. The note for this visit also mentions King Street and booking reference BK0941. For the park benches visit in Newcastle, Ben Walsh recommended that Jamal Iqbal arrive with a named folder and wait at the small office behind the counter. The note for this visit also mentions Mill Lane and booking reference BK0942."}], "questions": [{"id": "R3-009-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-009-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-009-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-009-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-009-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-009-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-009-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-009-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-009-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-009-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-009-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-009-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-009-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2001", "explanation": {"evidence": "In 2001", "trap": "distractor", "whyWrong": "The notes began in 2001.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2001", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2001."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-009",
+  "skill": "reading",
+  "section": 3,
+  "title": "Park Benches in local life",
+  "scenario": "A long passage about park benches.",
+  "texts": [
+    {
+      "id": "R3-009-P",
+      "title": "Park benches and the right to pause in public",
+      "kind": "passage",
+      "body": "Park benches and the right to pause in public\n\nA\nFor much of the late twentieth century, a British park bench was treated as cheap furniture that could be removed whenever a square looked untidy. Older residents who needed a rest between shops often found that the seats they remembered had gone. In Bath, a row of iron benches disappeared from a riverside walk in 2004 after complaints that the paint was peeling and that the seats attracted litter. The replacement plan offered two metal stools with no backs. After one wet summer, walkers began sitting on the low wall instead, and the parks team nearly concluded that benches were no longer wanted.\n\nB\nThe seats returned because a walking group started photographing the empty bolt holes, and because a pharmacist on the high street kept a handwritten list of places where customers could sit. A glossy parks leaflet showed flower beds and said almost nothing about rest. Interviews carried out later found that many older residents had learned which benches remained from a neighbour or a dog walker, not from the council map. That pattern does not prove that local talk caused the later campaign. It does show that a missing bench can reshape a daily route even when the path itself is still open.\n\nC\nWhen the council began replacing seats, officers were asked for the number of benches installed, the cost of each unit and the dates of inspections. Those figures were straightforward to pull from an inspection sheet. They could not capture the extra ten minutes an older shopper needed, the confidence to walk as far as the chemist, or the decision to stay at home on a hot afternoon. A parks officer later wrote that the returns rewarded new installations, while a usable pause on a steep street was awkward to record.\n\nD\nCritics sometimes describe benches as magnets for noise, drinking and overnight sleeping, and they argue that a tidy square is a safer square. Regular users reject that picture. For them a bench is ordinary public equipment: it lets someone wait for a bus, eat a sandwich or recover after a climb. Later surveys refused a golden picture of the old seats. Many were splintered, some faced a blank wall, and several had armrests added in ways that made lying down harder without making sitting easier. Recording those faults did not persuade the researchers to demand the removal of every bench. It led them to ask for backs, shade and a repair rota that people could trust.\n\nE\nA 2017 study of regular park users in three English towns found that many could sketch the benches along their usual walking loop from memory. People who used the parks only now and then could rarely draw the same loop. The authors stayed cautious: the finding does not prove that benches caused that skill. People who already walked those paths may simply have noticed the seats. Even so, the study challenged the idea that a bench is only a decorative extra. Users were learning a second map of the town, built around shade, toilets and places where a tired person could stop without buying a coffee.\n\nF\nNot every redesign succeeded. Two ambitious schemes commissioned sculptural seats for new civic squares, then struggled to repair them when the specialist parts were no longer made. The projects that lasted were modest. They used a standard bench with a back, kept the same positions for several years, and published a repair number that residents believed would be answered. Dramatic designs photographed well at unveiling. The quieter seats were the ones still occupied five summers later.\n\nG\nParks officers now have to decide whether benches are street clutter or ordinary public infrastructure. A back rest, a little shade and a seat near a crossing can help. Users in the Bath interviews still wanted a place to sit without first entering a cafe. A bench beside the riverside path was mentioned more often than a new trail app. The writers concluded that a town works best when rest is treated as part of walking, not as a privilege reserved for people who can afford a table.\n\nThe practical lesson from Bath is modest. A park bench does not need a design prize or a launch photograph. It needs a back that remains in one spot long enough for walkers to rely on it, a repair crew that answers the published number, and a council willing to keep the seat when the first summer looks messy. Towns that treat benches as an experiment often remove them just as older residents begin to plan walks around them. Towns that treat them as ordinary furniture give people time to use the street at a slower pace."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-009-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about trail apps",
+        "ii Why cafes improve walking speed",
+        "iii A fragile riverside rest after removals",
+        "iv When returns missed a usable pause",
+        "v Why every later redesign failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest seats that stayed occupied",
+        "viii A second map of places to stop",
+        "ix How residents actually learned which benches remained"
+      ],
+      "explanation": {
+        "evidence": "the parks team nearly concluded that benches were no longer wanted",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain period after the Bath benches were removed.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word bench.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-009-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about trail apps",
+        "ii Why cafes improve walking speed",
+        "iii A fragile riverside rest after removals",
+        "iv When returns missed a usable pause",
+        "v Why every later redesign failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest seats that stayed occupied",
+        "viii A second map of places to stop",
+        "ix How residents actually learned which benches remained"
+      ],
+      "explanation": {
+        "evidence": "many older residents had learned which benches remained from a neighbour or a dog walker",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about local talk and handwritten lists.",
+        "improve": "Look at how people found remaining seats, not at the later study.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-009-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about trail apps",
+        "ii Why cafes improve walking speed",
+        "iii A fragile riverside rest after removals",
+        "iv When returns missed a usable pause",
+        "v Why every later redesign failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest seats that stayed occupied",
+        "viii A second map of places to stop",
+        "ix How residents actually learned which benches remained"
+      ],
+      "explanation": {
+        "evidence": "the returns rewarded new installations, while a usable pause on a steep street was awkward to record",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why official returns missed rest and confidence.",
+        "improve": "The paragraph is about measurement, not about shade.",
+        "avoid": "Do not pick a heading about failure; the council was replacing seats.",
+        "tip": "Installations versus a usable pause is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-009-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about trail apps",
+        "ii Why cafes improve walking speed",
+        "iii A fragile riverside rest after removals",
+        "iv When returns missed a usable pause",
+        "v Why every later redesign failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest seats that stayed occupied",
+        "viii A second map of places to stop",
+        "ix How residents actually learned which benches remained"
+      ],
+      "explanation": {
+        "evidence": "Later surveys refused a golden picture of the old seats.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a golden picture and lists faults in the old seats.",
+        "improve": "Note that the researchers still wanted benches improved, not removed.",
+        "avoid": "Do not choose a failure heading; the researchers did not call for every bench to be taken away.",
+        "tip": "Refusing a golden picture is not the same as declaring benches unwanted."
+      }
+    },
+    {
+      "id": "R3-009-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about trail apps",
+        "ii Why cafes improve walking speed",
+        "iii A fragile riverside rest after removals",
+        "iv When returns missed a usable pause",
+        "v Why every later redesign failed",
+        "vi Faults that later surveys refused to hide",
+        "vii Modest seats that stayed occupied",
+        "viii A second map of places to stop",
+        "ix How residents actually learned which benches remained"
+      ],
+      "explanation": {
+        "evidence": "The projects that lasted were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed sculptural schemes with modest projects that lasted.",
+        "improve": "The paragraph is about what survived, not about walking memory.",
+        "avoid": "Do not choose 'why every later redesign failed'; some projects lasted.",
+        "tip": "A heading that says every redesign failed is too strong."
+      }
+    },
+    {
+      "id": "R3-009-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a usable pause was easy to record on the official returns.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a usable pause on a steep street was awkward to record",
+        "trap": "paraphrase",
+        "whyWrong": "The officer said a usable pause was awkward to record.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-009-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the old seats were in perfect condition.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Many were splintered, some faced a blank wall",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says many old seats were splintered.",
+        "improve": "Look at paragraph D for the condition of the old seats.",
+        "avoid": "Do not confuse later requests for backs and shade with a claim that the old seats were already sound.",
+        "tip": "A description of splintered seats contradicts perfect condition."
+      }
+    },
+    {
+      "id": "R3-009-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks cafes should be required to offer free seats to non-customers.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Users in the Bath interviews still wanted a place to sit without first entering a cafe.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage says interviewees wanted a seat without entering a cafe, but it never says cafes should be required to offer free seats.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a wish for public seating as a rule for private cafes.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-009-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a back rest can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A back rest, a little shade and a seat near a crossing can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a back rest can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-009-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Bath interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A golden picture of the old seats",
+        "B A place to sit without first entering a cafe",
+        "C Sculptural seats in new civic squares"
+      ],
+      "explanation": {
+        "evidence": "Users in the Bath interviews still wanted a place to sit without first entering a cafe.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted a public place to sit without going into a cafe.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the golden-picture option; later surveys refused a golden picture of the old seats.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-009-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects published a repair number that residents ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published a repair number that residents believed would be answered",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says residents believed the repair number would be answered.",
+        "improve": "Find the sentence about projects that lasted.",
+        "avoid": "Do not write modest, which describes the projects rather than the number.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-009-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later struggled to ______.",
+      "answer": "repair them",
+      "wordLimit": 2,
+      "explanation": {
+        "evidence": "then struggled to repair them when the specialist parts were no longer made",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to repair the sculptural seats.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write specialist parts, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the two-word limit."
+      }
+    },
+    {
+      "id": "R3-009-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a row of iron benches disappear from a riverside walk in Bath?",
+      "answer": "2004",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "disappeared from a riverside walk in 2004",
+        "trap": "distractor",
+        "whyWrong": "The Bath benches disappeared in 2004. The 2017 date belongs to the later study.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the study year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

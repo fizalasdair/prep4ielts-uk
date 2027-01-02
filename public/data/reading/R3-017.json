@@ -1,1 +1,276 @@
-{"id": "R3-017", "skill": "reading", "section": 3, "title": "Cycle Hangars in local life", "scenario": "A long passage about cycle hangars.", "texts": [{"id": "R3-017-P", "title": "Cycle Hangars in local life", "kind": "passage", "body": "Cycle Hangars in Hull\n\nA\nIn 2009, local people began keeping notes on cycle hangars in Hull. Ryan Shah mentioned a Monday queue at the noticeboard by reception, usually worst just before 10.05, when Ibrahim Owens and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK1701. Ryan Shah added that Fatima Brennan should bring the appointment card before 13.20 on Friday. The note for this visit also mentions Quay Side and booking reference BK1711.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. For the cycle hangars visit in Hull, Ryan Shah recommended that Ben Shah arrive with a named folder and wait at the small office behind the counter. The note for this visit also mentions Forge Lane and booking reference BK1702. Lucy Walsh can leave a spare set of keys at the desk nearest the window when arriving early for the cycle hangars visit in Hull. The note for this visit also mentions Forge Lane and booking reference BK1712.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Ryan Shah said the 13.20 slot on Wednesday is kept for Amelia Patel, who already sent the previous receipt to the Hull office. The note for this visit also mentions King Street and booking reference BK1703. On Monday in August, Ryan Shah said, Oliver Mensah should arrive at 15.10 and wait at the room at the end of the corridor. The note for this visit also mentions King Street and booking reference BK1713.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that cycle hangars caused that skill. Ryan Shah reminded everyone that Priya Okafor's papers should include a list of questions, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK1704. Ryan Shah asked Jamal Clarke to bring a short covering note and to read the Hull notice before asking about cycle hangars. The note for this visit also mentions Mill Lane and booking reference BK1714.\n\nE\nPolicy writers must decide whether cycle hangars is ordinary infrastructure for Hull. Ryan Shah pointed out that the room at the end of the corridor closes at 15.10 on Friday, so later questions from Hannah Hughes go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK1705. The Hull team keeps spare copies of the induction sheet at the first-floor desk in case a cycle hangars booking changes. The note for this visit also mentions Harbour Road and booking reference BK1715.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Before the June visit in Hull, Ryan Shah asked for a signed consent slip to be checked against the booking in Sofia Khan's name. The note for this visit also mentions Station Approach and booking reference BK1706. If a passport photograph is missing, Ryan Shah explained, the Hull desk can discuss cycle hangars but cannot finish the booking for Callum Fraser. The note for this visit also mentions Station Approach and booking reference BK1716.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Grace Nowak telephoned the Hull office in August and was told to wait at the first-floor desk. The note for this visit also mentions Victoria Avenue and booking reference BK1707. Ryan Shah mentioned a Friday queue at the noticeboard by reception, usually worst just before 10.05, when Hassan Duffy and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK1717. Ryan Shah wrote that Ryan Okafor can leave a contact number at the quiet waiting area any time before 9.15 on Thursday. The note for this visit also mentions Market Square and booking reference BK1740. The April note for Ibrahim Hughes says the appointment in Hull moved to 10.05, beside the noticeboard by reception. The note for this visit also mentions Quay Side and booking reference BK1741. Ryan Shah confirmed that Ben Khan should carry a proof of address when asking about the cycle hangars arrangements in Hull. The note for this visit also mentions Forge Lane and booking reference BK1742."}], "questions": [{"id": "R3-017-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-017-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-017-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-017-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-017-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-017-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-017-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-017-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-017-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-017-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-017-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-017-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-017-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2009", "explanation": {"evidence": "In 2009", "trap": "distractor", "whyWrong": "The notes began in 2009.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2009", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2009."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-017",
+  "skill": "reading",
+  "section": 3,
+  "title": "Cycle Hangars in local life",
+  "scenario": "A long passage about cycle hangars.",
+  "texts": [
+    {
+      "id": "R3-017-P",
+      "title": "Cycle hangars and the bikes that finally stayed off the railings",
+      "kind": "passage",
+      "body": "Cycle hangars and the bikes that finally stayed off the railings\n\nA\nFor many years a bicycle on a British terrace street lived in a damp hallway, chained to railings, or left in a shared yard where theft was common. Purpose-built cycle hangars had appeared on some London estates in the early 2000s, yet outside the capital they were still treated as an experiment for keen riders rather than as ordinary street parking. In Sheffield, the first six hangars were installed on a Walkley terrace in 2016 after residents told housing officers that bikes stored in cellars were being abandoned and that the railings outside the corner shop were crowded with twisted locks. Each hangar held six machines behind a steel door. The waiting list was typed on a single sheet, and after two doors jammed in a February frost the housing team nearly removed the units before the spring.\n\nB\nThe hangars remained because a bike shop on South Road began explaining the key deposit to customers, and because parents at the nearby primary school mentioned the units at the gate. A leaflet in the housing office drew almost no callers. Later interviews found that many regular users had heard about a free space from a neighbour or a workmate, not from the council website. That pattern does not show that shop talk produced the later rise in applications. It does show that a locked steel box can stay unknown to anyone who never walks that particular terrace.\n\nC\nWhen the housing team asked for money to add more hangars, the bid form wanted occupancy rates, reported thefts and the cost of each unit. Those figures were simple to enter. They could not record the parent who could at last leave a child's bike overnight, the nurse who stopped carrying a folding bike onto a bus, or the decision to cycle to a late shift because the machine would still be there in the morning. A project officer later wrote that the form rewarded filled spaces, while a first winter of reliable parking was awkward to score.\n\nD\nCritics sometimes claim that hangars spoil a street, attract dumped bikes, or serve only households that already cycle. Regular users reject that picture. For them a hangar is everyday parking: it sits beside the bins and the lamp post. Later inspections refused a rosy account of the first winter. Some locks had rusted, one door had no internal light, and a few keys had been issued to people who no longer lived on the street. Listing those faults did not persuade the inspectors to recommend removal. It led them to ask for better locks, a light inside each unit and a yearly check of the key list.\n\nE\nA 2019 survey of regular hangar users in three northern cities found that many could describe the streets between their hangar and the nearest cycle lane from memory. People who had used a hangar only once could rarely give the same description. The authors were careful: the survey does not prove that hangars caused that knowledge. People who already rode often may simply have been more likely to apply. Even so, the results challenged the idea that a hangar is only a metal cupboard for enthusiasts. Users were learning which routes felt safe after dark, and which junctions still needed a painted lane.\n\nF\nNot every expansion worked. Two ambitious schemes placed hangars in supermarket car parks and promised same-week keys, then struggled to hand out keys when the named contact left the job. The schemes that lasted were modest. They kept hangars on the same terraces for several years, published waiting-list updates that applicants believed, and asked a caretaker to oil the hinges each month. Grand launches photographed well beside a new housing block. The quieter terrace units were the ones still full five winters later.\n\nG\nHousing teams now have to decide whether cycle hangars are street furniture or ordinary bike parking. A clearer key label, a later collection hour and a shared notice on the hangar door can help. Users in the Sheffield interviews still wanted a person at the housing office who could explain the waiting list without a formal meeting. A named officer on Tuesday mornings was mentioned more often than a new booking app. The writers concluded that terrace cycling works best when a hangar is treated as ordinary parking, not as a trial that can vanish after one awkward winter.\n\nThe practical lesson from Walkley is modest. A cycle hangar does not need a painted mural or a launch ride. It needs a door that stays on the same terrace long enough for residents to trust the lock, a caretaker who oils the hinges, and a housing team willing to keep the units when the first frost looks disappointing. Streets that treat hangars as a pilot often remove them just as riders start to depend on overnight parking. Streets that treat them as ordinary parking give people time to leave a bike outside without chaining it to a railing.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-017-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about booking apps",
+        "ii Why hangars improve night vision",
+        "iii A fragile first terrace hangar scheme",
+        "iv When bid forms missed reliable parking",
+        "v Why every later scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace units that stayed full",
+        "viii Learning which routes felt safe after dark",
+        "ix How users actually heard about a free space"
+      ],
+      "explanation": {
+        "evidence": "after two doors jammed in a February frost the housing team nearly removed the units before the spring",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the Walkley hangars.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word hangar.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-017-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about booking apps",
+        "ii Why hangars improve night vision",
+        "iii A fragile first terrace hangar scheme",
+        "iv When bid forms missed reliable parking",
+        "v Why every later scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace units that stayed full",
+        "viii Learning which routes felt safe after dark",
+        "ix How users actually heard about a free space"
+      ],
+      "explanation": {
+        "evidence": "many regular users had heard about a free space from a neighbour or a workmate, not from the council website",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about shop talk and school-gate conversation.",
+        "improve": "Look at how people found a free space, not at the later survey.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-017-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about booking apps",
+        "ii Why hangars improve night vision",
+        "iii A fragile first terrace hangar scheme",
+        "iv When bid forms missed reliable parking",
+        "v Why every later scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace units that stayed full",
+        "viii Learning which routes felt safe after dark",
+        "ix How users actually heard about a free space"
+      ],
+      "explanation": {
+        "evidence": "the form rewarded filled spaces, while a first winter of reliable parking was awkward to score",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the bid form missed reliable overnight parking.",
+        "improve": "The paragraph is about measurement, not about lighting.",
+        "avoid": "Do not pick a heading about failure; the team was asking for more hangars.",
+        "tip": "Filled spaces versus reliable parking is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-017-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about booking apps",
+        "ii Why hangars improve night vision",
+        "iii A fragile first terrace hangar scheme",
+        "iv When bid forms missed reliable parking",
+        "v Why every later scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace units that stayed full",
+        "viii Learning which routes felt safe after dark",
+        "ix How users actually heard about a free space"
+      ],
+      "explanation": {
+        "evidence": "Later inspections refused a rosy account of the first winter.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a rosy story and lists early faults.",
+        "improve": "Note that the inspectors still wanted the hangars improved, not removed.",
+        "avoid": "Do not choose a removal heading; the inspectors did not recommend removal.",
+        "tip": "Refusing a rosy account is not the same as declaring the scheme finished."
+      }
+    },
+    {
+      "id": "R3-017-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about booking apps",
+        "ii Why hangars improve night vision",
+        "iii A fragile first terrace hangar scheme",
+        "iv When bid forms missed reliable parking",
+        "v Why every later scheme failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest terrace units that stayed full",
+        "viii Learning which routes felt safe after dark",
+        "ix How users actually heard about a free space"
+      ],
+      "explanation": {
+        "evidence": "The schemes that lasted were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed car-park schemes with modest terrace units that lasted.",
+        "improve": "The paragraph is about what survived, not about route knowledge.",
+        "avoid": "Do not choose 'why every later scheme failed'; some schemes lasted.",
+        "tip": "A heading that says every scheme failed is too strong."
+      }
+    },
+    {
+      "id": "R3-017-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a first winter of reliable parking was easy to score on the bid form.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a first winter of reliable parking was awkward to score",
+        "trap": "paraphrase",
+        "whyWrong": "The project officer said a first winter of reliable parking was awkward to score.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-017-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims every first hangar door had an internal light.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "one door had no internal light",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says one door had no internal light.",
+        "improve": "Look at paragraph D for the condition of the first units.",
+        "avoid": "Do not confuse later requests for a light with a claim that lights were already fitted.",
+        "tip": "A missing light contradicts the claim that every door had one."
+      }
+    },
+    {
+      "id": "R3-017-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks cycle hangars should be banned from terrace streets.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Critics sometimes claim that hangars spoil a street, attract dumped bikes, or serve only households that already cycle.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage reports critics' claims, but the writer never says hangars should be banned.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a reported criticism as the writer's own ban.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-017-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a clearer key label can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A clearer key label, a later collection hour and a shared notice on the hangar door can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a clearer key label can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-017-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Sheffield interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A rosy account of the first winter",
+        "B A person at the housing office who could explain the waiting list without a formal meeting",
+        "C Hangars placed in supermarket car parks"
+      ],
+      "explanation": {
+        "evidence": "Users in the Sheffield interviews still wanted a person at the housing office who could explain the waiting list without a formal meeting.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted an informal person to explain the waiting list.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the rosy-account option; later inspections refused a rosy account of the first winter.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-017-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting schemes published waiting-list updates that applicants ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published waiting-list updates that applicants believed",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says applicants believed the published waiting-list updates.",
+        "improve": "Find the sentence about schemes that lasted.",
+        "avoid": "Do not write modest, which describes the schemes rather than the updates.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-017-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later struggled to ______.",
+      "answer": "hand out keys",
+      "wordLimit": 3,
+      "explanation": {
+        "evidence": "then struggled to hand out keys when the named contact left the job",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to hand out keys.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write named contact, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the three-word limit."
+      }
+    },
+    {
+      "id": "R3-017-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year were the first six hangars installed on a Walkley terrace?",
+      "answer": "2016",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "the first six hangars were installed on a Walkley terrace in 2016",
+        "trap": "distractor",
+        "whyWrong": "The Walkley hangars were installed in 2016. The 2019 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

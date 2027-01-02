@@ -1,1 +1,275 @@
-{"id": "R3-037", "skill": "reading", "section": 3, "title": "Night Pharmacies in local life", "scenario": "A long passage about night pharmacies.", "texts": [{"id": "R3-037-P", "title": "Night Pharmacies in local life", "kind": "passage", "body": "Night Pharmacies in Hull\n\nA\nIn 2004, local people began keeping notes on night pharmacies in Hull. Ryan Okafor pointed out that the noticeboard by reception closes at 15.10 on Wednesday, so later questions from Ibrahim Nowak go to the main desk. The note for this visit also mentions Quay Side and booking reference BK3701. The Hull team keeps spare copies of the printed timetable at the covered bay outside in case a night pharmacies booking changes. The note for this visit also mentions Quay Side and booking reference BK3711.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Before the June visit in Hull, Ryan Okafor asked for a short covering note to be checked against the booking in Ben Campbell's name. The note for this visit also mentions Forge Lane and booking reference BK3702. If a contact number is missing, Ryan Okafor explained, the Hull desk can discuss night pharmacies but cannot finish the booking for Lucy Iqbal. The note for this visit also mentions Forge Lane and booking reference BK3712.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Amelia Silva telephoned the Hull office in August and was told to wait at the covered bay outside. The note for this visit also mentions King Street and booking reference BK3703. Ryan Okafor mentioned a Wednesday queue at the room at the end of the corridor, usually worst just before 10.05, when Oliver Owens and other visitors arrive together. The note for this visit also mentions King Street and booking reference BK3713.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that night pharmacies caused that skill. Ryan Okafor wrote that Priya Ahmed can leave a passport photograph at the desk nearest the window any time before 9.15 on Saturday. The note for this visit also mentions Mill Lane and booking reference BK3704. For the night pharmacies visit in Hull, Ryan Okafor recommended that Jamal Shah arrive with a proof of address and wait at the side entrance. The note for this visit also mentions Mill Lane and booking reference BK3714.\n\nE\nPolicy writers must decide whether night pharmacies is ordinary infrastructure for Hull. The December note for Hannah Brennan says the appointment in Hull moved to 10.05, beside the room at the end of the corridor. The note for this visit also mentions Harbour Road and booking reference BK3705. Ryan Okafor said the 13.20 slot on Friday is kept for Noah Patel, who already sent the appointment card to the Hull office. The note for this visit also mentions Harbour Road and booking reference BK3715.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Ryan Okafor confirmed that Sofia Walsh should carry a named folder when asking about the night pharmacies arrangements in Hull. The note for this visit also mentions Station Approach and booking reference BK3706. Ryan Okafor reminded everyone that Callum Okafor's papers should include a spare set of keys, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK3716.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Ryan Okafor added that Grace Mensah should bring the previous receipt before 13.20 on Wednesday. The note for this visit also mentions Victoria Avenue and booking reference BK3707. Ryan Okafor pointed out that the noticeboard by reception closes at 15.10 on Monday, so later questions from Hassan Hughes go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK3717. Ryan Ahmed can leave a list of questions at the quiet waiting area when arriving early for the night pharmacies visit in Hull. The note for this visit also mentions Market Square and booking reference BK3740. On Monday in December, Ryan Okafor said, Ibrahim Brennan should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions Quay Side and booking reference BK3741. Ryan Okafor asked Ben Walsh to bring a signed consent slip and to read the Hull notice before asking about night pharmacies. The note for this visit also mentions Forge Lane and booking reference BK3742."}], "questions": [{"id": "R3-037-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-037-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-037-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-037-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-037-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-037-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-037-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-037-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-037-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-037-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-037-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-037-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-037-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2004", "explanation": {"evidence": "In 2004", "trap": "distractor", "whyWrong": "The notes began in 2004.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2004", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2004."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-037",
+  "skill": "reading",
+  "section": 3,
+  "title": "Night Pharmacies in local life",
+  "scenario": "A long passage about night pharmacies.",
+  "texts": [
+    {
+      "id": "R3-037-P",
+      "title": "The late counter: night pharmacies in Carlisle",
+      "kind": "passage",
+      "body": "The late counter: night pharmacies in Carlisle\n\nA\nOn a wet Thursday in February 2017, the last staffed counter in Carlisle city centre stayed lit until midnight. A hospital porter collected antibiotics for his father. A student asked whether a sore throat needed a doctor. A grandmother wanted a measuring spoon for infant paracetamol. None of those visits looked dramatic, yet each one would have failed if the shop had closed at six. Night pharmacies in Britain are easy to overlook because they do not announce themselves with sirens. They sit between the end of the GP day and the morning appointment, and they depend on a pharmacist who can refuse a sale as well as complete one.\n\nB\nCarlisle reached that arrangement after a harder night. In 2006 a mother took a feverish toddler to the Cumberland Infirmary. The emergency department treated the child and then sent the family to buy medicine. Every nearby chemist was dark. The infirmary pharmacist, Helen Carrick, persuaded one independent shop to open until midnight on weekdays. Custom was thin at first. The owner nearly restored the old closing time after the winter, until discharge nurses began writing the shop's name on a slip for patients leaving after nine. Taxi drivers waiting outside the infirmary learned the address soon afterwards. The official list on the NHS website lagged behind that informal knowledge by several weeks.\n\nC\nThe work behind the late counter is clinical. Customers arrive with incomplete stories: a missed dose, a rash that started at supper, a prescription written by an out-of-hours doctor who has never seen the patient's other tablets. Helen Carrick later described evenings when she refused a strong painkiller because the customer could not name what had already been taken that day. She also spent time showing grandparents how to measure a child's dose. Those conversations rarely appear in sales totals. They are the reason a locked cabinet, opened by a code, cannot replace a person who is allowed to say no.\n\nD\nCumbria makes the late counter more than a city convenience. Villages beyond Wigton and Brampton lose their last daytime chemist early, and a parent without a car cannot easily reach another town at night. A 2019 review of out-of-hours pharmacy use in Carlisle, Workington and Penrith found that many customers collected medicines that allowed them to wait until a morning GP appointment. The authors stayed cautious: the figures do not prove that the late counter reduced emergency admissions. People who already preferred to avoid hospital may simply have used the chemist first. Even so, the review treated the night pharmacy as part of rural access, not as a luxury for forgetful shoppers.\n\nE\nStaffing and regulation set the limits. A midnight rota needed locums who already knew the shop's computer system, and lone working after ten o'clock raised security questions on empty streets. Pharmacists can, in tightly defined cases, supply certain prescription-only medicines in an emergency, but they must record the supply and be satisfied that there is an immediate need. That power is narrower than many customers assume. Supermarket pharmacies offered longer daytime hours and then closed before the evening meal. Critics argued that Carlisle did not need a midnight chemist. Regular users answered that illness does not keep office hours.\n\nF\nNot every experiment lasted. A supermarket on the edge of the city advertised a twenty-four-hour pharmacy in 2014 and withdrew the overnight pharmacist after eleven months, citing low sales and security costs. A later trial of a locked medicine cabinet jammed during a frost and could not advise a customer who had taken the wrong tablet. The arrangement that endured kept the same midnight closing time for three years and trained locums to telephone the out-of-hours doctor when a prescription looked incomplete. Customers interviewed later still wanted to talk to a person, not to collect a bag from a hatch. After-hours medicine, the Cumbria writers concluded, works best when someone qualified is present to hand over a packet and, when necessary, to withhold one.\n\nCarlisle does not need a round-the-clock brand. It needs hours that stay still long enough for nurses and drivers to remember them, and an owner prepared to keep the lights on when the first winter looks thin. A late counter earns trust by being there on the ordinary wet Thursday, not only on the night of a launch."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-037-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "ii",
+      "options": [
+        "i Why supermarket pharmacies stay open after midnight",
+        "ii A February night at the last lit counter",
+        "iii How informal knowledge kept the shop open",
+        "iv Clinical judgement behind the late counter",
+        "v Rural access and a cautious review",
+        "vi Failed overnight experiments",
+        "vii The legal history of Sunday trading",
+        "viii Why codes should replace pharmacists"
+      ],
+      "explanation": {
+        "evidence": "the last staffed counter in Carlisle city centre stayed lit until midnight",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A opens with an ordinary late evening at the Carlisle counter.",
+        "improve": "Choose the heading that covers the whole paragraph, not one customer.",
+        "avoid": "Do not pick a heading about rural reviews; that comes later.",
+        "tip": "The first paragraph sets a scene rather than a policy history."
+      }
+    },
+    {
+      "id": "R3-037-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iii",
+      "options": [
+        "i Why supermarket pharmacies stay open after midnight",
+        "ii A February night at the last lit counter",
+        "iii How informal knowledge kept the shop open",
+        "iv Clinical judgement behind the late counter",
+        "v Rural access and a cautious review",
+        "vi Failed overnight experiments",
+        "vii The legal history of Sunday trading",
+        "viii Why codes should replace pharmacists",
+        "ix Staffing, emergency supply and the limits of the role"
+      ],
+      "explanation": {
+        "evidence": "discharge nurses began writing the shop's name on a slip for patients leaving after nine",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains how nurses and taxi drivers spread knowledge of the late shop.",
+        "improve": "Look at how people found the chemist, not at later experiments.",
+        "avoid": "Do not choose the clinical-judgement heading; that is paragraph C.",
+        "tip": "Informal slips and drivers kept the shop visible."
+      }
+    },
+    {
+      "id": "R3-037-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i Why supermarket pharmacies stay open after midnight",
+        "ii A February night at the last lit counter",
+        "iii How informal knowledge kept the shop open",
+        "iv Clinical judgement behind the late counter",
+        "v Rural access and a cautious review",
+        "vi Failed overnight experiments",
+        "vii The legal history of Sunday trading",
+        "viii Why codes should replace pharmacists",
+        "ix Staffing, emergency supply and the limits of the role"
+      ],
+      "explanation": {
+        "evidence": "a locked cabinet, opened by a code, cannot replace a person who is allowed to say no",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C describes refusals, dose advice and clinical judgement.",
+        "improve": "The paragraph is about professional decisions, not opening hours.",
+        "avoid": "Do not pick a heading about supermarket experiments.",
+        "tip": "Saying no is part of the pharmacist's work."
+      }
+    },
+    {
+      "id": "R3-037-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "v",
+      "options": [
+        "i Why supermarket pharmacies stay open after midnight",
+        "ii A February night at the last lit counter",
+        "iii How informal knowledge kept the shop open",
+        "iv Clinical judgement behind the late counter",
+        "v Rural access and a cautious review",
+        "vi Failed overnight experiments",
+        "vii The legal history of Sunday trading",
+        "viii Why codes should replace pharmacists",
+        "ix Staffing, emergency supply and the limits of the role"
+      ],
+      "explanation": {
+        "evidence": "the review treated the night pharmacy as part of rural access",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D links the late counter to villages beyond Carlisle and reports a cautious review.",
+        "improve": "Note the authors' caution about emergency admissions.",
+        "avoid": "Do not treat the review as proof that admissions fell.",
+        "tip": "Rural access is the main claim in this paragraph."
+      }
+    },
+    {
+      "id": "R3-037-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vi",
+      "options": [
+        "i Why supermarket pharmacies stay open after midnight",
+        "ii A February night at the last lit counter",
+        "iii How informal knowledge kept the shop open",
+        "iv Clinical judgement behind the late counter",
+        "v Rural access and a cautious review",
+        "vi Failed overnight experiments",
+        "vii The legal history of Sunday trading",
+        "viii Why codes should replace pharmacists",
+        "ix Staffing, emergency supply and the limits of the role"
+      ],
+      "explanation": {
+        "evidence": "withdrew the overnight pharmacist after eleven months",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F describes a withdrawn supermarket service and a jammed cabinet.",
+        "improve": "The paragraph is about experiments that failed, then the arrangement that lasted.",
+        "avoid": "Do not choose a heading that says codes should replace pharmacists.",
+        "tip": "A failed trial is not an argument for cabinets."
+      }
+    },
+    {
+      "id": "R3-037-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer says night pharmacies announce themselves with sirens.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "they do not announce themselves with sirens",
+        "trap": "paraphrase",
+        "whyWrong": "The writer says night pharmacies do not announce themselves with sirens.",
+        "improve": "Match the statement to the writer's wording in paragraph A.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-037-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the 2019 figures prove that the late counter reduced emergency admissions.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the figures do not prove that the late counter reduced emergency admissions",
+        "trap": "paraphrase",
+        "whyWrong": "The authors say the figures do not prove that result.",
+        "improve": "Watch for careful wording in the review.",
+        "avoid": "Do not treat a cautious finding as proof of cause.",
+        "tip": "The writer reports the authors' caution."
+      }
+    },
+    {
+      "id": "R3-037-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Helen Carrick trained as a nurse before becoming a pharmacist.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "The infirmary pharmacist, Helen Carrick, persuaded one independent shop to open until midnight on weekdays.",
+        "trap": "missing information",
+        "whyWrong": "The passage names Helen Carrick but never describes earlier nursing training.",
+        "improve": "If the passage does not mention the claim, choose Not Given.",
+        "avoid": "Do not invent a career history from her hospital role.",
+        "tip": "Not Given means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-037-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer reports that customers wanted to talk to a person rather than collect a bag from a hatch.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "Customers interviewed later still wanted to talk to a person, not to collect a bag from a hatch.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer reports that preference directly.",
+        "improve": "Find the sentence about interviews in paragraph F.",
+        "avoid": "Do not choose Not Given when the writer makes the point.",
+        "tip": "YES agrees with the writer's report."
+      }
+    },
+    {
+      "id": "R3-037-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What jammed during a frost?",
+      "answer": "B",
+      "options": [
+        "A A supermarket entrance",
+        "B A locked medicine cabinet",
+        "C The infirmary computer"
+      ],
+      "explanation": {
+        "evidence": "A later trial of a locked medicine cabinet jammed during a frost",
+        "trap": "paraphrase",
+        "whyWrong": "The locked medicine cabinet jammed in the frost.",
+        "improve": "Eliminate options the passage does not mention.",
+        "avoid": "Do not choose the supermarket; it withdrew for other reasons.",
+        "tip": "The correct option is a close paraphrase of paragraph F."
+      }
+    },
+    {
+      "id": "R3-037-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "The arrangement that endured kept the same midnight closing time for ______ years.",
+      "answer": "three",
+      "explanation": {
+        "evidence": "kept the same midnight closing time for three years",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the closing time stayed the same for three years.",
+        "improve": "Find the sentence about the arrangement that endured.",
+        "avoid": "Do not write eleven, which is the supermarket trial.",
+        "tip": "The gap needs the number from the passage."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-037-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "A supermarket withdrew the overnight pharmacist after ______ months.",
+      "answer": "eleven",
+      "explanation": {
+        "evidence": "withdrew the overnight pharmacist after eleven months",
+        "trap": "paraphrase",
+        "whyWrong": "The supermarket withdrew the overnight pharmacist after eleven months.",
+        "improve": "Match the number to the supermarket experiment.",
+        "avoid": "Do not write three, which belongs to the lasting arrangement.",
+        "tip": "Stay inside the one-word limit."
+      },
+      "wordLimit": 1
+    },
+    {
+      "id": "R3-037-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a mother take a feverish toddler to the Cumberland Infirmary?",
+      "answer": "2006",
+      "explanation": {
+        "evidence": "In 2006 a mother took a feverish toddler to the Cumberland Infirmary.",
+        "trap": "distractor",
+        "whyWrong": "The infirmary visit was in 2006. The 2017 date belongs to the February night in paragraph A.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the later review year.",
+        "tip": "Long passages often contain more than one date."
+      },
+      "wordLimit": 1
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

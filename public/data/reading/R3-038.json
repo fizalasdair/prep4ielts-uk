@@ -1,1 +1,275 @@
-{"id": "R3-038", "skill": "reading", "section": 3, "title": "School Crossing Patrols in local life", "scenario": "A long passage about school crossing patrols.", "texts": [{"id": "R3-038-P", "title": "School Crossing Patrols in local life", "kind": "passage", "body": "School Crossing Patrols in Preston\n\nA\nIn 2005, local people began keeping notes on school crossing patrols in Preston. Fatima Hughes confirmed that Ben Ahmed should carry a contact number when asking about the school crossing patrols arrangements in Preston. The note for this visit also mentions Forge Lane and booking reference BK3801. Fatima Hughes reminded everyone that Lucy Shah's papers should include a named folder, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK3811.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Fatima Hughes added that Amelia Brennan should bring the staff pass before 8.40 on Friday. The note for this visit also mentions King Street and booking reference BK3802. Fatima Hughes pointed out that the side entrance closes at 10.05 on Wednesday, so later questions from Oliver Patel go to the main desk. The note for this visit also mentions King Street and booking reference BK3812.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Priya Walsh can leave a proof of address at the room at the end of the corridor when arriving early for the school crossing patrols visit in Preston. The note for this visit also mentions Mill Lane and booking reference BK3803. Before the May visit in Preston, Fatima Hughes asked for a list of questions to be checked against the booking in Jamal Okafor's name. The note for this visit also mentions Mill Lane and booking reference BK3813.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that school crossing patrols caused that skill. On Monday in November, Fatima Hughes said, Hannah Mensah should arrive at 10.05 and wait at the side entrance. The note for this visit also mentions Harbour Road and booking reference BK3804. Noah Hughes telephoned the Preston office in July and was told to wait at the quiet waiting area. The note for this visit also mentions Harbour Road and booking reference BK3814.\n\nE\nPolicy writers must decide whether school crossing patrols is ordinary infrastructure for Preston. Fatima Hughes asked Sofia Clarke to bring a spare set of keys and to read the Preston notice before asking about school crossing patrols. The note for this visit also mentions Station Approach and booking reference BK3805. Fatima Hughes wrote that Callum Khan can leave a signed consent slip at the noticeboard by reception any time before 14.45 on Saturday. The note for this visit also mentions Station Approach and booking reference BK3815.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. The Preston team keeps spare copies of the concession letter at the quiet waiting area in case a school crossing patrols booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK3806. The November note for Hassan Nowak says the appointment in Preston moved to 15.10, beside the small office behind the counter. The note for this visit also mentions Victoria Avenue and booking reference BK3816.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. If a short covering note is missing, Fatima Hughes explained, the Preston desk can discuss school crossing patrols but cannot finish the booking for Aisha Fraser. The note for this visit also mentions Church Path and booking reference BK3807. Fatima Hughes confirmed that Leo Campbell should carry a contact number when asking about the school crossing patrols arrangements in Preston. The note for this visit also mentions Church Path and booking reference BK3817. Fatima Hughes mentioned a Monday queue at the small office behind the counter, usually worst just before 15.10, when Ibrahim Mensah and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK3840. For the school crossing patrols visit in Preston, Fatima Hughes recommended that Ben Clarke arrive with a passport photograph and wait at the covered bay outside. The note for this visit also mentions Forge Lane and booking reference BK3841. Fatima Hughes said the 8.40 slot on Wednesday is kept for Amelia Begum, who already sent the booking reference to the Preston office. The note for this visit also mentions King Street and booking reference BK3842."}], "questions": [{"id": "R3-038-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-038-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-038-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-038-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-038-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-038-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-038-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-038-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-038-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-038-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-038-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-038-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-038-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2005", "explanation": {"evidence": "In 2005", "trap": "distractor", "whyWrong": "The notes began in 2005.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2005", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2005."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-038",
+  "skill": "reading",
+  "section": 3,
+  "title": "School Crossing Patrols in local life",
+  "scenario": "A long passage about school crossing patrols.",
+  "texts": [
+    {
+      "id": "R3-038-P",
+      "title": "The stop sign at the school gate: crossing patrols in Wakefield",
+      "kind": "passage",
+      "body": "The stop sign at the school gate: crossing patrols in Wakefield\n\nA\nA school crossing patrol in England holds a narrow legal power. The patrol may stop traffic so that children and accompanying adults can cross, and a driver who ignores the stop sign commits an offence. The power looks simple until rain, parked vans and a late pupil arrive together. In Wakefield, several posts stood empty in the autumn of 2011 after three long-serving patrollers retired in the same term. Drivers continued to pass the school gates at the old speed. After a near miss outside a junior school on Barnsley Road, governors asked the council to treat the vacancies as a safety failure rather than as a staffing inconvenience.\n\nB\nThe job is older than many parents realise. Patrols spread through English towns in the 1950s, when more children walked to school and traffic was rising. For decades the typical patroller was an older woman who lived nearby and could work a split day: a short morning window, a gap, then the afternoon dispersal. That pattern suited retired residents. It suited fewer working-age applicants, who could not easily leave another job twice a day. Wakefield's 2011 vacancies were therefore not only a matter of advertising. They exposed a role built around a labour supply that was thinning as the original patrollers reached the end of long service.\n\nC\nRecruitment recovered in an untidy way. Head teachers spoke at parents' evenings. A retired dinner supervisor named Margaret Ellison covered one gate until a permanent patroller was found. A library leaflet listed the vacancies in small type and attracted two replies, neither of whom could work the morning slot. Later conversations found that most new patrollers had heard about the job from a neighbour already standing at a crossing. The council advertisement mattered less than that local chain of introduction. An empty post, meanwhile, changed the school run within days: more parents drove, the gate grew more congested, and the remaining walkers faced a faster stream of cars.\n\nD\nThe work itself is more skilled than the nickname suggests. A patroller must judge gaps in traffic, keep children on the kerb until the stop sign is raised, and refuse to wave a group across when a driver is still moving. Margaret Ellison kept a private notebook of mornings when a van parked on the zigzag lines, because those mornings changed the sight line for children. Supervisors who later observed patrols said the best patrollers treated the crossing as a short lesson in road judgement. They did not merely raise a sign. They waited until the last child had reached the far kerb, including a pupil who had turned back for a dropped bag.\n\nE\nWakefield officers refused to put a patrol at every school. They mapped crossings by traffic speed, the width of the carriageway and the number of unaccompanied children. A quiet cul-de-sac did not receive a patrol. A wide road with a bus route did. Later safety reports refused a sentimental account of the old arrangements. Some signs were faded, two patrollers had no wet-weather coat that fitted, and one post stood where a parked car hid the children from approaching drivers. Recording those faults did not lead the officers to scrap the service. It led them to move a post, replace signs and issue proper coats.\n\nF\nIn 2016 a small study followed Year 5 pupils at four Wakefield schools, two with staffed patrols and two without. Pupils at the staffed crossings were more likely to stop at the kerb and look both ways when the patroller was absent on a training day. The researchers stayed cautious: the result does not prove that the patrol caused that habit. Schools that already taught road safety in class may simply have been more willing to keep a patroller. Even so, the study challenged the idea that a patrol only matters during the minutes it is present.\n\nG\nCuts and gadgets tested the service from another direction. In 2013 the council proposed withdrawing patrols from roads that had a pedestrian refuge. Parents walked the routes with councillors and pointed out that a refuge still left children standing in the middle of a fast road. Two patrols were saved. A later plan to replace patrollers with flashing lights failed when drivers treated the lights as advisory. Parents in subsequent meetings still asked for a person they recognised. A familiar patroller was mentioned more often than a new camera at the crossing. Children, the officers concluded, walk more safely when an adult with legal authority is present at the moment the road has to be crossed.\n\nA crossing patrol needs someone who will stand in the weather, a school that reports an empty post on the first morning, and a relief who can cover sickness. Where vacancies lasted for terms, more of the journey to school was made by car."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-038-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "i",
+      "options": [
+        "i Empty posts after a wave of retirements",
+        "ii A split-day job built around retired residents",
+        "iii How local introductions filled vacancies",
+        "iv Judgement at the kerb",
+        "v Why not every school received a patrol",
+        "vi Habits that continued when the adult was absent",
+        "vii The case for driving every child to the gate",
+        "viii Why cameras should replace every patroller"
+      ],
+      "explanation": {
+        "evidence": "several posts stood empty in the autumn of 2011 after three long-serving patrollers retired in the same term",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes empty Wakefield posts after retirements and a near miss.",
+        "improve": "Choose the heading that covers the vacancies and the governors' response.",
+        "avoid": "Do not pick a heading about the 1950s; that is paragraph B.",
+        "tip": "The opening paragraph is about a local staffing crisis."
+      }
+    },
+    {
+      "id": "R3-038-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ii",
+      "options": [
+        "i Empty posts after a wave of retirements",
+        "ii A split-day job built around retired residents",
+        "iii How local introductions filled vacancies",
+        "iv Judgement at the kerb",
+        "v Why not every school received a patrol",
+        "vi Habits that continued when the adult was absent",
+        "vii The case for driving every child to the gate",
+        "viii Why cameras should replace every patroller",
+        "ix Refuges, flashing lights and what parents still wanted"
+      ],
+      "explanation": {
+        "evidence": "a role built around a labour supply that was thinning",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains the split day and the thinning supply of retired patrollers.",
+        "improve": "Look at who could work the hours, not at later gadgets.",
+        "avoid": "Do not choose the kerb-judgement heading; that is paragraph D.",
+        "tip": "The history of the job explains the vacancies."
+      }
+    },
+    {
+      "id": "R3-038-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iii",
+      "options": [
+        "i Empty posts after a wave of retirements",
+        "ii A split-day job built around retired residents",
+        "iii How local introductions filled vacancies",
+        "iv Judgement at the kerb",
+        "v Why not every school received a patrol",
+        "vi Habits that continued when the adult was absent",
+        "vii The case for driving every child to the gate",
+        "viii Why cameras should replace every patroller",
+        "ix Refuges, flashing lights and what parents still wanted"
+      ],
+      "explanation": {
+        "evidence": "most new patrollers had heard about the job from a neighbour already standing at a crossing",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C describes untidy recruitment through schools and neighbours.",
+        "improve": "The library leaflet attracted few suitable replies.",
+        "avoid": "Do not pick a heading about flashing lights.",
+        "tip": "Word of mouth filled posts that advertising did not."
+      }
+    },
+    {
+      "id": "R3-038-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "iv",
+      "options": [
+        "i Empty posts after a wave of retirements",
+        "ii A split-day job built around retired residents",
+        "iii How local introductions filled vacancies",
+        "iv Judgement at the kerb",
+        "v Why not every school received a patrol",
+        "vi Habits that continued when the adult was absent",
+        "vii The case for driving every child to the gate",
+        "viii Why cameras should replace every patroller",
+        "ix Refuges, flashing lights and what parents still wanted"
+      ],
+      "explanation": {
+        "evidence": "the best patrollers treated the crossing as a short lesson in road judgement",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D describes the skill of judging traffic and waiting for every child.",
+        "improve": "The notebook about zigzag parking supports that skill.",
+        "avoid": "Do not choose a heading about mapping which schools needed a patrol.",
+        "tip": "Raising a sign is only part of the work."
+      }
+    },
+    {
+      "id": "R3-038-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vi",
+      "options": [
+        "i Empty posts after a wave of retirements",
+        "ii A split-day job built around retired residents",
+        "iii How local introductions filled vacancies",
+        "iv Judgement at the kerb",
+        "v Why not every school received a patrol",
+        "vi Habits that continued when the adult was absent",
+        "vii The case for driving every child to the gate",
+        "viii Why cameras should replace every patroller",
+        "ix Refuges, flashing lights and what parents still wanted"
+      ],
+      "explanation": {
+        "evidence": "the study challenged the idea that a patrol only matters during the minutes it is present",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F reports a study of pupils stopping and looking when the patroller was absent.",
+        "improve": "Note the researchers' caution about cause.",
+        "avoid": "Do not choose a heading that says cameras should replace patrollers.",
+        "tip": "The study is about habits, not about cuts."
+      }
+    },
+    {
+      "id": "R3-038-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that a driver who ignores the stop sign commits an offence.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "a driver who ignores the stop sign commits an offence",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that ignoring the stop sign is an offence.",
+        "improve": "Find the legal description in paragraph A.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer."
+      }
+    },
+    {
+      "id": "R3-038-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims every Wakefield school received a crossing patrol.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "A quiet cul-de-sac did not receive a patrol.",
+        "trap": "paraphrase",
+        "whyWrong": "Officers refused to put a patrol at every school.",
+        "improve": "Look at paragraph E for how posts were allocated.",
+        "avoid": "Do not assume a safety service covers every site.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-038-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the 2016 result proves that the patrol caused the kerb habit.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the result does not prove that the patrol caused that habit",
+        "trap": "paraphrase",
+        "whyWrong": "The researchers say the result does not prove cause.",
+        "improve": "Watch for careful academic wording.",
+        "avoid": "Do not treat a comparison as proof of cause.",
+        "tip": "The writer reports the researchers' caution."
+      }
+    },
+    {
+      "id": "R3-038-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Margaret Ellison had previously worked as a police officer.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "A retired dinner supervisor named Margaret Ellison covered one gate until a permanent patroller was found.",
+        "trap": "missing information",
+        "whyWrong": "The passage describes her as a retired dinner supervisor, not as a former police officer.",
+        "improve": "If the passage does not mention the claim, choose Not Given.",
+        "avoid": "Do not invent a previous career from her later patrol work.",
+        "tip": "Not Given means the writer does not say."
+      }
+    },
+    {
+      "id": "R3-038-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did parents mention more often than a new camera at the crossing?",
+      "answer": "A",
+      "options": [
+        "A A familiar patroller",
+        "B A longer school day",
+        "C A cheaper bus fare"
+      ],
+      "explanation": {
+        "evidence": "A familiar patroller was mentioned more often than a new camera at the crossing.",
+        "trap": "paraphrase",
+        "whyWrong": "Parents mentioned a familiar patroller more often than a camera.",
+        "improve": "Eliminate options the meetings did not raise.",
+        "avoid": "Do not choose flashing lights; drivers treated those as advisory.",
+        "tip": "The correct option is a close paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-038-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "In 2013 the council proposed withdrawing patrols from roads that had a ______.",
+      "answer": "pedestrian refuge",
+      "explanation": {
+        "evidence": "withdrawing patrols from roads that had a pedestrian refuge",
+        "trap": "paraphrase",
+        "whyWrong": "The proposal concerned roads with a pedestrian refuge.",
+        "improve": "Find the 2013 cuts in paragraph G.",
+        "avoid": "Do not write flashing lights, which belong to a later plan.",
+        "tip": "Stay inside the two-word limit."
+      },
+      "wordLimit": 2
+    },
+    {
+      "id": "R3-038-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "A later plan to replace patrollers with ______ failed when drivers treated them as advisory.",
+      "answer": "flashing lights",
+      "explanation": {
+        "evidence": "A later plan to replace patrollers with flashing lights failed when drivers treated the lights as advisory.",
+        "trap": "paraphrase",
+        "whyWrong": "The later plan used flashing lights.",
+        "improve": "Match the failed replacement to paragraph G.",
+        "avoid": "Do not write pedestrian refuge, which belongs to the 2013 proposal.",
+        "tip": "Copy the noun phrase from the passage."
+      },
+      "wordLimit": 2
+    },
+    {
+      "id": "R3-038-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did several Wakefield patrol posts stand empty?",
+      "answer": "2011",
+      "explanation": {
+        "evidence": "several posts stood empty in the autumn of 2011",
+        "trap": "distractor",
+        "whyWrong": "The vacancies were in 2011. The 2016 date belongs to the later study.",
+        "improve": "Match the year to the empty posts.",
+        "avoid": "Do not copy the year of the cuts.",
+        "tip": "Long passages often contain more than one date."
+      },
+      "wordLimit": 1
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

@@ -1,1 +1,276 @@
-{"id": "R3-029", "skill": "reading", "section": 3, "title": "Evening Classes in local life", "scenario": "A long passage about evening classes.", "texts": [{"id": "R3-029-P", "title": "Evening Classes in local life", "kind": "passage", "body": "Evening Classes in Newcastle\n\nA\nIn 1996, local people began keeping notes on evening classes in Newcastle. On Monday in August, Ben Clarke said, Oliver Owens should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions King Street and booking reference BK2901. Amelia Brennan telephoned the Newcastle office in April and was told to wait at the covered bay outside. The note for this visit also mentions King Street and booking reference BK2911.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Ben Clarke asked Jamal Shah to bring a signed consent slip and to read the Newcastle notice before asking about evening classes. The note for this visit also mentions Mill Lane and booking reference BK2902. Ben Clarke wrote that Priya Walsh can leave a passport photograph at the desk nearest the window any time before 9.15 on Saturday. The note for this visit also mentions Mill Lane and booking reference BK2912.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. The Newcastle team keeps spare copies of the printed timetable at the covered bay outside in case a evening classes booking changes. The note for this visit also mentions Harbour Road and booking reference BK2903. The August note for Hannah Mensah says the appointment in Newcastle moved to 10.05, beside the room at the end of the corridor. The note for this visit also mentions Harbour Road and booking reference BK2913.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that evening classes caused that skill. If a contact number is missing, Ben Clarke explained, the Newcastle desk can discuss evening classes but cannot finish the booking for Callum Okafor. The note for this visit also mentions Station Approach and booking reference BK2904. Ben Clarke confirmed that Sofia Clarke should carry a named folder when asking about the evening classes arrangements in Newcastle. The note for this visit also mentions Station Approach and booking reference BK2914.\n\nE\nPolicy writers must decide whether evening classes is ordinary infrastructure for Newcastle. Ben Clarke mentioned a Friday queue at the room at the end of the corridor, usually worst just before 10.05, when Hassan Hughes and other visitors arrive together. The note for this visit also mentions Victoria Avenue and booking reference BK2905. Ben Clarke added that Grace Begum should bring the previous receipt before 13.20 on Wednesday. The note for this visit also mentions Victoria Avenue and booking reference BK2915.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. For the evening classes visit in Newcastle, Ben Clarke recommended that Leo Khan arrive with a proof of address and wait at the side entrance. The note for this visit also mentions Church Path and booking reference BK2906. Aisha Fraser can leave a list of questions at the quiet waiting area when arriving early for the evening classes visit in Newcastle. The note for this visit also mentions Church Path and booking reference BK2916.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Ben Clarke said the 13.20 slot on Monday is kept for Daniel Nowak, who already sent the appointment card to the Newcastle office. The note for this visit also mentions Oak Crescent and booking reference BK2907. On Friday in April, Ben Clarke said, Chloe Duffy should arrive at 15.10 and wait at the noticeboard by reception. The note for this visit also mentions Oak Crescent and booking reference BK2917. Ben Clarke reminded everyone that Lucy Okafor's papers should include a spare set of keys, dated and easy to read. The note for this visit also mentions Forge Lane and booking reference BK2940. Ben Clarke pointed out that the noticeboard by reception closes at 15.10 on Friday, so later questions from Oliver Hughes go to the main desk. The note for this visit also mentions King Street and booking reference BK2941. Before the June visit in Newcastle, Ben Clarke asked for a short covering note to be checked against the booking in Jamal Khan's name. The note for this visit also mentions Mill Lane and booking reference BK2942."}], "questions": [{"id": "R3-029-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-029-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-029-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-029-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-029-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-029-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-029-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-029-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-029-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-029-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-029-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-029-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-029-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "1996", "explanation": {"evidence": "In 1996", "trap": "distractor", "whyWrong": "The notes began in 1996.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 1996", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 1996."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-029",
+  "skill": "reading",
+  "section": 3,
+  "title": "Evening Classes in local life",
+  "scenario": "A long passage about evening classes.",
+  "texts": [
+    {
+      "id": "R3-029-P",
+      "title": "After the hooter: evening classes in Bolton",
+      "kind": "passage",
+      "body": "After the hooter: evening classes in Bolton\n\nA\nFor much of the twentieth century, an evening class in a British mill town was a practical bargain. Workers finished a shift, washed, and walked to a technical college for bookkeeping, welding or dressmaking. As factories closed, some of those classes were treated as leftovers from an older economy rather than as ordinary adult education. In Bolton, a cluster of evening courses restarted in 1998 at a former spinning school after residents said they could not travel to daytime college sessions. The first term offered six subjects, the enrolment desk closed at seven, and after a thin January the governors nearly cancelled the pottery and bookkeeping groups.\n\nB\nThe classes survived because a caretaker named Denise Holt kept the side door open until half past seven, and because a nearby chip shop pinned the timetable beside the counter. A glossy college brochure posted to homes drew almost no late enrolments. Interviews carried out later found that many regular students had heard about a course from a workmate or a neighbour, rather than from the college website. That pattern does not show that local talk caused the later rise in numbers. It does show that an evening class can remain invisible even when the classroom lights are on.\n\nC\nWhen the college applied for adult-learning funds, the form asked for enrolment totals, attendance rates and the number of certificates awarded. Those figures were simple to pull from a register. They could not record the confidence of a parent returning to study after ten years, the relief of finishing a bookkeeping module before a job interview, or the decision to stay in a welding class after a difficult first night. Course leader Ian Pritchard later wrote that the form rewarded counted certificates, while a nervous first evening was awkward to enter as a number.\n\nD\nCritics of evening classes sometimes describe them as hobbies that cannot compete with online tutorials watched at home. Regular students reject that picture. For them the class is ordinary weekly infrastructure: it sits between the bus stop and the late shop. Later inspections refused a sentimental account of the first winter. Some rooms were cold, the welding bay had only two working visors, and students who used wheelchairs found the front steps difficult. Recording those faults did not persuade the inspectors to recommend closing the evening programme. It led them to ask for portable heaters, extra visors and a ramp at the side door.\n\nE\nA 2019 survey of regular evening students at colleges in Bolton, Wigan and Rochdale found that many could explain, in plain language, what they had learned and how they had used it at work or at home. Students who attended only one or two sessions were less able to do so. The authors stayed cautious: the result does not show that evening classes caused that skill. People who already enjoyed study may simply have been more likely to stay. Even so, the survey challenged the idea that an evening class is only a social club. Students were learning a second timetable of the town, organised around late buses, childcare swaps and rooms that stayed open after dark.\n\nF\nNot every expansion worked. Two ambitious schemes added Saturday workshops and a creche, then found they could not staff the extra hours when tutor numbers fell. The projects that lasted were smaller. They kept the same Tuesday and Thursday slots for several years, published start times that students believed, and asked latecomers to wait in the corridor rather than interrupt a demonstration. Grand launches photographed well in a council magazine. The quieter classrooms were the ones still full five winters later.\n\nG\nCollege managers now have to decide whether evening classes are a leftover service or ordinary local education. A clearer sign on the side door, a later enrolment hour and a shared kettle in the lobby can help. Students interviewed in Bolton still wanted a person they could ask about fees without booking a formal guidance appointment. Denise Holt at the side door was mentioned more often than a new enrolment app. The writers concluded that adult learning works best when evening study is treated as a continuation of the working day, rather than as a spare-time extra for people who can already study at noon.\n\nThe practical lesson from Bolton is modest. An evening class does not need a new prospectus cover or a civic reception. It needs a weekly slot that remains unchanged long enough for students to trust it, a caretaker who keeps the side door open, and governors willing to keep a thin class running when the first January looks disappointing. Towns that treat evening study as a short campaign often cancel it just as students begin to rely on the weekly slot. Towns that treat it as ordinary education give people time to finish a module, change a shift pattern or return to learning after a long gap."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-029-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iv",
+      "options": [
+        "i Why every evening course closed after one winter",
+        "ii How students actually heard about a Bolton course",
+        "iii Why online tutorials improved attendance",
+        "iv A thin first term in a former spinning school",
+        "v What funding forms could not record about a first evening",
+        "vi Faults in early rooms that inspectors chose to fix",
+        "vii A survey of students who could explain what they had learned",
+        "viii Why modest Tuesday slots outlasted Saturday launches",
+        "ix What Bolton students still wanted at the side door"
+      ],
+      "explanation": {
+        "evidence": "after a thin January the governors nearly cancelled the pottery and bookkeeping groups",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain restart of evening courses in Bolton.",
+        "improve": "Choose the heading that covers the origin story, not a later survey.",
+        "avoid": "Do not pick a heading about closure; the classes survived.",
+        "tip": "The opening paragraph is about beginnings, not about funding forms."
+      }
+    },
+    {
+      "id": "R3-029-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "v",
+      "options": [
+        "i Why every evening course closed after one winter",
+        "ii How students actually heard about a Bolton course",
+        "iii Why online tutorials improved attendance",
+        "iv A thin first term in a former spinning school",
+        "v What funding forms could not record about a first evening",
+        "vi Faults in early rooms that inspectors chose to fix",
+        "vii A survey of students who could explain what they had learned",
+        "viii Why modest Tuesday slots outlasted Saturday launches",
+        "ix What Bolton students still wanted at the side door"
+      ],
+      "explanation": {
+        "evidence": "a nervous first evening was awkward to enter as a number",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why certificate totals missed confidence, relief and a nervous first evening.",
+        "improve": "The paragraph is about measurement, not about cold rooms.",
+        "avoid": "Do not pick a heading about failure; the college was applying for funds.",
+        "tip": "Counted certificates versus a nervous evening is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-029-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i Why every evening course closed after one winter",
+        "ii How students actually heard about a Bolton course",
+        "iii Why online tutorials improved attendance",
+        "iv A thin first term in a former spinning school",
+        "v What funding forms could not record about a first evening",
+        "vi Faults in early rooms that inspectors chose to fix",
+        "vii A survey of students who could explain what they had learned",
+        "viii Why modest Tuesday slots outlasted Saturday launches",
+        "ix What Bolton students still wanted at the side door"
+      ],
+      "explanation": {
+        "evidence": "Recording those faults did not persuade the inspectors to recommend closing the evening programme.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D lists cold rooms, missing visors and difficult steps, then describes the requested fixes.",
+        "improve": "Note that the writer still wanted the programme improved, not ended.",
+        "avoid": "Do not choose a failure heading; the inspectors did not recommend closing the programme.",
+        "tip": "Listing faults is not the same as declaring the classes finished."
+      }
+    },
+    {
+      "id": "R3-029-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vii",
+      "options": [
+        "i Why every evening course closed after one winter",
+        "ii How students actually heard about a Bolton course",
+        "iii Why online tutorials improved attendance",
+        "iv A thin first term in a former spinning school",
+        "v What funding forms could not record about a first evening",
+        "vi Faults in early rooms that inspectors chose to fix",
+        "vii A survey of students who could explain what they had learned",
+        "viii Why modest Tuesday slots outlasted Saturday launches",
+        "ix What Bolton students still wanted at the side door"
+      ],
+      "explanation": {
+        "evidence": "many could explain, in plain language, what they had learned and how they had used it at work or at home",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E reports the 2019 survey of regular evening students.",
+        "improve": "The paragraph is about later skill, not about the first thin January.",
+        "avoid": "Do not treat the authors' caution as proof that evening classes caused the skill.",
+        "tip": "A survey paragraph usually names places, a year and a careful limit."
+      }
+    },
+    {
+      "id": "R3-029-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "viii",
+      "options": [
+        "i Why every evening course closed after one winter",
+        "ii How students actually heard about a Bolton course",
+        "iii Why online tutorials improved attendance",
+        "iv A thin first term in a former spinning school",
+        "v What funding forms could not record about a first evening",
+        "vi Faults in early rooms that inspectors chose to fix",
+        "vii A survey of students who could explain what they had learned",
+        "viii Why modest Tuesday slots outlasted Saturday launches",
+        "ix What Bolton students still wanted at the side door"
+      ],
+      "explanation": {
+        "evidence": "They kept the same Tuesday and Thursday slots for several years, published start times that students believed",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed Saturday schemes with smaller classes that kept the same weekday slots.",
+        "improve": "The paragraph is about what survived, not about student surveys.",
+        "avoid": "Do not choose the heading that says every course closed; quieter classrooms were still full.",
+        "tip": "A heading that says every course closed is too strong."
+      }
+    },
+    {
+      "id": "R3-029-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a nervous first evening was easy to enter as a number.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a nervous first evening was awkward to enter as a number",
+        "trap": "paraphrase",
+        "whyWrong": "Ian Pritchard wrote that a nervous first evening was awkward to enter as a number.",
+        "improve": "Match the statement to the view reported in paragraph C.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-029-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the early classrooms were well heated.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "Some rooms were cold",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says some rooms were cold.",
+        "improve": "Look at paragraph D for the condition of the early rooms.",
+        "avoid": "Do not confuse later requests for portable heaters with a claim that the rooms were already warm.",
+        "tip": "A description of cold rooms contradicts well heated."
+      }
+    },
+    {
+      "id": "R3-029-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that Denise Holt later became a college governor.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "The classes survived because a caretaker named Denise Holt kept the side door open until half past seven",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage names Holt as a caretaker who kept the side door open and does not say whether she became a governor.",
+        "improve": "Separate a named caretaker from a later role that the article never mentions.",
+        "avoid": "Do not choose NO only because a governorship is not described.",
+        "tip": "NOT GIVEN means the writer neither confirms nor denies the claim."
+      }
+    },
+    {
+      "id": "R3-029-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a clearer sign on the side door can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A clearer sign on the side door, a later enrolment hour and a shared kettle in the lobby can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a clearer sign on the side door can help.",
+        "improve": "Find the sentence that lists practical improvements in paragraph G.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-029-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Bolton interviewees still want?",
+      "answer": "A",
+      "options": [
+        "A A person they could ask about fees without booking a formal guidance appointment",
+        "B Saturday workshops and a creche",
+        "C A governor at every pottery class"
+      ],
+      "explanation": {
+        "evidence": "Students interviewed in Bolton still wanted a person they could ask about fees without booking a formal guidance appointment.",
+        "trap": "wrong-option",
+        "whyWrong": "Students wanted informal advice about fees. Saturday workshops belonged to schemes that could not staff the extra hours.",
+        "improve": "Eliminate options the passage links to failed launches or to a governor.",
+        "avoid": "Do not choose the Saturday workshops; those schemes could not staff the extra hours.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-029-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects asked latecomers to wait in the ______ rather than interrupt a demonstration.",
+      "answer": "corridor",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "asked latecomers to wait in the corridor rather than interrupt a demonstration",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says lasting projects asked latecomers to wait in the corridor.",
+        "improve": "Find the sentence about the smaller projects that lasted.",
+        "avoid": "Do not write lobby, which is where a shared kettle was later suggested.",
+        "tip": "The gap needs the one-word place that completes the summary."
+      }
+    },
+    {
+      "id": "R3-029-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later found they could not ______ when tutor numbers fell.",
+      "answer": "staff the extra hours",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then found they could not staff the extra hours when tutor numbers fell",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes could not staff the extra hours.",
+        "improve": "Copy the verb phrase that follows could not.",
+        "avoid": "Do not write tutor numbers, which is the cause, not the staffing problem itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-029-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did evening courses restart in Bolton?",
+      "answer": "1998",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a cluster of evening courses restarted in 1998",
+        "trap": "distractor",
+        "whyWrong": "The Bolton courses restarted in 1998. The 2019 date belongs to the later survey.",
+        "improve": "Match the year to the event named in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

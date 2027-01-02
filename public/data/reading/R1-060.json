@@ -1,1 +1,252 @@
-{"id": "R1-060", "skill": "reading", "section": 1, "title": "Everyday texts 60: museum volunteer in Leeds", "scenario": "A notice, an advert and a timetable about museum volunteer in Leeds.", "texts": [{"id": "R1-060-A", "title": "Desk notice", "kind": "notice", "body": "LEEDS MUSEUM VOLUNTEER NOTICE\nFrom next Monday, the museum volunteer desk is open from 10:00 to 16:30. Morning appointments before 10:00 are by arrangement only. Children under 8 must stay with an adult. The side room closes at 16:00. Please sign the book at the desk. This notice does not mention any fee for using the side room. Amelia Patel telephoned the Leeds office in January and was told to wait at the side entrance. The note for this visit also mentions King Street and booking reference BK6000. The desk wrote that Priya Okafor can leave a proof of address at the first-floor desk any time before 14.45 on Tuesday. The note for this visit also mentions Mill Lane and booking reference BK6001. The May note for Hannah Hughes says the appointment in Leeds moved to 15.10, beside the quiet waiting area. The note for this visit also mentions Harbour Road and booking reference BK6002. The desk confirmed that Sofia Khan should carry a spare set of keys when asking about the museum volunteer arrangements in Leeds. The note for this visit also mentions Station Approach and booking reference BK6003. The desk added that Grace Nowak should bring the concession letter before 8.40 on Friday. The note for this visit also mentions Victoria Avenue and booking reference BK6004. Aisha Campbell can leave a short covering note at the covered bay outside when arriving early for the museum volunteer visit in Leeds. The note for this visit also mentions Church Path and booking reference BK6005. On Monday in January, The desk said, Chloe Silva should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Oak Crescent and booking reference BK6006. The desk asked Mei Ahmed to bring a passport photograph and to read the Leeds notice before asking about museum volunteer. The note for this visit also mentions Market Square and booking reference BK6007. The Leeds team keeps spare copies of the booking reference at the side entrance in case a museum volunteer booking changes. The note for this visit also mentions Quay Side and booking reference BK6008. If a named folder is missing, The desk explained, the Leeds desk can discuss museum volunteer but cannot finish the booking for Lucy Walsh. The note for this visit also mentions Forge Lane and booking reference BK6009."}, {"id": "R1-060-B", "title": "Session advert", "kind": "advert", "body": "Leeds session: museum volunteer\n4 weekly meetings. Fee \u00a311 for local staff and \u00a317 for others. Book at the library desk or by email. The first meeting includes a printed guide. Late booking is possible only if places remain. Bring a pencil and a named folder. Before the April visit in Leeds, The tutor asked for a proof of address to be checked against the booking in Sofia Walsh's name. The note for this visit also mentions Station Approach and booking reference BK6300. Grace Mensah telephoned the Leeds office in June and was told to wait at the room at the end of the corridor. The note for this visit also mentions Victoria Avenue and booking reference BK6301. The tutor wrote that Aisha Clarke can leave a spare set of keys at the side entrance any time before 9.15 on Saturday. The note for this visit also mentions Church Path and booking reference BK6302. The October note for Chloe Begum says the appointment in Leeds moved to 10.05, beside the first-floor desk. The note for this visit also mentions Oak Crescent and booking reference BK6303. The tutor confirmed that Mei Fraser should carry a short covering note when asking about the museum volunteer arrangements in Leeds. The note for this visit also mentions Market Square and booking reference BK6304. The tutor added that Fatima Duffy should bring the induction sheet before 13.20 on Wednesday. The note for this visit also mentions Quay Side and booking reference BK6305. Lucy Iqbal can leave a passport photograph at the small office behind the counter when arriving early for the museum volunteer visit in Leeds. The note for this visit also mentions Forge Lane and booking reference BK6306. On Friday in June, The tutor said, Oliver Owens should arrive at 15.10 and wait at the covered bay outside. The note for this visit also mentions King Street and booking reference BK6307. The tutor asked Jamal Shah to bring a named folder and to read the Leeds notice before asking about museum volunteer. The note for this visit also mentions Mill Lane and booking reference BK6308. The Leeds team keeps spare copies of the previous receipt at the room at the end of the corridor in case a museum volunteer booking changes. The note for this visit also mentions Harbour Road and booking reference BK6309."}, {"id": "R1-060-C", "title": "Link timetable", "kind": "timetable", "body": "Leeds community link\nMonday times: 08:30 town hall, 08:45 library, 09:05 museum volunteer desk, 09:40 station.\nThe link does not run on bank holidays. Folded bicycles are not carried. A concession fare needs a valid staff pass. Amelia Patel telephoned the Leeds office in January and was told to wait at the side entrance. The note for this visit also mentions King Street and booking reference BK6000. The clerk wrote that Priya Okafor can leave a proof of address at the first-floor desk any time before 14.45 on Tuesday. The note for this visit also mentions Mill Lane and booking reference BK6001. The May note for Hannah Hughes says the appointment in Leeds moved to 15.10, beside the quiet waiting area. The note for this visit also mentions Harbour Road and booking reference BK6002. The clerk confirmed that Sofia Khan should carry a spare set of keys when asking about the museum volunteer arrangements in Leeds. The note for this visit also mentions Station Approach and booking reference BK6003. The clerk added that Grace Nowak should bring the concession letter before 8.40 on Friday. The note for this visit also mentions Victoria Avenue and booking reference BK6004. Aisha Campbell can leave a short covering note at the covered bay outside when arriving early for the museum volunteer visit in Leeds. The note for this visit also mentions Church Path and booking reference BK6005. On Monday in January, The clerk said, Chloe Silva should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Oak Crescent and booking reference BK6006. The clerk asked Mei Ahmed to bring a passport photograph and to read the Leeds notice before asking about museum volunteer. The note for this visit also mentions Market Square and booking reference BK6007. The Leeds team keeps spare copies of the booking reference at the side entrance in case a museum volunteer booking changes. The note for this visit also mentions Quay Side and booking reference BK6008. If a named folder is missing, The clerk explained, the Leeds desk can discuss museum volunteer but cannot finish the booking for Lucy Walsh. The note for this visit also mentions Forge Lane and booking reference BK6009. The clerk mentioned a Friday queue at the quiet waiting area, usually worst just before 15.10, when Oliver Mensah and other visitors arrive together. The note for this visit also mentions King Street and booking reference BK6010. For the museum volunteer visit in Leeds, The clerk recommended that Jamal Clarke arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Mill Lane and booking reference BK6011. The clerk said the 8.40 slot on Monday is kept for Noah Begum, who already sent a recent utility bill to the Leeds office. The note for this visit also mentions Harbour Road and booking reference BK6012. The clerk reminded everyone that Callum Fraser's papers should include a signed consent slip, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK6013. The clerk pointed out that the desk nearest the window closes at 10.05 on Wednesday, so later questions from Hassan Duffy go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK6014. Before the July visit in Leeds, The clerk asked for a contact number to be checked against the booking in Leo Iqbal's name. The note for this visit also mentions Church Path and booking reference BK6015."}], "questions": [{"id": "R1-060-1", "number": 1, "type": "true-false-not-given", "prompt": "Early appointments can be arranged.", "answer": "TRUE", "explanation": {"evidence": "Morning appointments before 10:00 are by arrangement only", "trap": "paraphrase", "whyWrong": "The notice says early appointments are by arrangement.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: Morning appointments before 10:00 are by arrangement only", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: TRUE."}}, {"id": "R1-060-2", "number": 2, "type": "true-false-not-given", "prompt": "The side room stays open until 16:30.", "answer": "FALSE", "explanation": {"evidence": "The side room closes at 16:00", "trap": "distractor", "whyWrong": "The desk stays open until 16:30, but the side room closes at 16:00.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: The side room closes at 16:00", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-060-3", "number": 3, "type": "true-false-not-given", "prompt": "Visitors must pay to use the side room.", "answer": "NOT GIVEN", "explanation": {"evidence": "This notice does not mention any fee for using the side room.", "trap": "ng-vs-false", "whyWrong": "The notice is silent about a side-room fee, so the answer is Not Given.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: This notice does not mention any fee for using the side room.", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: NOT GIVEN."}}, {"id": "R1-060-4", "number": 4, "type": "true-false-not-given", "prompt": "Young children may attend without an adult.", "answer": "FALSE", "explanation": {"evidence": "must stay with an adult", "trap": "paraphrase", "whyWrong": "Children below the stated age must stay with an adult.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: must stay with an adult", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-060-5", "number": 5, "type": "short-answer", "prompt": "Where must visitors sign?", "answer": "desk", "explanation": {"evidence": "sign the book at the desk", "trap": "paraphrase", "whyWrong": "They sign at the desk.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: sign the book at the desk", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: desk."}, "wordLimit": 1}, {"id": "R1-060-6", "number": 6, "type": "sentence-completion", "prompt": "Local staff pay \u00a3", "answer": "11", "explanation": {"evidence": "Fee \u00a311 for local staff", "trap": "distractor", "whyWrong": "Local staff pay \u00a311. Others pay more.", "improve": "Make the answer fit the grammar of the sentence and the word limit. In this item the evidence is: Fee \u00a311 for local staff", "avoid": "Do not copy a whole clause if the gap needs a short phrase.", "tip": "The sentence is usually a paraphrase of one line in the text or recording. Target answer for this question: 11."}, "wordLimit": 1}, {"id": "R1-060-7", "number": 7, "type": "mcq-single", "prompt": "How can people book?", "answer": "C", "explanation": {"evidence": "library desk or by email", "trap": "incomplete", "whyWrong": "Booking is possible at the library desk or by email.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: library desk or by email", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: C."}, "options": ["A Library desk only", "B Email only", "C Library desk or email"]}, {"id": "R1-060-8", "number": 8, "type": "true-false-not-given", "prompt": "A printed guide is included in the first meeting.", "answer": "TRUE", "explanation": {"evidence": "The first meeting includes a printed guide", "trap": "paraphrase", "whyWrong": "The first meeting includes a printed guide.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: The first meeting includes a printed guide", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: TRUE."}}, {"id": "R1-060-9", "number": 9, "type": "short-answer", "prompt": "When does the link reach the station?", "answer": "09:40", "explanation": {"evidence": "09:40 station", "trap": "distractor", "whyWrong": "The station time is 09:40.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: 09:40 station", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 09:40."}, "wordLimit": 1, "alternatives": ["9:40", "9.40"]}, {"id": "R1-060-10", "number": 10, "type": "true-false-not-given", "prompt": "The link runs on bank holidays.", "answer": "FALSE", "explanation": {"evidence": "does not run on bank holidays", "trap": "paraphrase", "whyWrong": "The timetable says the link does not run on bank holidays.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: does not run on bank holidays", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-060-11", "number": 11, "type": "true-false-not-given", "prompt": "Folded bicycles may be carried.", "answer": "FALSE", "explanation": {"evidence": "Folded bicycles are not carried", "trap": "paraphrase", "whyWrong": "Folded bicycles are not carried.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: Folded bicycles are not carried", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-060-12", "number": 12, "type": "matching-information", "prompt": "Which text mentions a staff pass? A notice B advert C timetable", "answer": "C", "explanation": {"evidence": "valid staff pass", "trap": "paraphrase", "whyWrong": "Only the timetable mentions a staff pass.", "improve": "Scan for the specific fact, then name the paragraph or text that contains it. In this item the evidence is: valid staff pass", "avoid": "Do not choose a paragraph that only mentions the same topic in general.", "tip": "The information may be paraphrased, so scan for meaning. Target answer for this question: C."}}, {"id": "R1-060-13", "number": 13, "type": "matching-information", "prompt": "Which text gives opening hours? A notice B advert C timetable", "answer": "A", "explanation": {"evidence": "open from 10:00 to 16:30", "trap": "paraphrase", "whyWrong": "The notice gives the opening hours.", "improve": "Scan for the specific fact, then name the paragraph or text that contains it. In this item the evidence is: open from 10:00 to 16:30", "avoid": "Do not choose a paragraph that only mentions the same topic in general.", "tip": "The information may be paraphrased, so scan for meaning. Target answer for this question: A."}}, {"id": "R1-060-14", "number": 14, "type": "sentence-completion", "prompt": "Late booking is possible only if", "answer": "places remain", "explanation": {"evidence": "only if places remain", "trap": "paraphrase", "whyWrong": "Late booking depends on places remaining.", "improve": "Make the answer fit the grammar of the sentence and the word limit. In this item the evidence is: only if places remain", "avoid": "Do not copy a whole clause if the gap needs a short phrase.", "tip": "The sentence is usually a paraphrase of one line in the text or recording. Target answer for this question: places remain."}, "wordLimit": 2}], "instructions": "Read the texts and answer questions 1\u201314."}
+{
+  "id": "R1-060",
+  "skill": "reading",
+  "section": 1,
+  "title": "Everyday texts 60: museum volunteer in Leeds",
+  "scenario": "A notice, an advert and a timetable about museum volunteer in Leeds.",
+  "texts": [
+    {
+      "id": "R1-060-A",
+      "title": "Leeds City Museum volunteer notice",
+      "kind": "notice",
+      "body": "LEEDS CITY MUSEUM — VOLUNTEER DESK ON COOKRIDGE STREET\n\nThe volunteer desk in the foyer is staffed from 10:15 to 16:00 on Wednesdays and Fridays. On other weekdays a duty manager can take forms until 15:30. There is no weekend desk.\n\nTo apply, bring photo ID and two references with phone numbers. A reference from a current museum employee is accepted. A reference from a family member is not accepted.\n\nAdult applicants can come to the desk without another person. Volunteers aged 16 or 17 must attend the first meeting with a parent or carer.\n\nThe costume store on the lower floor closes at 15:00, even when the galleries stay open until 17:00. Ask before 14:45 if you need a spare tabard from that store.\n\nPlease sign the volunteer book on the foyer table. Large bags must go into the cloakroom lockers beside the shop.\n\nStaff can explain the monthly team briefing. This notice does not say whether volunteers receive free entry for a guest on public open days."
+    },
+    {
+      "id": "R1-060-B",
+      "title": "Spring gallery helper advert",
+      "kind": "advert",
+      "body": "Spring gallery helper course — Leeds City Museum\n\nFour Wednesday afternoons, starting 4 March. Sessions run from 13:30 to 15:30 in the learning room.\n\nThe course is free for people who have already been accepted as volunteers. Other applicants pay £8 to attend. Pay at the foyer desk or online through the museum events page. Cash is accepted at the desk only.\n\nEach participant receives a printed gallery map and a name badge at the first session. Friends may observe, but museum staff lead the course.\n\nPlaces are limited to 12 people. A late place can be offered if the course is not yet full. If a session is cancelled because a gallery is closed, the museum will offer the next Wednesday rather than return the fee.\n\nPlease wear flat shoes. Food is not allowed in the learning room."
+    },
+    {
+      "id": "R1-060-C",
+      "title": "Wednesday volunteer shuttle timetable",
+      "kind": "timetable",
+      "body": "Wednesday volunteer shuttle — Leeds station to Leeds City Museum\n\nLeeds railway station 12:48\nCity Square 12:57\nLeeds City Museum 13:08\nWoodhouse Lane 13:17\nLeeds railway station 13:32\n\nThe Wednesday shuttle does not run on the late-May bank holiday. Folding display boards travel only if they are tied closed. Volunteers who show a current museum card pay a concession fare.\n\nThe museum stop is outside the Cookridge Street entrance. The driver will not wait if City Square has already made the shuttle late."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R1-060-1",
+      "number": 1,
+      "type": "true-false-not-given",
+      "prompt": "The volunteer desk is staffed on Wednesday afternoons.",
+      "answer": "TRUE",
+      "explanation": {
+        "evidence": "from 10:15 to 16:00 on Wednesdays and Fridays",
+        "trap": "paraphrase",
+        "whyWrong": "Wednesday desk hours run until 16:00, so the desk is staffed in the afternoon.",
+        "improve": "Match the day in the question to the days named in the notice.",
+        "avoid": "Do not use the 15:30 duty-manager time for a Wednesday question.",
+        "tip": "The notice lists desk days and other weekdays separately."
+      }
+    },
+    {
+      "id": "R1-060-2",
+      "number": 2,
+      "type": "true-false-not-given",
+      "prompt": "A reference from a family member is accepted.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "A reference from a family member is not accepted.",
+        "trap": "paraphrase",
+        "whyWrong": "The notice rejects a family reference.",
+        "improve": "Look for a direct refusal in the application rules.",
+        "avoid": "Do not treat a museum employee reference and a family reference as equal.",
+        "tip": "False needs the text to contradict the statement."
+      }
+    },
+    {
+      "id": "R1-060-3",
+      "number": 3,
+      "type": "true-false-not-given",
+      "prompt": "Volunteers receive free entry for a guest on public open days.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "This notice does not say whether volunteers receive free entry for a guest on public open days.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The notice mentions guest entry only to say the information is missing, so the claim is Not Given.",
+        "improve": "If the text refuses to give the information, choose Not Given rather than False.",
+        "avoid": "Do not invent a guest-entry rule that the notice never confirms.",
+        "tip": "Silence about guest entry is not the same as a stated ban."
+      }
+    },
+    {
+      "id": "R1-060-4",
+      "number": 4,
+      "type": "true-false-not-given",
+      "prompt": "A 17-year-old may attend the first meeting without a parent.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "Volunteers aged 16 or 17 must attend the first meeting with a parent or carer.",
+        "trap": "paraphrase",
+        "whyWrong": "Volunteers aged 16 or 17 must bring a parent or carer to the first meeting.",
+        "improve": "Turn the age rule into the specific age in the question.",
+        "avoid": "Do not apply the aged-18 rule to a 17-year-old.",
+        "tip": "Two age statements sit next to each other."
+      }
+    },
+    {
+      "id": "R1-060-5",
+      "number": 5,
+      "type": "short-answer",
+      "prompt": "Where must volunteers sign?",
+      "answer": "volunteer book",
+      "alternatives": ["the volunteer book", "volunteer book on the foyer table"],
+      "wordLimit": 6,
+      "explanation": {
+        "evidence": "Please sign the volunteer book on the foyer table.",
+        "trap": "paraphrase",
+        "whyWrong": "Volunteers sign the volunteer book on the foyer table.",
+        "improve": "Copy the short noun phrase that answers where they sign.",
+        "avoid": "Do not write the lockers or the costume store.",
+        "tip": "The notice names one book for volunteer signatures."
+      }
+    },
+    {
+      "id": "R1-060-6",
+      "number": 6,
+      "type": "sentence-completion",
+      "prompt": "Applicants who are not yet volunteers pay £ ______ for the course.",
+      "answer": "8",
+      "alternatives": ["£8"],
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Other applicants pay £8 to attend.",
+        "trap": "distractor",
+        "whyWrong": "Other applicants pay £8. Accepted volunteers attend free.",
+        "improve": "Check which group the gap refers to before you copy a number.",
+        "avoid": "Do not write zero because free attendance is mentioned first.",
+        "tip": "Adverts often print a free group beside a paid group."
+      }
+    },
+    {
+      "id": "R1-060-7",
+      "number": 7,
+      "type": "mcq-single",
+      "prompt": "How can people pay for the helper course?",
+      "answer": "C",
+      "options": [
+        "A At the foyer desk only",
+        "B Online only",
+        "C At the foyer desk or online"
+      ],
+      "explanation": {
+        "evidence": "Pay at the foyer desk or online through the museum events page.",
+        "trap": "incomplete",
+        "whyWrong": "Both the foyer desk and the events page are accepted payment routes.",
+        "improve": "Reject options that mention only one of the two methods.",
+        "avoid": "Do not choose desk-only because cash is mentioned later.",
+        "tip": "Cash is a desk restriction, not a ban on online payment."
+      }
+    },
+    {
+      "id": "R1-060-8",
+      "number": 8,
+      "type": "true-false-not-given",
+      "prompt": "Each participant receives a name badge at the first session.",
+      "answer": "TRUE",
+      "explanation": {
+        "evidence": "Each participant receives a printed gallery map and a name badge at the first session.",
+        "trap": "paraphrase",
+        "whyWrong": "The advert states that a name badge is given at the first session.",
+        "improve": "Look for the same fact in slightly different words.",
+        "avoid": "Do not confuse the badge with the flat shoes participants must wear.",
+        "tip": "TRUE means the text agrees with the statement."
+      }
+    },
+    {
+      "id": "R1-060-9",
+      "number": 9,
+      "type": "short-answer",
+      "prompt": "At what time does the Wednesday shuttle reach Leeds City Museum?",
+      "answer": "13:08",
+      "alternatives": ["1:08", "1.08 pm", "13.08"],
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Leeds City Museum 13:08",
+        "trap": "distractor",
+        "whyWrong": "The museum stop is 13:08. City Square is 12:57.",
+        "improve": "Find the stop named in the question.",
+        "avoid": "Do not take the Woodhouse Lane or station time.",
+        "tip": "Read the place name on the same line as the time."
+      }
+    },
+    {
+      "id": "R1-060-10",
+      "number": 10,
+      "type": "true-false-not-given",
+      "prompt": "The Wednesday shuttle runs on the late-May bank holiday.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "The Wednesday shuttle does not run on the late-May bank holiday.",
+        "trap": "paraphrase",
+        "whyWrong": "The timetable cancels the Wednesday shuttle on that bank holiday.",
+        "improve": "Watch for negative verbs such as does not run.",
+        "avoid": "Do not assume every Wednesday has a shuttle.",
+        "tip": "A cancelled date makes the statement False."
+      }
+    },
+    {
+      "id": "R1-060-11",
+      "number": 11,
+      "type": "true-false-not-given",
+      "prompt": "Folding display boards are always carried on the shuttle.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "Folding display boards travel only if they are tied closed.",
+        "trap": "distractor",
+        "whyWrong": "Display boards travel only when they are tied closed, so they are not always carried.",
+        "improve": "Words such as always fail if the text adds a condition.",
+        "avoid": "Do not ignore the only-if clause.",
+        "tip": "A condition turns an always statement into False."
+      }
+    },
+    {
+      "id": "R1-060-12",
+      "number": 12,
+      "type": "matching-information",
+      "prompt": "Which text mentions a concession fare? A notice B advert C timetable",
+      "answer": "C",
+      "explanation": {
+        "evidence": "Volunteers who show a current museum card pay a concession fare.",
+        "trap": "paraphrase",
+        "whyWrong": "Only the timetable offers a concession fare.",
+        "improve": "Scan each short text for the specific fare.",
+        "avoid": "Do not choose the notice because it also mentions volunteers.",
+        "tip": "The same volunteer scheme can appear in two texts for different reasons."
+      }
+    },
+    {
+      "id": "R1-060-13",
+      "number": 13,
+      "type": "matching-information",
+      "prompt": "Which text says when the costume store closes? A notice B advert C timetable",
+      "answer": "A",
+      "explanation": {
+        "evidence": "The costume store on the lower floor closes at 15:00",
+        "trap": "paraphrase",
+        "whyWrong": "The notice gives the costume-store closing time.",
+        "improve": "A store closing time is a museum rule, not a shuttle time.",
+        "avoid": "Do not pick the timetable because it lists clock times.",
+        "tip": "Match the topic of the information, not the presence of a time."
+      }
+    },
+    {
+      "id": "R1-060-14",
+      "number": 14,
+      "type": "sentence-completion",
+      "prompt": "A late place can be offered if the course is not yet ______.",
+      "answer": "full",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "A late place can be offered if the course is not yet full.",
+        "trap": "paraphrase",
+        "whyWrong": "A late place depends on the course not being full.",
+        "improve": "Copy the word that completes the grammar of the sentence.",
+        "avoid": "Do not write the course limit of 12 people.",
+        "tip": "The gap needs the condition, not the maximum class size."
+      }
+    }
+  ],
+  "instructions": "Read the texts and answer questions 1–14."
+}

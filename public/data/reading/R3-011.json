@@ -1,1 +1,276 @@
-{"id": "R3-011", "skill": "reading", "section": 3, "title": "Tool Libraries in local life", "scenario": "A long passage about tool libraries.", "texts": [{"id": "R3-011-P", "title": "Tool Libraries in local life", "kind": "passage", "body": "Tool Libraries in York\n\nA\nIn 2003, local people began keeping notes on tool libraries in York. Jamal Clarke said the 13.20 slot on Monday is kept for Noah Owens, who already sent the induction sheet to the York office. The note for this visit also mentions Harbour Road and booking reference BK1101. On Friday in October, Jamal Clarke said, Hannah Brennan should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions Harbour Road and booking reference BK1111.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. Jamal Clarke reminded everyone that Callum Shah's papers should include a passport photograph, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK1102. Jamal Clarke asked Sofia Walsh to bring a proof of address and to read the York notice before asking about tool libraries. The note for this visit also mentions Station Approach and booking reference BK1112.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Jamal Clarke pointed out that the first-floor desk closes at 15.10 on Wednesday, so later questions from Hassan Patel go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK1103. The York team keeps spare copies of the appointment card at the noticeboard by reception in case a tool libraries booking changes. The note for this visit also mentions Victoria Avenue and booking reference BK1113.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that tool libraries caused that skill. Before the August visit in York, Jamal Clarke asked for a named folder to be checked against the booking in Leo Okafor's name. The note for this visit also mentions Church Path and booking reference BK1104. If a spare set of keys is missing, Jamal Clarke explained, the York desk can discuss tool libraries but cannot finish the booking for Aisha Clarke. The note for this visit also mentions Church Path and booking reference BK1114.\n\nE\nPolicy writers must decide whether tool libraries is ordinary infrastructure for York. Daniel Hughes telephoned the York office in October and was told to wait at the noticeboard by reception. The note for this visit also mentions Oak Crescent and booking reference BK1105. Jamal Clarke mentioned a Wednesday queue at the covered bay outside, usually worst just before 10.05, when Chloe Begum and other visitors arrive together. The note for this visit also mentions Oak Crescent and booking reference BK1115.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. Jamal Clarke wrote that Ryan Khan can leave a list of questions at the small office behind the counter any time before 9.15 on Saturday. The note for this visit also mentions Market Square and booking reference BK1106. For the tool libraries visit in York, Jamal Clarke recommended that Mei Fraser arrive with a short covering note and wait at the desk nearest the window. The note for this visit also mentions Market Square and booking reference BK1116.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. The February note for Ibrahim Nowak says the appointment in York moved to 10.05, beside the covered bay outside. The note for this visit also mentions Quay Side and booking reference BK1107. Jamal Clarke said the 13.20 slot on Friday is kept for Fatima Duffy, who already sent the induction sheet to the York office. The note for this visit also mentions Quay Side and booking reference BK1117. Jamal Clarke confirmed that Jamal Okafor should carry a signed consent slip when asking about the tool libraries arrangements in York. The note for this visit also mentions Mill Lane and booking reference BK1140. Jamal Clarke added that Noah Hughes should bring the printed timetable before 13.20 on Friday. The note for this visit also mentions Harbour Road and booking reference BK1141. Callum Khan can leave a contact number at the side entrance when arriving early for the tool libraries visit in York. The note for this visit also mentions Station Approach and booking reference BK1142. On Monday in February, Jamal Clarke said, Hassan Nowak should arrive at 15.10 and wait at the first-floor desk. The note for this visit also mentions Victoria Avenue and booking reference BK1143."}], "questions": [{"id": "R3-011-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-011-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-011-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-011-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-011-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-011-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-011-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-011-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-011-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-011-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-011-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-011-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-011-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2003", "explanation": {"evidence": "In 2003", "trap": "distractor", "whyWrong": "The notes began in 2003.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2003", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2003."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-011",
+  "skill": "reading",
+  "section": 3,
+  "title": "Tool Libraries in local life",
+  "scenario": "A long passage about tool libraries.",
+  "texts": [
+    {
+      "id": "R3-011-P",
+      "title": "Tool libraries and the drill that nobody needs to own",
+      "kind": "passage",
+      "body": "Tool libraries and the drill that nobody needs to own\n\nA\nFor most of the last century, a household repair in Britain began with a trip to a hardware shop or a favour from a neighbour who already owned the right kit. People who rented a flat often bought a cheap drill for one job and then stored it unused. Shared tool collections existed in a few community workshops, yet they were treated as hobby clubs rather than as ordinary local services. In Leeds, a tool library opened in a church hall in 2015 after tenants complained that a blocked drain or a loose shelf meant paying a contractor for a twenty-minute task. The first cupboard held a dozen items, the membership list was handwritten, and after two missing sanders the trustees nearly locked the hall for good.\n\nB\nThe library stayed open because a caretaker began showing new members how to check a tool back in, and because a nearby cafe pinned the opening hours beside the till. A printed flyer in the housing office drew almost no response. Later conversations with members found that many regular borrowers had heard about the library from a neighbour or a tenants' meeting, not from the council website. That pattern does not prove that neighbourhood conversation caused the later rise in loans. It does show that a useful collection can stay invisible to anyone who never enters that particular hall.\n\nC\nWhen the library applied for a second year of funding, the form asked for the number of loans, the value of the stock and the hours the hall was open. Those figures were simple to type into a spreadsheet. They could not capture the confidence of a tenant who had never used a spirit level, the relief of finishing a repair before a landlord visit, or the decision to mend a chair instead of throwing it out. A coordinator later wrote that the form rewarded counted loans, while a first successful repair was awkward to tally.\n\nD\nCritics sometimes argue that shared tools will vanish, break, or be used unsafely by people with little training. Regular members reject that picture. For them the library is everyday shared kit: it sits beside the noticeboard and the kettle. Later inspections refused a sentimental account of the opening months. Some bits were missing, the lighting over the bench was poor, and a few returned items had not been cleaned. Recording those faults did not persuade the inspectors to demand that the library be shut. It led them to ask for a checking list, better lighting and a short demonstration before a first loan of a powered tool.\n\nE\nA 2020 survey of regular members at four northern libraries found that many could name the tools they had borrowed more than once and explain a simple repair they had completed. Members who borrowed only once could rarely give the same account. The authors stayed cautious: the finding does not prove that borrowing caused that skill. People who already enjoyed practical work may simply have been more likely to join. Even so, the results challenged the claim that a tool library is only a store cupboard for enthusiasts. Members were learning which jobs they could finish at home, and which still needed a specialist.\n\nF\nNot every expansion succeeded. Two ambitious schemes opened extra branches in shopping centres and promised seven-day access, then struggled to staff the extra evenings when volunteer numbers fell. The projects that lasted were modest. They kept the same hall for several years, published opening hours that members believed, and asked borrowers to return powered tools before closing so that a volunteer could test them. Grand launches photographed well in a newsletter. The quieter cupboards were the ones still lending five winters later.\n\nG\nTrustees and councils now have to decide whether tool libraries are hobby clubs or ordinary local infrastructure. A labelled shelf, a later weekday hour and a shared workbench can help. Users in the Leeds interviews still wanted someone at the hatch who could talk through a repair without booking a formal course. A volunteer at the hatch on Saturday mornings was requested more often than a catalogue app. The writers concluded that household mending works best when tools are treated as shared neighbourhood kit, not as a private luxury or a last resort after something has already broken beyond use.\n\nThe practical lesson from Leeds is modest. A tool library does not need a branded van or a launch party. It needs a cupboard that remains in the same hall long enough for members to trust the stock, a volunteer who checks returned tools, and trustees willing to keep the hall open when the first winter looks messy. Towns that treat the library as a pilot often close it just as tenants start to depend on Saturday loans. Towns that treat it as ordinary local kit give members time to mend a shelf, a bike or a leaking tap without buying equipment they will rarely use again."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-011-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "iii",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why contractors improve repair skill",
+        "iii A fragile first church-hall library",
+        "iv When forms missed a first successful repair",
+        "v Why every later branch failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest cupboards that kept lending",
+        "viii Learning which jobs could be finished at home",
+        "ix How members actually heard about the library"
+      ],
+      "explanation": {
+        "evidence": "after two missing sanders the trustees nearly locked the hall for good",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A describes the uncertain start of the Leeds tool library.",
+        "improve": "Choose the heading that covers the whole paragraph.",
+        "avoid": "Do not match a heading because it repeats the word library.",
+        "tip": "The opening paragraph is about origins, not later policy."
+      }
+    },
+    {
+      "id": "R3-011-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "ix",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why contractors improve repair skill",
+        "iii A fragile first church-hall library",
+        "iv When forms missed a first successful repair",
+        "v Why every later branch failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest cupboards that kept lending",
+        "viii Learning which jobs could be finished at home",
+        "ix How members actually heard about the library"
+      ],
+      "explanation": {
+        "evidence": "many regular borrowers had heard about the library from a neighbour or a tenants' meeting",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B is about local talk and cafe notices.",
+        "improve": "Look at how people found the library, not at the later survey.",
+        "avoid": "Do not choose the measurement heading; that is paragraph C.",
+        "tip": "A heading should fit the main point, not one supporting detail."
+      }
+    },
+    {
+      "id": "R3-011-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why contractors improve repair skill",
+        "iii A fragile first church-hall library",
+        "iv When forms missed a first successful repair",
+        "v Why every later branch failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest cupboards that kept lending",
+        "viii Learning which jobs could be finished at home",
+        "ix How members actually heard about the library"
+      ],
+      "explanation": {
+        "evidence": "the form rewarded counted loans, while a first successful repair was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C explains why the funding form missed confidence and successful repairs.",
+        "improve": "The paragraph is about measurement, not about lighting.",
+        "avoid": "Do not pick a heading about closure; the library was applying for a second year.",
+        "tip": "Counted loans versus a first successful repair is the contrast in this paragraph."
+      }
+    },
+    {
+      "id": "R3-011-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph D",
+      "answer": "vi",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why contractors improve repair skill",
+        "iii A fragile first church-hall library",
+        "iv When forms missed a first successful repair",
+        "v Why every later branch failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest cupboards that kept lending",
+        "viii Learning which jobs could be finished at home",
+        "ix How members actually heard about the library"
+      ],
+      "explanation": {
+        "evidence": "Later inspections refused a sentimental account of the opening months.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph D refuses a sentimental story and lists early faults.",
+        "improve": "Note that the inspectors still wanted the library improved, not shut.",
+        "avoid": "Do not choose a closure heading; the inspectors did not call for the library to be shut.",
+        "tip": "Refusing sentiment is not the same as declaring the library finished."
+      }
+    },
+    {
+      "id": "R3-011-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i A warning about catalogue apps",
+        "ii Why contractors improve repair skill",
+        "iii A fragile first church-hall library",
+        "iv When forms missed a first successful repair",
+        "v Why every later branch failed",
+        "vi Faults that later inspections refused to hide",
+        "vii Modest cupboards that kept lending",
+        "viii Learning which jobs could be finished at home",
+        "ix How members actually heard about the library"
+      ],
+      "explanation": {
+        "evidence": "The projects that lasted were modest.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F contrasts failed expansions with modest projects that lasted.",
+        "improve": "The paragraph is about what survived, not about member skill.",
+        "avoid": "Do not choose 'why every later branch failed'; some projects lasted.",
+        "tip": "A heading that says every branch failed is too strong."
+      }
+    },
+    {
+      "id": "R3-011-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes a first successful repair was easy to record on the funding form.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "a first successful repair was awkward to tally",
+        "trap": "paraphrase",
+        "whyWrong": "The coordinator said a first successful repair was awkward to tally.",
+        "improve": "Match the statement to the writer's reported view.",
+        "avoid": "Do not choose Not Given when the passage directly denies the claim.",
+        "tip": "NO means the writer disagrees."
+      }
+    },
+    {
+      "id": "R3-011-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the lighting over the bench was excellent in the opening months.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "the lighting over the bench was poor",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the lighting over the bench was poor.",
+        "improve": "Look at paragraph D for the condition of the early library.",
+        "avoid": "Do not confuse later requests for better lighting with a claim that the lighting was already good.",
+        "tip": "A description of poor lighting contradicts excellent lighting."
+      }
+    },
+    {
+      "id": "R3-011-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks hardware shops should stop selling drills to tenants.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "People who rented a flat often bought a cheap drill for one job",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage says tenants often bought a cheap drill, but it never says shops should stop selling drills.",
+        "improve": "Check whether the writer actually makes the claim in the statement.",
+        "avoid": "Do not treat a description of buying habits as a ban on sales.",
+        "tip": "NOT GIVEN means the writer neither agrees nor disagrees."
+      }
+    },
+    {
+      "id": "R3-011-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer thinks a labelled shelf can help.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "A labelled shelf, a later weekday hour and a shared workbench can help.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer states that a labelled shelf can help.",
+        "improve": "Find the sentence that lists practical improvements.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-011-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did Leeds interviewees still want?",
+      "answer": "B",
+      "options": [
+        "A A sentimental account of the opening months",
+        "B A person they could ask about a repair without booking a formal course",
+        "C Extra branches in shopping centres"
+      ],
+      "explanation": {
+        "evidence": "Users in the Leeds interviews still wanted someone at the hatch who could talk through a repair without booking a formal course.",
+        "trap": "paraphrase",
+        "whyWrong": "Interviewees wanted an informal person to ask about a repair.",
+        "improve": "Eliminate options the passage rejects.",
+        "avoid": "Do not choose the sentimental option; later inspections refused a sentimental account of the opening months.",
+        "tip": "The correct option is a paraphrase of paragraph G."
+      }
+    },
+    {
+      "id": "R3-011-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Lasting projects published opening hours that members ______.",
+      "answer": "believed",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "published opening hours that members believed",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says members believed the published opening hours.",
+        "improve": "Find the sentence about projects that lasted.",
+        "avoid": "Do not write modest, which describes the projects rather than the hours.",
+        "tip": "The gap needs the word that completes the summary grammar."
+      }
+    },
+    {
+      "id": "R3-011-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "Two ambitious schemes later struggled to ______.",
+      "answer": "staff the extra evenings",
+      "wordLimit": 4,
+      "explanation": {
+        "evidence": "then struggled to staff the extra evenings when volunteer numbers fell",
+        "trap": "paraphrase",
+        "whyWrong": "The schemes struggled to staff the extra evenings.",
+        "improve": "Copy the verb phrase that follows struggled to.",
+        "avoid": "Do not write volunteer numbers, which is the cause, not the struggle itself.",
+        "tip": "Stay inside the four-word limit."
+      }
+    },
+    {
+      "id": "R3-011-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a tool library open in a church hall in Leeds?",
+      "answer": "2015",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "a tool library opened in a church hall in 2015",
+        "trap": "distractor",
+        "whyWrong": "The Leeds library opened in 2015. The 2020 date belongs to the later survey.",
+        "improve": "Match the year to the event in the question.",
+        "avoid": "Do not copy the survey year.",
+        "tip": "Long passages often contain more than one date."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}

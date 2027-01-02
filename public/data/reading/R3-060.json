@@ -1,1 +1,276 @@
-{"id": "R3-060", "skill": "reading", "section": 3, "title": "Neighbourhood Plans in local life", "scenario": "A long passage about neighbourhood plans.", "texts": [{"id": "R3-060-P", "title": "Neighbourhood Plans in local life", "kind": "passage", "body": "Neighbourhood Plans in Leeds\n\nA\nIn 2002, local people began keeping notes on neighbourhood plans in Leeds. Amelia Silva wrote that Priya Okafor can leave a proof of address at the first-floor desk any time before 14.45 on Tuesday. The note for this visit also mentions Mill Lane and booking reference BK6001. For the neighbourhood plans visit in Leeds, Amelia Silva recommended that Jamal Clarke arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Mill Lane and booking reference BK6011.\n\nB\nA funding form pushed organisers towards the language of targets, and they could not easily count a conversation. The May note for Hannah Hughes says the appointment in Leeds moved to 15.10, beside the quiet waiting area. The note for this visit also mentions Harbour Road and booking reference BK6002. Amelia Silva said the 8.40 slot on Monday is kept for Noah Begum, who already sent a recent utility bill to the Leeds office. The note for this visit also mentions Harbour Road and booking reference BK6012.\n\nC\nLater writers refused to describe the past as a golden age. Rooms had been cold. Amelia Silva confirmed that Sofia Khan should carry a spare set of keys when asking about the neighbourhood plans arrangements in Leeds. The note for this visit also mentions Station Approach and booking reference BK6003. Amelia Silva reminded everyone that Callum Fraser's papers should include a signed consent slip, dated and easy to read. The note for this visit also mentions Station Approach and booking reference BK6013.\n\nD\nRegular users could sketch the surrounding streets. The finding does not prove that neighbourhood plans caused that skill. Amelia Silva added that Grace Nowak should bring the concession letter before 8.40 on Friday. The note for this visit also mentions Victoria Avenue and booking reference BK6004. Amelia Silva pointed out that the desk nearest the window closes at 10.05 on Wednesday, so later questions from Hassan Duffy go to the main desk. The note for this visit also mentions Victoria Avenue and booking reference BK6014.\n\nE\nPolicy writers must decide whether neighbourhood plans is ordinary infrastructure for Leeds. Aisha Campbell can leave a short covering note at the covered bay outside when arriving early for the neighbourhood plans visit in Leeds. The note for this visit also mentions Church Path and booking reference BK6005. Before the July visit in Leeds, Amelia Silva asked for a contact number to be checked against the booking in Leo Iqbal's name. The note for this visit also mentions Church Path and booking reference BK6015.\n\nF\nThe most durable recent projects have been modest. They published times that people could trust. Grand redesigns later struggled to staff the extra hours. On Monday in January, Amelia Silva said, Chloe Silva should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Oak Crescent and booking reference BK6006. Daniel Owens telephoned the Leeds office in September and was told to wait at the side entrance. The note for this visit also mentions Oak Crescent and booking reference BK6016.\n\nG\nClearer signs, a later hour and a shared building can help. Users missed a place to ask a practical question without a formal appointment. Amelia Silva asked Mei Ahmed to bring a passport photograph and to read the Leeds notice before asking about neighbourhood plans. The note for this visit also mentions Market Square and booking reference BK6007. Amelia Silva wrote that Ryan Shah can leave a proof of address at the first-floor desk any time before 14.45 on Saturday. The note for this visit also mentions Market Square and booking reference BK6017. The Leeds team keeps spare copies of the booking reference at the side entrance in case a neighbourhood plans booking changes. The note for this visit also mentions King Street and booking reference BK6040. If a named folder is missing, Amelia Silva explained, the Leeds desk can discuss neighbourhood plans but cannot finish the booking for Priya Campbell. The note for this visit also mentions Mill Lane and booking reference BK6041. Amelia Silva mentioned a Monday queue at the quiet waiting area, usually worst just before 15.10, when Hannah Silva and other visitors arrive together. The note for this visit also mentions Harbour Road and booking reference BK6042. For the neighbourhood plans visit in Leeds, Amelia Silva recommended that Sofia Ahmed arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Station Approach and booking reference BK6043."}], "questions": [{"id": "R3-060-1", "number": 1, "type": "matching-headings", "prompt": "Paragraph A", "answer": "iii", "explanation": {"evidence": "began keeping notes", "trap": "paraphrase", "whyWrong": "Paragraph A describes the first local notes.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: began keeping notes", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iii."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv How to write a bid", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-060-2", "number": 2, "type": "matching-headings", "prompt": "Paragraph B", "answer": "iv", "explanation": {"evidence": "language of targets", "trap": "paraphrase", "whyWrong": "Paragraph B is about targets replacing conversation.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: language of targets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: iv."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-060-3", "number": 3, "type": "matching-headings", "prompt": "Paragraph C", "answer": "vi", "explanation": {"evidence": "refused to describe the past as a golden age", "trap": "paraphrase", "whyWrong": "Paragraph C refuses a golden-age story.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: refused to describe the past as a golden age", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vi."}, "options": ["i A warning about signs", "ii Why cars improve memory", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-060-4", "number": 4, "type": "matching-headings", "prompt": "Paragraph D", "answer": "ii", "explanation": {"evidence": "sketch the surrounding streets", "trap": "paraphrase", "whyWrong": "Paragraph D links regular use with remembering streets.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: sketch the surrounding streets", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: ii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-060-5", "number": 5, "type": "matching-headings", "prompt": "Paragraph F", "answer": "vii", "explanation": {"evidence": "most durable recent projects have been modest", "trap": "paraphrase", "whyWrong": "Paragraph F describes modest projects that lasted.", "improve": "Choose the heading that covers the whole paragraph, not one example. In this item the evidence is: most durable recent projects have been modest", "avoid": "Do not match a heading because it repeats a noun from the first sentence.", "tip": "A heading is about purpose: cause, contrast, example or recommendation. Target answer for this question: vii."}, "options": ["i A warning about signs", "ii A link with remembering local streets", "iii The first local notes", "iv When numbers replaced conversation", "v Why every project failed", "vi What later studies refused to romanticise", "vii Modest projects that lasted", "viii Measuring more than transactions"]}, {"id": "R3-060-6", "number": 6, "type": "yes-no-not-given", "prompt": "The writer believes conversation was easy to count on the funding form.", "answer": "NO", "explanation": {"evidence": "could not easily count a conversation", "trap": "paraphrase", "whyWrong": "The passage says conversation was not easy to count.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: could not easily count a conversation", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-060-7", "number": 7, "type": "yes-no-not-given", "prompt": "The writer claims every old room was comfortable.", "answer": "NO", "explanation": {"evidence": "Rooms had been cold", "trap": "paraphrase", "whyWrong": "The passage says rooms had been cold.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Rooms had been cold", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-060-8", "number": 8, "type": "yes-no-not-given", "prompt": "The memory finding proves that the service caused better sketches.", "answer": "NO", "explanation": {"evidence": "does not prove", "trap": "paraphrase", "whyWrong": "The writer says the finding does not prove cause.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: does not prove", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: NO."}}, {"id": "R3-060-9", "number": 9, "type": "yes-no-not-given", "prompt": "The writer thinks clearer signs can help.", "answer": "YES", "explanation": {"evidence": "Clearer signs, a later hour and a shared building can help", "trap": "paraphrase", "whyWrong": "The writer says clearer signs can help.", "improve": "Match the statement to the writer's view, not to your own opinion. In this item the evidence is: Clearer signs, a later hour and a shared building can help", "avoid": "Do not choose No when the writer never addresses the claim.", "tip": "Yes agrees with the writer. Not Given means the writer does not say. Target answer for this question: YES."}}, {"id": "R3-060-10", "number": 10, "type": "mcq-single", "prompt": "What did regular users miss?", "answer": "B", "explanation": {"evidence": "a practical question", "trap": "paraphrase", "whyWrong": "Users missed a place to ask a practical question without a formal appointment.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: a practical question", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: B."}, "options": ["A A golden age with no problems", "B A place to ask a practical question without a formal appointment", "C Longer car journeys"]}, {"id": "R3-060-11", "number": 11, "type": "summary-completion", "prompt": "Successful projects published times that people could", "answer": "trust", "explanation": {"evidence": "times that people could trust", "trap": "paraphrase", "whyWrong": "The passage says people could trust the published times.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: times that people could trust", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: trust."}, "wordLimit": 1}, {"id": "R3-060-12", "number": 12, "type": "summary-completion", "prompt": "Grand redesigns later struggled to", "answer": "staff the extra hours", "explanation": {"evidence": "struggled to staff the extra hours", "trap": "paraphrase", "whyWrong": "Grand redesigns struggled to staff the extra hours.", "improve": "Read the whole summary, then find the matching section of the passage. In this item the evidence is: struggled to staff the extra hours", "avoid": "Do not lift a word that appears in the passage but does not fit the summary grammar.", "tip": "Summary gaps follow the order of the passage in General Training Section 3. Target answer for this question: staff the extra hours."}, "wordLimit": 4}, {"id": "R3-060-13", "number": 13, "type": "short-answer", "prompt": "In which year did the local notes begin?", "answer": "2002", "explanation": {"evidence": "In 2002", "trap": "distractor", "whyWrong": "The notes began in 2002.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: In 2002", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 2002."}, "wordLimit": 1}], "instructions": "Read the passage and answer questions 1\u201313."}
+{
+  "id": "R3-060",
+  "skill": "reading",
+  "section": 3,
+  "title": "Neighbourhood Plans in local life",
+  "scenario": "A long passage about neighbourhood plans.",
+  "texts": [
+    {
+      "id": "R3-060-P",
+      "title": "What a neighbourhood plan can and cannot decide in Totnes",
+      "kind": "passage",
+      "body": "What a neighbourhood plan can and cannot decide in Totnes\n\nA\nIn June 2022 a planning inspector allowed housing on a field behind Bridgetown in Totnes. Both the developer and the town council quoted the neighbourhood plan. The developer said the plan did not name the field as protected open space. The council said the plan's design principles ruled out a layout that turned its back on the lane. The inspector accepted the first argument and rejected the second. Residents who had spent evenings marking maps felt that years of work had been brushed aside. The appeal showed a harder truth: a neighbourhood plan carries weight only where it is specific. A general wish to keep a field open is easy to set aside. A named site, a boundary and a reason are harder to ignore.\n\nB\nNeighbourhood plans were introduced in England by the Localism Act 2011. A town or parish can ask to be designated as a neighbourhood area, gather evidence, write policies, submit the draft to an independent examiner, and then put the plan to a local referendum. If more than half of those voting say yes, the plan becomes part of the development plan for that area. Planning applications should then be decided in line with it, unless other material considerations outweigh it. The process is slower than many residents expect. Totnes was designated in 2013. The first draft appeared in 2016. The referendum was held in 2018. Five years of meetings sat between the first public invitation and the vote.\n\nC\nThe Totnes evidence work mixed housing numbers, shop vacancies and flood maps. A survey of households found strong support for smaller homes near the town centre and weaker support for large estates on the edge. Traders on the High Street asked for policies that kept ground-floor shops in use, rather than converting every empty unit to a flat. Flood maps showed that some riverside plots could not safely take new housing. Writers of the plan had to turn those findings into policies that an inspector could apply. A sentence that said the town valued its character was not enough. A policy that named shop frontages, plot sizes and flood zones could be used in a decision.\n\nD\nIn the 2018 referendum, 86 per cent of those who voted supported the plan, on a turnout of 32 per cent. After that, the plan began to appear in officer reports. Applications for shop-front changes were judged against the design policy. A proposal for a large house on a steep plot was refused because the plan required parking that did not dominate the lane. Supporters said the town finally had a local voice in decisions that had previously followed district-wide rules. Critics said a turnout of 32 per cent was a thin mandate, and that renters and younger residents had been less likely to attend the drafting meetings. Both points can be true at once. A plan can change decisions and still have been written by a narrow slice of the town.\n\nE\nThe strongest criticism of neighbourhood plans is that they can freeze a place. A community that fears traffic or a changed skyline may write policies that make almost any new housing difficult, then describe the result as local democracy. In Totnes the 2018 plan protected several green edges and said little about where new homes should go. That silence mattered in 2022. Because the Bridgetown field was not allocated for housing and was not clearly protected, the inspector treated the district housing need as the stronger consideration. A plan that only says no can lose to a housing target. A plan that says where building should happen is in a better position to defend the places it wants to keep open.\n\nF\nAfter the appeal, Totnes began a review. The revised draft, published in 2023, named a smaller site near the station for homes aimed at local workers, and it drew a clearer boundary around the remaining Bridgetown field. Renters were invited to two evening sessions held after shop closing time, which the first process had not done. Some landowners objected to the new allocation. Some residents objected to any new housing at all. The review did not pretend those objections had vanished. It treated them as part of the argument about a town that needs both homes and open ground. The writer supports that approach. A review that only restates the old protections would have left the next appeal in the same weak position.\n\nG\nNeighbourhood plans are sometimes sold as a way for residents to stop development. The Totnes story suggests a more limited and more useful role. A plan can set design rules, protect a named field, and allocate a site for smaller homes. It cannot freeze a town against national housing policy, and it cannot speak for residents who never entered the drafting room. The writer argues that the plan earns its place when it is specific, reviewed after a hard appeal, and open to renters as well as owners.\n"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R3-060-1",
+      "number": 1,
+      "type": "matching-headings",
+      "prompt": "Paragraph A",
+      "answer": "ii",
+      "options": [
+        "i Why the inspector ignored every local policy",
+        "ii An appeal that tested how specific a plan must be",
+        "iii The legal path from designation to referendum",
+        "iv Turning surveys and flood maps into usable policies",
+        "v Why renters wrote the 2018 plan alone",
+        "vi How a plan that only says no can lose an appeal",
+        "vii The 2023 review that named a housing site",
+        "viii Why Totnes refused to hold a referendum",
+        "ix How shop vacancies replaced housing numbers"
+      ],
+      "explanation": {
+        "evidence": "a neighbourhood plan carries weight only where it is specific",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph A uses the Bridgetown appeal to show that a plan must be specific to carry weight.",
+        "improve": "Read the appeal and the lesson drawn from it.",
+        "avoid": "Do not choose a heading that says the inspector ignored every local policy; the design argument was considered and rejected.",
+        "tip": "Specific wording is the point of the opening paragraph."
+      }
+    },
+    {
+      "id": "R3-060-2",
+      "number": 2,
+      "type": "matching-headings",
+      "prompt": "Paragraph B",
+      "answer": "iii",
+      "options": [
+        "i Why the inspector ignored every local policy",
+        "ii An appeal that tested how specific a plan must be",
+        "iii The legal path from designation to referendum",
+        "iv Turning surveys and flood maps into usable policies",
+        "v Why renters wrote the 2018 plan alone",
+        "vi How a plan that only says no can lose an appeal",
+        "vii The 2023 review that named a housing site",
+        "viii Why Totnes refused to hold a referendum",
+        "ix How shop vacancies replaced housing numbers"
+      ],
+      "explanation": {
+        "evidence": "If more than half of those voting say yes, the plan becomes part of the development plan for that area.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph B explains designation, examination, referendum and the legal effect of a yes vote.",
+        "improve": "The paragraph is about the legal process, not about the later review.",
+        "avoid": "Do not choose a heading that says Totnes refused a referendum; the referendum was held in 2018.",
+        "tip": "Designation to referendum is the path described here."
+      }
+    },
+    {
+      "id": "R3-060-3",
+      "number": 3,
+      "type": "matching-headings",
+      "prompt": "Paragraph C",
+      "answer": "iv",
+      "options": [
+        "i Why the inspector ignored every local policy",
+        "ii An appeal that tested how specific a plan must be",
+        "iii The legal path from designation to referendum",
+        "iv Turning surveys and flood maps into usable policies",
+        "v Why renters wrote the 2018 plan alone",
+        "vi How a plan that only says no can lose an appeal",
+        "vii The 2023 review that named a housing site",
+        "viii Why Totnes refused to hold a referendum",
+        "ix How shop vacancies replaced housing numbers"
+      ],
+      "explanation": {
+        "evidence": "Writers of the plan had to turn those findings into policies that an inspector could apply.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph C shows how housing surveys, shop vacancies and flood maps had to become usable policies.",
+        "improve": "Look at the move from evidence to policies.",
+        "avoid": "Do not pick a heading that says shop vacancies replaced housing numbers; the evidence mixed all three.",
+        "tip": "Usable policies are what the evidence work had to produce."
+      }
+    },
+    {
+      "id": "R3-060-4",
+      "number": 4,
+      "type": "matching-headings",
+      "prompt": "Paragraph E",
+      "answer": "vi",
+      "options": [
+        "i Why the inspector ignored every local policy",
+        "ii An appeal that tested how specific a plan must be",
+        "iii The legal path from designation to referendum",
+        "iv Turning surveys and flood maps into usable policies",
+        "v Why renters wrote the 2018 plan alone",
+        "vi How a plan that only says no can lose an appeal",
+        "vii The 2023 review that named a housing site",
+        "viii Why Totnes refused to hold a referendum",
+        "ix How shop vacancies replaced housing numbers"
+      ],
+      "explanation": {
+        "evidence": "A plan that only says no can lose to a housing target.",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph E argues that a plan which protects edges but names no housing sites can lose an appeal.",
+        "improve": "The paragraph is about the risk of a plan that only refuses development.",
+        "avoid": "Do not choose a heading about the 2023 review; that is paragraph F.",
+        "tip": "Saying no without saying where building should happen is the criticism here."
+      }
+    },
+    {
+      "id": "R3-060-5",
+      "number": 5,
+      "type": "matching-headings",
+      "prompt": "Paragraph F",
+      "answer": "vii",
+      "options": [
+        "i Why the inspector ignored every local policy",
+        "ii An appeal that tested how specific a plan must be",
+        "iii The legal path from designation to referendum",
+        "iv Turning surveys and flood maps into usable policies",
+        "v Why renters wrote the 2018 plan alone",
+        "vi How a plan that only says no can lose an appeal",
+        "vii The 2023 review that named a housing site",
+        "viii Why Totnes refused to hold a referendum",
+        "ix How shop vacancies replaced housing numbers"
+      ],
+      "explanation": {
+        "evidence": "The revised draft, published in 2023, named a smaller site near the station for homes aimed at local workers",
+        "trap": "paraphrase",
+        "whyWrong": "Paragraph F describes the review that named a housing site and a clearer field boundary.",
+        "improve": "Match the heading to the revised draft, not to the 2018 referendum.",
+        "avoid": "Do not choose a heading about renters writing the plan alone; renters were invited later.",
+        "tip": "Naming a site is the change made in the review."
+      }
+    },
+    {
+      "id": "R3-060-6",
+      "number": 6,
+      "type": "yes-no-not-given",
+      "prompt": "The writer states that the inspector accepted the council's argument about design principles.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The inspector accepted the first argument and rejected the second.",
+        "trap": "paraphrase",
+        "whyWrong": "The inspector rejected the council's design argument.",
+        "improve": "Identify which side made the second argument.",
+        "avoid": "Do not swap the developer's argument with the council's argument.",
+        "tip": "Rejected contradicts accepted."
+      }
+    },
+    {
+      "id": "R3-060-7",
+      "number": 7,
+      "type": "yes-no-not-given",
+      "prompt": "The writer claims the 2018 plan named the Bridgetown field as protected open space.",
+      "answer": "NO",
+      "explanation": {
+        "evidence": "The developer said the plan did not name the field as protected open space.",
+        "trap": "paraphrase",
+        "whyWrong": "The plan did not name the field as protected open space, which is why the developer cited that silence.",
+        "improve": "Find what the plan failed to name.",
+        "avoid": "Do not confuse a later clearer boundary with the 2018 wording.",
+        "tip": "Did not name contradicts the claim."
+      }
+    },
+    {
+      "id": "R3-060-8",
+      "number": 8,
+      "type": "yes-no-not-given",
+      "prompt": "The writer supports the approach taken in the Totnes review.",
+      "answer": "YES",
+      "explanation": {
+        "evidence": "The writer supports that approach.",
+        "trap": "paraphrase",
+        "whyWrong": "The writer supports the review that named a site and invited renters.",
+        "improve": "Find the sentence that states the writer's view of the review.",
+        "avoid": "Do not choose Not Given when the writer makes the point directly.",
+        "tip": "YES agrees with the writer's view."
+      }
+    },
+    {
+      "id": "R3-060-9",
+      "number": 9,
+      "type": "yes-no-not-given",
+      "prompt": "The writer believes Totnes should leave the district council.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Supporters said the town finally had a local voice in decisions that had previously followed district-wide rules.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The passage mentions district-wide rules. It never says Totnes should leave the district council.",
+        "improve": "Check whether the writer comments on leaving the district council.",
+        "avoid": "Do not choose No unless the writer disagrees with the claim.",
+        "tip": "NOT GIVEN means the passage does not answer the question."
+      }
+    },
+    {
+      "id": "R3-060-10",
+      "number": 10,
+      "type": "mcq-single",
+      "prompt": "What did the 2023 revised draft name?",
+      "answer": "B",
+      "options": [
+        "A A large estate on the town edge",
+        "B A smaller site near the station for homes aimed at local workers",
+        "C A new supermarket on the Bridgetown field"
+      ],
+      "explanation": {
+        "evidence": "named a smaller site near the station for homes aimed at local workers",
+        "trap": "wrong-option",
+        "whyWrong": "The revised draft named a smaller site near the station.",
+        "improve": "Eliminate options the review paragraph does not support.",
+        "avoid": "Do not choose the edge-estate option; the household survey found weaker support for large estates.",
+        "tip": "The correct option paraphrases the revised draft."
+      }
+    },
+    {
+      "id": "R3-060-11",
+      "number": 11,
+      "type": "summary-completion",
+      "prompt": "Totnes was designated as a neighbourhood area in ______.",
+      "answer": "2013",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Totnes was designated in 2013.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says Totnes was designated in 2013.",
+        "improve": "Find the designation year in the legal-process paragraph.",
+        "avoid": "Do not write 2016, which is the year of the first draft.",
+        "tip": "Stay inside the one-word limit."
+      }
+    },
+    {
+      "id": "R3-060-12",
+      "number": 12,
+      "type": "summary-completion",
+      "prompt": "The referendum on the Totnes plan was held in ______.",
+      "answer": "2018",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "The referendum was held in 2018.",
+        "trap": "paraphrase",
+        "whyWrong": "The passage says the referendum was held in 2018.",
+        "improve": "Find the referendum year.",
+        "avoid": "Do not write 2022, which is the year of the appeal.",
+        "tip": "Long passages often contain more than one date."
+      }
+    },
+    {
+      "id": "R3-060-13",
+      "number": 13,
+      "type": "short-answer",
+      "prompt": "In which year did a planning inspector allow housing on a field behind Bridgetown?",
+      "answer": "2022",
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "In June 2022 a planning inspector allowed housing on a field behind Bridgetown in Totnes.",
+        "trap": "distractor",
+        "whyWrong": "The inspector allowed the housing in 2022. The 2018 date belongs to the referendum.",
+        "improve": "Match the year to the appeal decision.",
+        "avoid": "Do not copy the referendum year or the review year.",
+        "tip": "The opening sentence of the passage gives the appeal year."
+      }
+    }
+  ],
+  "instructions": "Read the passage and answer questions 1–13."
+}
