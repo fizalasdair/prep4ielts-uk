@@ -1,1 +1,253 @@
-{"id": "R1-028", "skill": "reading", "section": 1, "title": "Everyday texts 28: choir uniform in Brighton", "scenario": "A notice, an advert and a timetable about choir uniform in Brighton.", "texts": [{"id": "R1-028-A", "title": "Desk notice", "kind": "notice", "body": "BRIGHTON CHOIR UNIFORM NOTICE\nFrom next Monday, the choir uniform desk is open from 10:00 to 17:30. Morning appointments before 10:00 are by arrangement only. Children under 11 must stay with an adult. The side room closes at 17:00. Please sign the book at the desk. This notice does not mention any fee for using the side room. Fatima Begum telephoned the Brighton office in May and was told to wait at the side entrance. The note for this visit also mentions Quay Side and booking reference BK2800. The desk wrote that Lucy Fraser can leave a proof of address at the first-floor desk any time before 14.45 on Saturday. The note for this visit also mentions Forge Lane and booking reference BK2801. The September note for Oliver Duffy says the appointment in Brighton moved to 15.10, beside the quiet waiting area. The note for this visit also mentions King Street and booking reference BK2802. The desk confirmed that Jamal Iqbal should carry a spare set of keys when asking about the choir uniform arrangements in Brighton. The note for this visit also mentions Mill Lane and booking reference BK2803. The desk added that Noah Owens should bring the concession letter before 8.40 on Wednesday. The note for this visit also mentions Harbour Road and booking reference BK2804. Callum Shah can leave a short covering note at the covered bay outside when arriving early for the choir uniform visit in Brighton. The note for this visit also mentions Station Approach and booking reference BK2805. On Friday in May, The desk said, Hassan Patel should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Victoria Avenue and booking reference BK2806. The desk asked Leo Okafor to bring a passport photograph and to read the Brighton notice before asking about choir uniform. The note for this visit also mentions Church Path and booking reference BK2807. The Brighton team keeps spare copies of the booking reference at the side entrance in case a choir uniform booking changes. The note for this visit also mentions Oak Crescent and booking reference BK2808. If a named folder is missing, The desk explained, the Brighton desk can discuss choir uniform but cannot finish the booking for Ryan Khan. The note for this visit also mentions Market Square and booking reference BK2809."}, {"id": "R1-028-B", "title": "Session advert", "kind": "advert", "body": "Brighton session: choir uniform\n4 weekly meetings. Fee \u00a36 for local staff and \u00a312 for others. Book at the library desk or by email. The first meeting includes a printed guide. Late booking is possible only if places remain. Bring a pencil and a named folder. Before the August visit in Brighton, The tutor asked for a proof of address to be checked against the booking in Jamal Khan's name. The note for this visit also mentions Mill Lane and booking reference BK3100. Noah Nowak telephoned the Brighton office in October and was told to wait at the room at the end of the corridor. The note for this visit also mentions Harbour Road and booking reference BK3101. The tutor wrote that Callum Campbell can leave a spare set of keys at the side entrance any time before 9.15 on Thursday. The note for this visit also mentions Station Approach and booking reference BK3102. The February note for Hassan Silva says the appointment in Brighton moved to 10.05, beside the first-floor desk. The note for this visit also mentions Victoria Avenue and booking reference BK3103. The tutor confirmed that Leo Ahmed should carry a short covering note when asking about the choir uniform arrangements in Brighton. The note for this visit also mentions Church Path and booking reference BK3104. The tutor added that Daniel Brennan should bring the induction sheet before 13.20 on Monday. The note for this visit also mentions Oak Crescent and booking reference BK3105. Ryan Walsh can leave a passport photograph at the small office behind the counter when arriving early for the choir uniform visit in Brighton. The note for this visit also mentions Market Square and booking reference BK3106. On Wednesday in October, The tutor said, Ibrahim Mensah should arrive at 15.10 and wait at the covered bay outside. The note for this visit also mentions Quay Side and booking reference BK3107. The tutor asked Ben Clarke to bring a named folder and to read the Brighton notice before asking about choir uniform. The note for this visit also mentions Forge Lane and booking reference BK3108. The Brighton team keeps spare copies of the previous receipt at the room at the end of the corridor in case a choir uniform booking changes. The note for this visit also mentions King Street and booking reference BK3109."}, {"id": "R1-028-C", "title": "Link timetable", "kind": "timetable", "body": "Brighton community link\nMonday times: 08:38 town hall, 08:45 library, 09:13 choir uniform desk, 09:40 station.\nThe link does not run on bank holidays. Folded bicycles are not carried. A concession fare needs a valid staff pass. Fatima Begum telephoned the Brighton office in May and was told to wait at the side entrance. The note for this visit also mentions Quay Side and booking reference BK2800. The clerk wrote that Lucy Fraser can leave a proof of address at the first-floor desk any time before 14.45 on Saturday. The note for this visit also mentions Forge Lane and booking reference BK2801. The September note for Oliver Duffy says the appointment in Brighton moved to 15.10, beside the quiet waiting area. The note for this visit also mentions King Street and booking reference BK2802. The clerk confirmed that Jamal Iqbal should carry a spare set of keys when asking about the choir uniform arrangements in Brighton. The note for this visit also mentions Mill Lane and booking reference BK2803. The clerk added that Noah Owens should bring the concession letter before 8.40 on Wednesday. The note for this visit also mentions Harbour Road and booking reference BK2804. Callum Shah can leave a short covering note at the covered bay outside when arriving early for the choir uniform visit in Brighton. The note for this visit also mentions Station Approach and booking reference BK2805. On Friday in May, The clerk said, Hassan Patel should arrive at 10.05 and wait at the desk nearest the window. The note for this visit also mentions Victoria Avenue and booking reference BK2806. The clerk asked Leo Okafor to bring a passport photograph and to read the Brighton notice before asking about choir uniform. The note for this visit also mentions Church Path and booking reference BK2807. The Brighton team keeps spare copies of the booking reference at the side entrance in case a choir uniform booking changes. The note for this visit also mentions Oak Crescent and booking reference BK2808. If a named folder is missing, The clerk explained, the Brighton desk can discuss choir uniform but cannot finish the booking for Ryan Khan. The note for this visit also mentions Market Square and booking reference BK2809. The clerk mentioned a Wednesday queue at the quiet waiting area, usually worst just before 15.10, when Ibrahim Nowak and other visitors arrive together. The note for this visit also mentions Quay Side and booking reference BK2810. For the choir uniform visit in Brighton, The clerk recommended that Ben Campbell arrive with a list of questions and wait at the noticeboard by reception. The note for this visit also mentions Forge Lane and booking reference BK2811. The clerk said the 8.40 slot on Friday is kept for Amelia Silva, who already sent a recent utility bill to the Brighton office. The note for this visit also mentions King Street and booking reference BK2812. The clerk reminded everyone that Priya Ahmed's papers should include a signed consent slip, dated and easy to read. The note for this visit also mentions Mill Lane and booking reference BK2813. The clerk pointed out that the desk nearest the window closes at 10.05 on Monday, so later questions from Hannah Brennan go to the main desk. The note for this visit also mentions Harbour Road and booking reference BK2814. Before the November visit in Brighton, The clerk asked for a contact number to be checked against the booking in Sofia Walsh's name. The note for this visit also mentions Station Approach and booking reference BK2815."}], "questions": [{"id": "R1-028-1", "number": 1, "type": "true-false-not-given", "prompt": "Early appointments can be arranged.", "answer": "TRUE", "explanation": {"evidence": "Morning appointments before 10:00 are by arrangement only", "trap": "paraphrase", "whyWrong": "The notice says early appointments are by arrangement.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: Morning appointments before 10:00 are by arrangement only", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: TRUE."}}, {"id": "R1-028-2", "number": 2, "type": "true-false-not-given", "prompt": "The side room stays open until 17:30.", "answer": "FALSE", "explanation": {"evidence": "The side room closes at 17:00", "trap": "distractor", "whyWrong": "The desk stays open until 17:30, but the side room closes at 17:00.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: The side room closes at 17:00", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-028-3", "number": 3, "type": "true-false-not-given", "prompt": "Visitors must pay to use the side room.", "answer": "NOT GIVEN", "explanation": {"evidence": "This notice does not mention any fee for using the side room.", "trap": "ng-vs-false", "whyWrong": "The notice is silent about a side-room fee, so the answer is Not Given.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: This notice does not mention any fee for using the side room.", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: NOT GIVEN."}}, {"id": "R1-028-4", "number": 4, "type": "true-false-not-given", "prompt": "Young children may attend without an adult.", "answer": "FALSE", "explanation": {"evidence": "must stay with an adult", "trap": "paraphrase", "whyWrong": "Children below the stated age must stay with an adult.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: must stay with an adult", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-028-5", "number": 5, "type": "short-answer", "prompt": "Where must visitors sign?", "answer": "desk", "explanation": {"evidence": "sign the book at the desk", "trap": "paraphrase", "whyWrong": "They sign at the desk.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: sign the book at the desk", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: desk."}, "wordLimit": 1}, {"id": "R1-028-6", "number": 6, "type": "sentence-completion", "prompt": "Local staff pay \u00a3", "answer": "6", "explanation": {"evidence": "Fee \u00a36 for local staff", "trap": "distractor", "whyWrong": "Local staff pay \u00a36. Others pay more.", "improve": "Make the answer fit the grammar of the sentence and the word limit. In this item the evidence is: Fee \u00a36 for local staff", "avoid": "Do not copy a whole clause if the gap needs a short phrase.", "tip": "The sentence is usually a paraphrase of one line in the text or recording. Target answer for this question: 6."}, "wordLimit": 1}, {"id": "R1-028-7", "number": 7, "type": "mcq-single", "prompt": "How can people book?", "answer": "C", "explanation": {"evidence": "library desk or by email", "trap": "incomplete", "whyWrong": "Booking is possible at the library desk or by email.", "improve": "Eliminate options that the speaker or writer mentions and then rejects. In this item the evidence is: library desk or by email", "avoid": "Do not choose an option just because you heard one matching word.", "tip": "The correct option is usually a paraphrase, not a repeated phrase. Target answer for this question: C."}, "options": ["A Library desk only", "B Email only", "C Library desk or email"]}, {"id": "R1-028-8", "number": 8, "type": "true-false-not-given", "prompt": "A printed guide is included in the first meeting.", "answer": "TRUE", "explanation": {"evidence": "The first meeting includes a printed guide", "trap": "paraphrase", "whyWrong": "The first meeting includes a printed guide.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: The first meeting includes a printed guide", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: TRUE."}}, {"id": "R1-028-9", "number": 9, "type": "short-answer", "prompt": "When does the link reach the station?", "answer": "09:40", "explanation": {"evidence": "09:40 station", "trap": "distractor", "whyWrong": "The station time is 09:40.", "improve": "Answer the question word: who, where, when or how many. In this item the evidence is: 09:40 station", "avoid": "Do not write a full sentence if a short phrase is enough.", "tip": "Stay inside the word limit and copy numbers carefully. Target answer for this question: 09:40."}, "wordLimit": 1, "alternatives": ["9:40", "9.40"]}, {"id": "R1-028-10", "number": 10, "type": "true-false-not-given", "prompt": "The link runs on bank holidays.", "answer": "FALSE", "explanation": {"evidence": "does not run on bank holidays", "trap": "paraphrase", "whyWrong": "The timetable says the link does not run on bank holidays.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: does not run on bank holidays", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-028-11", "number": 11, "type": "true-false-not-given", "prompt": "Folded bicycles may be carried.", "answer": "FALSE", "explanation": {"evidence": "Folded bicycles are not carried", "trap": "paraphrase", "whyWrong": "Folded bicycles are not carried.", "improve": "Decide whether the text agrees, contradicts, or simply does not say. In this item the evidence is: Folded bicycles are not carried", "avoid": "Do not choose False only because the detail is missing.", "tip": "False needs a contradiction. Not Given means the text is silent. Target answer for this question: FALSE."}}, {"id": "R1-028-12", "number": 12, "type": "matching-information", "prompt": "Which text mentions a staff pass? A notice B advert C timetable", "answer": "C", "explanation": {"evidence": "valid staff pass", "trap": "paraphrase", "whyWrong": "Only the timetable mentions a staff pass.", "improve": "Scan for the specific fact, then name the paragraph or text that contains it. In this item the evidence is: valid staff pass", "avoid": "Do not choose a paragraph that only mentions the same topic in general.", "tip": "The information may be paraphrased, so scan for meaning. Target answer for this question: C."}}, {"id": "R1-028-13", "number": 13, "type": "matching-information", "prompt": "Which text gives opening hours? A notice B advert C timetable", "answer": "A", "explanation": {"evidence": "open from 10:00 to 17:30", "trap": "paraphrase", "whyWrong": "The notice gives the opening hours.", "improve": "Scan for the specific fact, then name the paragraph or text that contains it. In this item the evidence is: open from 10:00 to 17:30", "avoid": "Do not choose a paragraph that only mentions the same topic in general.", "tip": "The information may be paraphrased, so scan for meaning. Target answer for this question: A."}}, {"id": "R1-028-14", "number": 14, "type": "sentence-completion", "prompt": "Late booking is possible only if", "answer": "places remain", "explanation": {"evidence": "only if places remain", "trap": "paraphrase", "whyWrong": "Late booking depends on places remaining.", "improve": "Make the answer fit the grammar of the sentence and the word limit. In this item the evidence is: only if places remain", "avoid": "Do not copy a whole clause if the gap needs a short phrase.", "tip": "The sentence is usually a paraphrase of one line in the text or recording. Target answer for this question: places remain."}, "wordLimit": 2}], "instructions": "Read the texts and answer questions 1\u201314."}
+{
+  "id": "R1-028",
+  "skill": "reading",
+  "section": 1,
+  "title": "Everyday texts 28: choir uniform in Brighton",
+  "scenario": "A notice, an advert and a timetable about choir uniform in Brighton.",
+  "texts": [
+    {
+      "id": "R1-028-A",
+      "title": "Hanover choir uniform notice",
+      "kind": "notice",
+      "body": "HANOVER COMMUNITY CHOIR — UNIFORM FITTING NOTICE\n\nUniform fittings are held in the small hall at Hanover Centre on Islingword Road. Come on Thursday 12 March between 18:30 and 20:30, or on Saturday 14 March between 10:00 and 13:00.\n\nNew members should wear a plain white shirt or blouse to the fitting. The choir jacket is measured over that shirt, not over a thick jumper.\n\nJackets are loaned for the concert season. Members pay a £20 loan deposit, which is returned when the jacket comes back clean and with both buttons still attached.\n\nPlease write your name on the label inside the collar. Do not iron the choir badge, because the glue lifts in a hot iron.\n\nChildren in the youth choir wear a navy polo shirt instead of a jacket. Polo shirts are bought, not loaned.\n\nLost jackets must be reported to the uniform secretary within seven days. A replacement jacket costs £45."
+    },
+    {
+      "id": "R1-028-B",
+      "title": "Concert-season uniform advert",
+      "kind": "advert",
+      "body": "Concert-season uniform offer — Hanover Community Choir\n\nUntil 28 March, members can buy the navy concert tie for £8 and the matching scarf for £11. Buying both items together costs £16.\n\nYouth polo shirts cost £12 each. A second polo shirt is £9 if it is bought on the same day as the first.\n\nOrders can be placed at the Thursday or Saturday fitting, or by leaving a named envelope in the choir post box at Hanover Centre. Online orders are not taken this season.\n\nTies and scarves can be exchanged within 14 days if they are unworn and still tagged. Polo shirts cannot be exchanged after the first rehearsal.\n\nAsk the uniform secretary for a printed size guide. The guide is kept in the jacket cupboard and is not emailed."
+    },
+    {
+      "id": "R1-028-C",
+      "title": "Saturday fitting shuttle",
+      "kind": "timetable",
+      "body": "Saturday shuttle from Brighton station to Hanover Centre\n\nBrighton station (Queens Road) 09:18\nNorth Road 09:26\nLewes Road Co-op 09:34\nHanover Centre (Islingword Road) 09:41\nBrighton station (Queens Road) 09:57\n\nThe Saturday shuttle is for uniform fittings. Choir members travel free if they show a fitting invitation slip. Other passengers pay £1.25.\n\nGarment bags may hang from the rail by the door. Suitcases are refused because they block the aisle.\n\nThere is no shuttle on the Saturday of the Brighton Marathon weekend."
+    }
+  ],
+  "questions": [
+    {
+      "id": "R1-028-1",
+      "number": 1,
+      "type": "true-false-not-given",
+      "prompt": "A Saturday morning fitting is available in March.",
+      "answer": "TRUE",
+      "explanation": {
+        "evidence": "or on Saturday 14 March between 10:00 and 13:00",
+        "trap": "paraphrase",
+        "whyWrong": "The notice offers a Saturday fitting from 10:00 to 13:00 on 14 March.",
+        "improve": "Match the Saturday date and hours in the first paragraph.",
+        "avoid": "Do not use only the Thursday evening times.",
+        "tip": "Two fitting sessions are listed."
+      }
+    },
+    {
+      "id": "R1-028-2",
+      "number": 2,
+      "type": "true-false-not-given",
+      "prompt": "The choir jacket should be measured over a thick jumper.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "The choir jacket is measured over that shirt, not over a thick jumper.",
+        "trap": "paraphrase",
+        "whyWrong": "The notice says the jacket is measured over a shirt, not over a thick jumper.",
+        "improve": "Read the measuring instruction in full.",
+        "avoid": "Do not assume extra layers are allowed in March.",
+        "tip": "The words 'not over' contradict the statement."
+      }
+    },
+    {
+      "id": "R1-028-3",
+      "number": 3,
+      "type": "true-false-not-given",
+      "prompt": "The choir provides free dry-cleaning after each concert.",
+      "answer": "NOT GIVEN",
+      "explanation": {
+        "evidence": "Do not iron the choir badge, because the glue lifts in a hot iron.",
+        "trap": "ng-vs-false",
+        "whyWrong": "The texts mention cleaning only as a return condition, and they never mention free dry-cleaning after concerts.",
+        "improve": "If dry-cleaning is absent from every text, choose Not Given.",
+        "avoid": "Do not treat the clean-return rule as a free cleaning service.",
+        "tip": "A care instruction is not the same as a paid or free service."
+      }
+    },
+    {
+      "id": "R1-028-4",
+      "number": 4,
+      "type": "true-false-not-given",
+      "prompt": "Youth choir polo shirts are loaned like the adult jackets.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "Polo shirts are bought, not loaned.",
+        "trap": "paraphrase",
+        "whyWrong": "The notice says polo shirts are bought, not loaned.",
+        "improve": "Keep youth uniform separate from adult jacket loans.",
+        "avoid": "Do not apply the £20 jacket deposit to polo shirts.",
+        "tip": "The last words of the youth paragraph settle the question."
+      }
+    },
+    {
+      "id": "R1-028-5",
+      "number": 5,
+      "type": "short-answer",
+      "prompt": "How much is the jacket loan deposit?",
+      "answer": "£20",
+      "alternatives": ["20", "£20"],
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Members pay a £20 loan deposit",
+        "trap": "distractor",
+        "whyWrong": "The loan deposit is £20. A replacement jacket costs £45.",
+        "improve": "Look for the word deposit, not the replacement cost.",
+        "avoid": "Do not copy a tie or scarf price from the advert.",
+        "tip": "Deposits and replacement charges are different amounts."
+      }
+    },
+    {
+      "id": "R1-028-6",
+      "number": 6,
+      "type": "sentence-completion",
+      "prompt": "Buying a concert tie and a matching scarf together costs £ ______.",
+      "answer": "16",
+      "alternatives": ["£16"],
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Buying both items together costs £16.",
+        "trap": "distractor",
+        "whyWrong": "The pair costs £16. Buying them separately would be £8 plus £11.",
+        "improve": "Use the combined price, not the single-item prices.",
+        "avoid": "Do not add £8 and £11 when the advert already gives a pair price.",
+        "tip": "Offer prices can be lower than the two single prices added together."
+      }
+    },
+    {
+      "id": "R1-028-7",
+      "number": 7,
+      "type": "mcq-single",
+      "prompt": "How can members place a uniform order this season?",
+      "answer": "B",
+      "options": [
+        "A Online only",
+        "B At a fitting or in the choir post box",
+        "C By email to the uniform secretary"
+      ],
+      "explanation": {
+        "evidence": "Orders can be placed at the Thursday or Saturday fitting, or by leaving a named envelope in the choir post box at Hanover Centre. Online orders are not taken this season.",
+        "trap": "incomplete",
+        "whyWrong": "Orders can be placed at a fitting or in the post box, and online orders are refused.",
+        "improve": "Read both order sentences before choosing.",
+        "avoid": "Do not choose email because the size guide is not emailed.",
+        "tip": "A refused channel is as important as the open ones."
+      }
+    },
+    {
+      "id": "R1-028-8",
+      "number": 8,
+      "type": "true-false-not-given",
+      "prompt": "Polo shirts can be exchanged after the first rehearsal.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "Polo shirts cannot be exchanged after the first rehearsal.",
+        "trap": "paraphrase",
+        "whyWrong": "The advert says polo shirts cannot be exchanged after that rehearsal.",
+        "improve": "Keep polo-shirt returns separate from tie and scarf returns.",
+        "avoid": "Do not apply the 14-day tie rule to polo shirts.",
+        "tip": "Different uniform items have different exchange rules."
+      }
+    },
+    {
+      "id": "R1-028-9",
+      "number": 9,
+      "type": "short-answer",
+      "prompt": "At what time does the Saturday shuttle reach Hanover Centre?",
+      "answer": "09:41",
+      "alternatives": ["9:41", "9.41"],
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "Hanover Centre (Islingword Road) 09:41",
+        "trap": "distractor",
+        "whyWrong": "Hanover Centre is 09:41. Lewes Road Co-op is 09:34.",
+        "improve": "Find the centre name before you copy a time.",
+        "avoid": "Do not take the Co-op or North Road time.",
+        "tip": "Read the place name on the same line as the time."
+      }
+    },
+    {
+      "id": "R1-028-10",
+      "number": 10,
+      "type": "true-false-not-given",
+      "prompt": "Choir members with a fitting invitation slip travel free on the shuttle.",
+      "answer": "TRUE",
+      "explanation": {
+        "evidence": "Choir members travel free if they show a fitting invitation slip.",
+        "trap": "paraphrase",
+        "whyWrong": "Showing a fitting invitation slip makes the member's journey free.",
+        "improve": "Check who pays and who does not.",
+        "avoid": "Do not apply the £1.25 fare to members with a slip.",
+        "tip": "The timetable separates choir members from other passengers."
+      }
+    },
+    {
+      "id": "R1-028-11",
+      "number": 11,
+      "type": "true-false-not-given",
+      "prompt": "The shuttle runs on the Saturday of the Brighton Marathon weekend.",
+      "answer": "FALSE",
+      "explanation": {
+        "evidence": "There is no shuttle on the Saturday of the Brighton Marathon weekend.",
+        "trap": "paraphrase",
+        "whyWrong": "The timetable cancels the shuttle on that Saturday.",
+        "improve": "Read the last line of the timetable.",
+        "avoid": "Do not assume every Saturday has a service.",
+        "tip": "A cancelled date makes the statement False."
+      }
+    },
+    {
+      "id": "R1-028-12",
+      "number": 12,
+      "type": "matching-information",
+      "prompt": "Which text says that suitcases are refused? A notice B advert C timetable",
+      "answer": "C",
+      "explanation": {
+        "evidence": "Suitcases are refused because they block the aisle.",
+        "trap": "paraphrase",
+        "whyWrong": "Only the timetable refuses suitcases.",
+        "improve": "Scan for the luggage rule.",
+        "avoid": "Do not choose the notice because it mentions garment labels.",
+        "tip": "Clothing rules and vehicle luggage rules are different."
+      }
+    },
+    {
+      "id": "R1-028-13",
+      "number": 13,
+      "type": "matching-information",
+      "prompt": "Which text says how soon a lost jacket must be reported? A notice B advert C timetable",
+      "answer": "A",
+      "explanation": {
+        "evidence": "Lost jackets must be reported to the uniform secretary within seven days.",
+        "trap": "paraphrase",
+        "whyWrong": "The notice gives the seven-day reporting rule.",
+        "improve": "Lost-jacket rules belong to the notice.",
+        "avoid": "Do not pick the advert because it mentions the uniform secretary.",
+        "tip": "The same person can appear in two texts for different tasks."
+      }
+    },
+    {
+      "id": "R1-028-14",
+      "number": 14,
+      "type": "sentence-completion",
+      "prompt": "A second polo shirt costs £ ______ if it is bought on the same day as the first.",
+      "answer": "9",
+      "alternatives": ["£9"],
+      "wordLimit": 1,
+      "explanation": {
+        "evidence": "A second polo shirt is £9 if it is bought on the same day as the first.",
+        "trap": "distractor",
+        "whyWrong": "The second polo shirt costs £9. The first costs £12.",
+        "improve": "Read the second-shirt sentence, not the first-shirt price.",
+        "avoid": "Do not copy the tie price of £8.",
+        "tip": "The advert gives a same-day discount on a second youth shirt."
+      }
+    }
+  ],
+  "instructions": "Read the texts and answer questions 1–14."
+}
